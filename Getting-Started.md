@@ -7,8 +7,9 @@
 
 ## Details:
 1. **Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup**
-   - Q. What should I put for Graffiti?
-   - A. It doesn't matter. The graffiti is how we credit you for mined blocks. 
+   - Q. What should I put for my Graffiti?
+   - A. It doesn't matter. It's like a nickname or label. 
+      - **The graffiti is how we credit you for mined blocks.  Your node/miner must use it**  
       - Maximum graffiti length is 32 chars. 
       - The registration page checks that your graffiti is unique.
    - Q. How can I verify my registration and graffiti?
@@ -28,7 +29,7 @@
    - The `User ID` it is asking you for is your URL to your testnet user, like `https://testnet.ironfish.network/users/1080`
    - Q. How can I find my User ID?
    - A. Find your user ID by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
-   - Setting your graffiti in the node is **very important**. Without it, blocks you mine **will not be credited to you**, and **cannot be retroactively added**. Your blocks are permanently stored into the blockchain with your graffiti.
+   - **Setting your graffiti in the node** is **very important**. Without it, blocks you mine **will not be credited to you**, and **cannot be retroactively added**. Your blocks are permanently stored into the blockchain with your graffiti.
    - Q. How can I check that my graffiti was set correctly in my node?
    - A. View it by running `ironfish config:show` from a terminal window 
 
@@ -39,15 +40,16 @@
      - On Windows, this is usually at `C:\Users\<username>\Source\ironfish-cli`
      - On Linux, it's usually at `~\Source\ironfish-cli`
    - Example command:  `yarn start:once config:show`  
-   - Command Reference: [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli) (`yarn start` format) 
+   - Yarn Command Reference: [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli) (`yarn start` format) 
 
 1. **Start your Node process by typing this in a terminal window:**  
    - Mac: `ironfish start`
    - If installed from source: `yarn start start`
 
-      - Once started, the node will **sync with the blockchain for at least 2 hours**, up to several hours
+      - Once started, a new node will **sync with the blockchain for at least 2 hours**, up to several hours
          - Log messages will show the percent of syncing
          - You can check status of your node in a separate terminal window with the command `ironfish status`
+         - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
    
 1. **Mining: after sync is complete, you can start a miner process in another terminal window:**  
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
@@ -62,11 +64,12 @@
    - Q. How can I know how powerful my machine is?
    - A. The number in your miner like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
          - Machines with hashrates < 50 MH/s may take more than a week to mine a block  
-         - Machines with hashrates > 200 MH/s will usually mine a few blocks in a week  
+         - Machines with hashrates > 300 MH/s will usually mine a few blocks in a week  
          - These numbers will change as the network grows  
    - Q. How long will it take my machine to mine a block?
    - A. Use the Beta Hashrate Calculator on the unofficial partner site https://ironfishnetwork.com
-      - It provides a statistical estimate. Your results may vary due to randomness and luck. 
+          - Enter the long number in parenthesis in your hashrate line (raw hashrate)
+      - The calculator provides a statistical estimate. Your results may vary due to randomness and luck. 
    - Q. What are some example machines and their hashrates?
    - A.: 
       - 4-core 2012 MacBook Pro: 9 MH/s   (gets hot)
@@ -75,6 +78,8 @@
       - 16-core Ryzen 9 5950X: 110 MH/s   
       - For more exotic and powerful systems, read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
+   - Q. Can I combine machines to get more hashrate?
+   - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
    - Q. What if I want more Testnet points faster than I'm getting them from mining?
    - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
 
