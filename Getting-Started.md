@@ -12,7 +12,7 @@
 3. Setup your node to mine for the Testnet by running `ironfish testnet`
    - The `User ID` it is asking you for is your URL to your testnet user, like `https://testnet.ironfish.network/users/1080`
    - Q. How can I find my User ID?
-   - A. Find your userID by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
+   - A. Find your user ID by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
    - Setting your graffiti in the node is **very important**. Without it, blocks you mine **will not be credited to you**, and **cannot be retroactively added**. Your blocks are permanently stored into the blockchain with your graffiti.
    - Q. How can I check that my graffiti was set correctly in my node?
    - A. View it by running `ironfish config:show` from a terminal window 
