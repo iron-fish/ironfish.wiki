@@ -97,10 +97,10 @@
 1. **Example mining machine performance** 
    - Q. What are some example machines and their hashrates?
    - A.: 
-      - 4-core 2012 MacBook Pro: 9 MH/s   (gets hot)
-      - 6-core 2018 MacBook Pro: 19 MH/s  (gets hot)
-      - 8-core Ryzen 7 5700G: 55 MH/s
-      - 16-core Ryzen 9 5950X: 110 MH/s   - This is an efficient and powerful Iron Fish mining machine!
+      - 4-core 2012 MacBook Pro: 9 MH/s   - gets hot, unlikely to mine any  blocks
+      - 6-core 2018 MacBook Pro: 19 MH/s  - gets hot, low likelihood to mine blocks, but has happened
+      - 8-core Ryzen 7 5700G: 55 MH/s     - has mined 0-3 blocks/week in late February
+      - 16-core Ryzen 9 5950X: 110 MH/s   - an efficient Iron Fish mining machine! Very popular
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
 
