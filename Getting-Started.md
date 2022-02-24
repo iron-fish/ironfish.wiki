@@ -1,7 +1,7 @@
 ## Overview: 
 1.   Sign up for the Testnet
 1.   Install Iron Fish (CPU mining only, no GPU required)
-1.   Setup your node to mine using your blockGraffi from your registration
+1.   Set up your node to mine using your blockGraffi from your registration
 1.   Start your node process, wait for it to sync with the blockchain
 1.   Mining
 
@@ -24,7 +24,7 @@
           - Via Git client, or
           - Download and unzip source files
 
-3. Setup your node to mine for the Testnet by running `ironfish testnet` in a terminal window
+3. Set up your node to mine for the Testnet by running `ironfish testnet` in a terminal window
    - The `User ID` it is asking you for is your URL to your testnet user, like `https://testnet.ironfish.network/users/1080`
    - Q. How can I find my User ID?
    - A. Find your user ID by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
@@ -67,6 +67,8 @@
    - Q. How long will it take my machine to mine a block?
    - A. Use the Beta Hashrate Calculator on the unofficial partner site https://ironfishnetwork.com
       - It provides a statistical estimate. Your results may vary due to randomness and luck. 
+   - Q. What if I want more Testnet points faster than I'm getting them from mining?
+   - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
 
 ## References:  
 
