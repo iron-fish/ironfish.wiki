@@ -78,6 +78,10 @@
       - 16-core Ryzen 9 5950X: 110 MH/s   - This is an efficient and powerful Iron Fish mining machine!
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
+   - Q. If I stop my miner and restart it, will I lose anything?
+   - A. No, only a gap in hashpower for as many minutes as it's stopped.
+       - Your mined blocks are safe and permanent on the blockchain. 
+       - Your node will retain your block count and IRON tokens in your local Account.
    - Q. Can I combine machines to get more hashrate?
    - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
    - Q. What if I want more Testnet points faster than I'm getting them from mining?
