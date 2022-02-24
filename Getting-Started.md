@@ -1,3 +1,11 @@
+## Overview: 
+1.   Sign up for the Testnet
+1.   Install Iron Fish (CPU mining only, no GPU required)
+1.   Setup your node to mine using your blockGraffi from your registration
+1.   Start your node process, wait for it to sync with the blockchain
+1.   Start your miner process
+
+## Details:
 1. Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup
    - Q. What should I put for Graffiti?
    - A. It doesn't matter. The graffiti is how we credit you for mined blocks. 
@@ -31,15 +39,50 @@
      - On Windows, this is usually at `C:\Users\<username>\Source\ironfish-cli`
      - On Linux, it's usually at `~\Source\ironfish-cli`
    - Example command:  `yarn start:once config:show`  
+   - Command Reference: [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli) (`yarn start` format) 
 
-1. Once you start your node process in a terminal window, it will sync with the blockchain for at least 2 hours, maybe several hours
-   - Log messages will show the percent of syncing
-   - You can check status of your node in a separate terminal window with the command `ironfish status`
-   - After sync is complete, you can start a miner process in another terminal window.
+1. Start your Node process by typing this in a terminal window: 
+   - Mac: `ironfish start`
+   - If installed from source: `yarn start start`
 
-1. [Standard CLI commands reference](https://ironfish.network/docs/onboarding/iron-fish-cli) (`ironfish <command>` format)  
+      - Once started, the node will sync with the blockchain for at least 2 hours, up to several hours
+         - Log messages will show the percent of syncing
+         - You can check status of your node in a separate terminal window with the command `ironfish status`
+   
+1. Mining: after sync is complete, you can start a miner process in another terminal window:
+   - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
+     - Maximize mining power by setting using `-1` which is "all possible threads", like 16 threads on an 8-core CPU
+     - Balance mining with other activities by using a number less than 2x the number of CPU cores.
+   - Q. How can I know if my miner is working?
+   - A. It will show something like this on the terminal window:
+     - Starting to mine with 16 threads
+     - Mining block 127375 on request 17910... | 60.09 MH/s (60099999)
+   - Q. How can I know how powerful my machine is?
+   - A. The number in your miner like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine
+         - Machines with hashrates < 50 MH/s may take more than a week to mine a block
+         - Machines with hashrates > 200 MH/s will usually mine a few blocks in a week
+   - Q. How can I see how long it may take my machine to mine a block?
+   - A. Use the Beta Hashrate Calculator on the unofficial partner site https://ironfishnetwork.com
+      - It provides a statistical estimate. Your results may vary due to randomness and luck. 
 
-1. [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli) (`yarn start` format) if you [installed from source](https://ironfish.network/docs/onboarding/installation-iron-fish#from-source)  
+## References:  
+
+Command References:
+  - [Standard CLI commands reference](https://ironfish.network/docs/onboarding/iron-fish-cli) (`ironfish <command>` format)  
+
+  - `yarn start` Command Reference: [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli)
+
+[Testnet Rules and ways to earn points](https://testnet.ironfish.network/about) 
+
+[Testnet FAQs](https://testnet.ironfish.network/faq)  
+
+[Iron Fish Website](https://ironfish.network/about)
+
+[Roadmap](https://ironfish.network/roadmap) (high level)  
+
+[White Paper](https://ironfish.network/docs/whitepaper/1_introduction)  
+
+[Tokenomics in the future Mainnet](https://ironfish.network/docs/whitepaper/4_mining#include-the-miner-reward-based-on-coin-emission-schedule)
 
 
-You can ask questions in our discord at https://discord.com/channels/771503434028941353/828767731305676810  
+### You can ask questions in our Discord at https://discord.com/channels/771503434028941353/828767731305676810  
