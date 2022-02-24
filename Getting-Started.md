@@ -4,7 +4,9 @@
 1.   Set up your node to mine using your blockGraffi from your registration
 1.   Start your node process, wait for it to sync with the blockchain
 1.   Start Mining
-1.   Mining FAQs and Performance 
+1.   Mining FAQs
+1.   Mining Performance FAQs
+1.   Example mining machine performance
 1.   References
 
 ## Details:
@@ -60,20 +62,38 @@
          - "-1" means "all possible threads", like 16 threads on an 8-core CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 8` would use 8 threads (half of total capacity) on an 8-core, 16-hyperthread CPU  
-1. **Mining FAQs and Performance** 
+ 
+1. **Mining FAQs** 
    - Q. How can I know if my miner is working?
    - A. It will show something like this on the terminal window:
      - `Starting to mine with 16 threads`
      - `Mining block 127375 on request 17910... | 60.09 MH/s (60099999)`
+   - Q. If I stop my miner and restart it, will I lose anything?
+   - A. No, only a gap in hashpower for as many minutes as it's stopped.
+       - Your mined blocks are safe and permanent on the blockchain. 
+       - Your Testnet points are captured automatically from the blockchain when you mine a block and are logged into the Leaderboard.
+       - Your node will retain your block count and IRON tokens in your local Account.
+
+1.   **Mining Performance FAQs**
    - Q. How can I know how powerful my machine is?
-   - A. The number in your miner like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
+   - A. The number in your miner command window like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
          - Machines with hashrates < 50 MH/s may take more than a week to mine a block  
          - Machines with hashrates > 300 MH/s will usually mine a few blocks in a week  
          - These numbers will change as the network grows. They are also quite variable due to randomness!  
    - Q. How long will it take my machine to mine a block?
    - A. Use the Beta Hashrate Calculator on the unofficial partner site https://ironfishnetwork.com
           - Enter the long number in parenthesis from your miner's hashrate line (raw hashrate)
-      - The calculator provides a statistical estimate. Your results may vary due to randomness and luck. 
+      - The calculator provides a statistical estimate. Your results may vary due to randomness and luck.  
+
+   - Q. Can I combine machines to get more hashrate?
+   - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
+   - Q. What if I want more Testnet points faster than I'm getting them from mining?
+   - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
+       - You need to request points for those activities using the buttons on that page.
+       - It may take a few days to receive points; the Developers are improving the code _and_ reviewing many submissions
+          - Please be patient with them. Thanks!
+
+1. **Example mining machine performance** 
    - Q. What are some example machines and their hashrates?
    - A.: 
       - 4-core 2012 MacBook Pro: 9 MH/s   (gets hot)
@@ -82,18 +102,6 @@
       - 16-core Ryzen 9 5950X: 110 MH/s   - This is an efficient and powerful Iron Fish mining machine!
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
-   - Q. If I stop my miner and restart it, will I lose anything?
-   - A. No, only a gap in hashpower for as many minutes as it's stopped.
-       - Your mined blocks are safe and permanent on the blockchain. 
-       - Your Testnet points are captured automatically from the blockchain when you mine a block and are logged into the Leaderboard.
-       - Your node will retain your block count and IRON tokens in your local Account.
-   - Q. Can I combine machines to get more hashrate?
-   - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
-   - Q. What if I want more Testnet points faster than I'm getting them from mining?
-   - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
-       - You need to request points for those activities using the buttons on that page.
-       - It may take a few days to receive points; the Developers are improving the code _and_ reviewing many submissions
-          - Please be patient with them. Thanks!
 
 ## References:  
 
