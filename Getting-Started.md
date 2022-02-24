@@ -75,7 +75,7 @@
        - Your Testnet points are captured automatically from the blockchain when you mine a block and are logged into the Leaderboard.
        - Your node will retain your block count and IRON tokens in your local Account.
 
-1.   **Mining Performance FAQs**
+1. **Mining Performance FAQs**
    - Q. How can I know how powerful my machine is?
    - A. The number in your miner command window like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
          - Machines with hashrates < 50 MH/s may take more than a week to mine a block  
