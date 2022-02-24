@@ -68,7 +68,7 @@
    - Q. How can I know if my miner is working?
    - A. It will show something like this on the terminal window:
      - `Starting to mine with 16 threads`
-     - `Mining block 127375 on request 17910... | 60.09 MH/s (60099999)`
+     - `Mining block 127375 on request 17910... | 60.09 MH/s (60099999)`  This will update about once per second.
    - Q. If I stop my miner and restart it, will I lose anything?
    - A. No, only a gap in hashpower for as many minutes as it's stopped.
        - Your mined blocks are safe and permanent on the blockchain. 
