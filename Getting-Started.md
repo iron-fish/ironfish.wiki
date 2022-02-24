@@ -60,7 +60,7 @@
 1. **Start Mining: after sync is complete, you can start a miner process in another terminal window:**  
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
      - Maximize mining power with `miners:start -t -1`
-         - "-1" means "all possible threads", like 16 threads on an 8-core CPU
+         - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 8` would use 8 threads (half of total capacity) on an 8-core, 16-hyperthread CPU  
  
