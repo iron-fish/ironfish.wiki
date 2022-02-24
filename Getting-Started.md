@@ -4,3 +4,5 @@
 1. Install Iron Fish https://ironfish.network/docs/onboarding/installation-iron-fish
 3. Setup your node to mine for the Testnet by running `ironfish testnet`
   1. The ID it is asking you for is your URL to your testnet user, like https://testnet.ironfish.network/users/1080
+
+You can ask questions in our discord at https://discord.com/channels/771503434028941353/828767731305676810
