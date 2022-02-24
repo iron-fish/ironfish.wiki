@@ -1,13 +1,13 @@
 ## Overview and Table of Contents: 
-1.   Sign up for the Testnet
-1.   Install Iron Fish (CPU mining only, no GPU required)
-1.   Set up your node to mine using your blockGraffi from your registration
-1.   Start your node process, wait for it to sync with the blockchain
-1.   Start Mining
-1.   Mining FAQs
-1.   Mining Performance FAQs
-1.   Example mining machine performance
-1.   References
+1.   **Sign up for the Testnet**  
+1.   **Install Iron Fish (CPU mining only, no GPU required)**  
+1.   **Set up your node to mine using your blockGraffi from your registration**  
+1.   **Start your node process, wait for it to sync with the blockchain**  
+1.   **Start Mining**  
+1.   **Mining FAQs**  
+1.   **Mining Performance FAQs**  
+1.   **Example mining machine performance**  
+1.   **References**  
 
 ## Details:
 1. **Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup**
@@ -47,9 +47,10 @@
       - Example command:  `yarn start:once config:show`  
       - Yarn Command Reference: [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli) (`yarn start` format) 
 
-1. **Start your Node process by typing this in a terminal window:**  
-   - Mac: `ironfish start`
-   - If installed from source: `yarn start start`
+1. **Start your Node process and wait for sync to complete**  
+   - Type one of these in a terminal window:  
+      - Mac: `ironfish start`
+      - If installed from source: `yarn start start`
 
       - Once started, a new node will **sync with the blockchain for at least 2 hours**, up to several hours
          - Log messages will show the percent of syncing
