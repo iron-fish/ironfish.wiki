@@ -21,7 +21,9 @@
 1. If you [installed from source code](https://ironfish.network/docs/onboarding/installation-iron-fish#from-source), you will run Ironfish commands by typing `yarn start:once <command>` instead of `ironfish <command>`
  
    - From a terminal window, `cd` to the `ironfish-cli` directory
-   - Example:  `yarn start:once config:show`  
+     - On Windows, this is usually at `C:\Users\<username>\Source\ironfish-cli`
+     - On Linux, it's usually at `~\Source\ironfish-cli`
+   - Example command:  `yarn start:once config:show`  
 
 1. [Standard CLI commands reference](https://ironfish.network/docs/onboarding/iron-fish-cli) (`ironfish <command>` format)  
 
