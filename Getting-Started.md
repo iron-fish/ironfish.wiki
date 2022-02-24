@@ -68,7 +68,7 @@
    - A. Use the Beta Hashrate Calculator on the unofficial partner site https://ironfishnetwork.com
       - It provides a statistical estimate. Your results may vary due to randomness and luck. 
    - Q. What are some example machines and their hashrates?
-   - A. 
+   - A.: 
       - 4-core 2012 MacBook Pro: 9 MH/s   (gets hot)
       - 6-core 2018 MacBook Pro: 19 MH/s  (gets hot)
       - 8-core Ryzen 7 5700G: 55 MH/s
