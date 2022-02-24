@@ -1,4 +1,4 @@
-## Overview: 
+## Overview and Table of Contents: 
 1.   Sign up for the Testnet
 1.   Install Iron Fish (CPU mining only, no GPU required)
 1.   Set up your node to mine using your blockGraffi from your registration
