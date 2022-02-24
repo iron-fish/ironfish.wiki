@@ -3,7 +3,9 @@
 1.   Install Iron Fish (CPU mining only, no GPU required)
 1.   Set up your node to mine using your blockGraffi from your registration
 1.   Start your node process, wait for it to sync with the blockchain
-1.   Mining
+1.   Start Mining
+1.   Mining FAQs and Performance 
+1.   References
 
 ## Details:
 1. **Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup**
@@ -52,12 +54,13 @@
          - You can check status of your node in a separate terminal window with the command `ironfish status`
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
    
-1. **Mining: after sync is complete, you can start a miner process in another terminal window:**  
+1. **Start Mining: after sync is complete, you can start a miner process in another terminal window:**  
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
      - Maximize mining power with `miners:start -t -1`
          - "-1" means "all possible threads", like 16 threads on an 8-core CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
-         - `-t 8` would use 8 threads (half of total capacity) on an 8-core, 16-hyperthread CPU
+         - `-t 8` would use 8 threads (half of total capacity) on an 8-core, 16-hyperthread CPU  
+1. **Mining FAQs and Performance** 
    - Q. How can I know if my miner is working?
    - A. It will show something like this on the terminal window:
      - `Starting to mine with 16 threads`
