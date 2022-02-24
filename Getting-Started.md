@@ -5,7 +5,7 @@
       - The registration page checks that your graffiti is unique.
    - Q. How can I verify my registration and graffiti?
    - A. Log into the [Leaderboard](https://testnet.ironfish.network/leaderboard). Search for your graffiti, click into your line.
-      - Tip: you can bookmark your page (ending in your user ID number)  
+      - Tip: you can bookmark your Leaderboard page (ending in your user ID number)  
 
 
 1. Install Iron Fish https://ironfish.network/docs/onboarding/installation-iron-fish
