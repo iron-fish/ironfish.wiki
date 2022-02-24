@@ -1,5 +1,5 @@
 ## Overview and Table of Contents: 
-1.   **Sign up for the Testnet**  
+1.   [Sign up for the Testnet](1-sign-up-for-iron-fish-testnet-httpstestnetironfishnetworksignup)  
 1.   **Install Iron Fish (CPU mining only, no GPU required)**  
 1.   **Set up your node to mine using your blockGraffi from your registration**  
 1.   **Start your node process, wait for it to sync with the blockchain**  
@@ -10,7 +10,7 @@
 1.   **References**  
 
 ## Details:
-1. **Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup**
+#### 1. Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup
    - Q. What should I put for my Graffiti?
    - A. It doesn't matter. It's like a nickname or label. 
       - **The graffiti is how we credit you for mined blocks.  Your node/miner must use it.**  
