@@ -1,3 +1,4 @@
-Welcome to the ironfish wiki!
+ * [Home](Home)
+ * [FAQ](FAQ)
 
-_[Copy this page to the sidebar](https://github.com/iron-fish/runbooks/wiki/_Sidebar/_edit)_
+_[If you edit this page, copy this page to the sidebar](https://github.com/iron-fish/runbooks/wiki/_Sidebar/_edit)_
