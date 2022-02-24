@@ -51,17 +51,20 @@
    
 1. Mining: after sync is complete, you can start a miner process in another terminal window:
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
-     - Maximize mining power by setting using `-1` which is "all possible threads", like 16 threads on an 8-core CPU
+     - Maximize mining power with `miners:start -t -1`
+         - "-1" means "all possible threads", like 16 threads on an 8-core CPU
      - Balance mining with other activities by using a number less than 2x the number of CPU cores.
+         - `-t -8` would use 8 threads (half of total capacity) on an 8-core, 16-hyperthread CPU
    - Q. How can I know if my miner is working?
    - A. It will show something like this on the terminal window:
-     - Starting to mine with 16 threads
-     - Mining block 127375 on request 17910... | 60.09 MH/s (60099999)
+     - `Starting to mine with 16 threads`
+     - `Mining block 127375 on request 17910... | 60.09 MH/s (60099999)`
    - Q. How can I know how powerful my machine is?
-   - A. The number in your miner like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine
-         - Machines with hashrates < 50 MH/s may take more than a week to mine a block
+   - A. The number in your miner like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
+         - Machines with hashrates < 50 MH/s may take more than a week to mine a block  
          - Machines with hashrates > 200 MH/s will usually mine a few blocks in a week
-   - Q. How can I see how long it may take my machine to mine a block?
+         - These numbers will change as the network grows  
+   - Q. How long will it take my machine to mine a block?
    - A. Use the Beta Hashrate Calculator on the unofficial partner site https://ironfishnetwork.com
       - It provides a statistical estimate. Your results may vary due to randomness and luck. 
 
@@ -83,6 +86,10 @@ Command References:
 [White Paper](https://ironfish.network/docs/whitepaper/1_introduction)  
 
 [Tokenomics in the future Mainnet](https://ironfish.network/docs/whitepaper/4_mining#include-the-miner-reward-based-on-coin-emission-schedule)
+
+[Network Participation and Hashrate Difficulty Charts](https://explorer.ironfish.network/charts)
+
+[Block Explorer](https://explorer.ironfish.network)
 
 
 ### You can ask questions in our Discord at https://discord.com/channels/771503434028941353/828767731305676810  
