@@ -10,6 +10,7 @@
    - Q. What should I put for my Graffiti?
    - A. It doesn't matter. It's like a nickname or label. 
       - **The graffiti is how we credit you for mined blocks.  Your node/miner must use it.**  
+      - You could use your Discord handle, or something completely different, unique to you.
       - Maximum graffiti length is 32 chars. 
       - The registration page checks that your graffiti is unique.
    - Q. How can I verify my registration and graffiti?
