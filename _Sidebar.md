@@ -1,1 +1,3 @@
-https://github.com/iron-fish/ironfish/wiki/FAQ 
+ * [Home](Home)
+ * [FAQ](FAQ)
+ * [Getting Started](Getting-Started)
