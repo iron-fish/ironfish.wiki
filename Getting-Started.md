@@ -62,7 +62,7 @@
      - Maximize mining power with `miners:start -t -1`
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
-         - `-t 8` would use 8 threads (half of total capacity) on an 8-core, 16-hyperthread CPU  
+         - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
  
 1. **Mining FAQs** 
    - Q. How can I know if my miner is working?
