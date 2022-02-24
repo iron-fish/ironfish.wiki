@@ -81,6 +81,7 @@
    - Q. If I stop my miner and restart it, will I lose anything?
    - A. No, only a gap in hashpower for as many minutes as it's stopped.
        - Your mined blocks are safe and permanent on the blockchain. 
+       - Your Testnet points are captured automatically from the blockchain when you mine a block and are logged into the Leaderboard.
        - Your node will retain your block count and IRON tokens in your local Account.
    - Q. Can I combine machines to get more hashrate?
    - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
