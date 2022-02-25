@@ -116,6 +116,8 @@ Run all commands from the root (top-level) Iron Fish directory. If you are unsur
 4. `yarn install`
 5. `yarn build`
 
+If for some reason the first 2 `git` commands fail, or you are unsure, you can always delete the folder and download from GitHub again, following the instructions from the README.
+
 ## References:  
 
 Command References:
