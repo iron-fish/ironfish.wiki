@@ -110,11 +110,12 @@ Note that this is for updating installations from source
 
 Run all commands from the root (top-level) Iron Fish directory. If you are unsure, if you do `ls` or `dir`, you should see files like `CODE_OF_CONDUCT.md` and `CONTRIBUTING.md`
 
-1. `git fetch`
-2. `git pull --ff-only`
-3. `yarn clean`
-4. `yarn install`
-5. `yarn build`
+1. Update your local code from GitHub (example using `git` cli, whatever method you got the code from GitHub originally should work)
+    1. `git fetch`
+    1. `git pull --ff-only`
+1. `yarn clean`
+1. `yarn install`
+1. `yarn build`
 
 If for some reason the first 2 `git` commands fail, or you are unsure, you can always delete the folder and download from GitHub again, following the instructions from the README.
 
