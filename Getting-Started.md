@@ -6,7 +6,8 @@
 1.   **Start Mining**  
 1.   **Mining FAQs**  
 1.   **Mining Performance FAQs**  
-1.   **Example mining machine performance**  
+1.   **Example mining machine performance**
+1.   [Updating Iron Fish](#updating-iron-fish)
 1.   **References**  
 
 ## Details:
@@ -103,6 +104,17 @@
       - 16-core Ryzen 9 5950X: 110 MH/s   - an efficient Iron Fish mining machine! Very popular
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
+## Updating Iron Fish
+
+Note that this is for updating installations from source
+
+Run all commands from the root (top-level) Iron Fish directory. If you are unsure, if you do `ls` or `dir`, you should see files like `CODE_OF_CONDUCT.md` and `CONTRIBUTING.md`
+
+1. `git fetch`
+2. `git pull --ff-only`
+3. `yarn clean`
+4. `yarn install`
+5. `yarn build`
 
 ## References:  
 
