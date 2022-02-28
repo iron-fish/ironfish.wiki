@@ -1,13 +1,14 @@
 # Questions
 
 ### How long will the incentivized testnet run for?
-The testnet will run until the Iron Fish node is stable, feature-complete, and ready for mainnet 🎉
+The testnet will run until the Iron Fish node is stable, feature-complete, and ready for mainnet 🎉 
+You can check roadmap updates here: https://ironfish.network/roadmap
 
 ### Can I participate in the Incentivized Testnet if I’m in the US? #
 Yes. Please see Testnet Guidelines for more details.
 
 ### How do I get points for mining blocks? #
-First, you must register and confirm your account via email for the incentivized testnet. You must set your graffiti to be what you registered with when mining blocks. To set your graffiti, see the docs section on mining.
+First, you must register and confirm your account via email for the incentivized testnet. You must set your graffiti in your node to be what you registered with in https://ironfish.network/. To set your graffiti in your node, see the docs section on mining.
 
 ### Is there a GPU miner?
 There is currently no official GPU miner, but there’s nothing stopping you from working on it!
