@@ -8,7 +8,7 @@
 1.   **[Mining Performance FAQs]()**  
 1.   **[Example mining machine performance]()**
 1.   **[Updating Iron Fish](#updating-iron-fish)**  
-1.   **[References](#10-references)**  
+1.   **[References](#references)**  
 
 ## Details:
 #### 1. Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup
