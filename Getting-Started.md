@@ -23,7 +23,7 @@
       - Tip: you can bookmark your Leaderboard page (ending in your user ID number) to easily see your points  
 
 
-1. **Install Iron Fish https://ironfish.network/docs/onboarding/installation-iron-fish**  
+#### 2. **Install Iron Fish https://ironfish.network/docs/onboarding/installation-iron-fish**  
     - There are installation options for:
        - Native on Intel Mac via Homebrew
        - Docker on Windows or Linux
@@ -31,7 +31,7 @@
           - Via Git client, or
           - Download and unzip source files
 
-3. **Set up your node to mine for the Testnet by running `ironfish testnet` in a terminal window**  
+#### 3. **Set up your node to mine for the Testnet by running `ironfish testnet` in a terminal window**  
    - The `User ID` it is asking you for is your URL to your testnet user, like `https://testnet.ironfish.network/users/1080`
    - Q. How can I find my User ID?
    - A. Find your user ID by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
@@ -48,7 +48,7 @@
       - Example command:  `yarn start:once config:show`  
       - Yarn Command Reference: [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli) (`yarn start` format) 
 
-1. **Start your Node process and wait for sync to complete**  
+#### 4. **Start your Node process and wait for sync to complete**  
    - Type one of these in a terminal window:  
       - Mac: `ironfish start`
       - If installed from source: `yarn start start`
@@ -58,14 +58,14 @@
          - You can check status of your node in a separate terminal window with the command `ironfish status -f`
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
    
-1. **Start Mining: after sync is complete, you can start a miner process in another terminal window:**  
+#### 5. **Start Mining: after sync is complete, you can start a miner process in another terminal window:**  
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
      - Maximize mining power with `miners:start -t -1`
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
  
-1. **Mining FAQs** 
+#### 6. **Mining FAQs** 
    - Q. How can I know if my miner is working?
    - A. It will show something like this on the terminal window:
      - `Starting to mine with 16 threads`
@@ -76,7 +76,7 @@
        - Your Testnet points are captured automatically from the blockchain when you mine a block and are logged into the Leaderboard.
        - Your node will retain your block count and IRON tokens in your local Account.
 
-1. **Mining Performance FAQs**
+#### 7. **Mining Performance FAQs**
    - Q. How can I know how powerful my machine is?
    - A. The number in your miner command window like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
          - Machines with hashrates < 50 MH/s may take more than a week to mine a block  
@@ -95,7 +95,7 @@
        - It may take a few days to receive points; the Developers are improving the code _and_ reviewing many submissions
           - Please be patient with them. Thanks!
 
-1. **Example mining machine performance** 
+#### 8. **Example mining machine performance** 
    - Q. What are some example machines and their hashrates?
    - A.: 
       - 4-core 2012 MacBook Pro: 9 MH/s   - gets hot, unlikely to mine any  blocks
@@ -104,7 +104,7 @@
       - 16-core Ryzen 9 5950X: 110 MH/s   - an efficient Iron Fish mining machine! Very popular
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
-## Updating Iron Fish
+#### 9. **Updating Iron Fish**
 
 Note that this is for updating installations from source
 
@@ -119,7 +119,7 @@ Run all commands from the root (top-level) Iron Fish directory. If you are unsur
 
 If for some reason the first 2 `git` commands fail, or you are unsure, you can always delete the folder and download from GitHub again, following the instructions from the README.
 
-## References:  
+#### 10. **References:** 
 
 Command References:
   - [Standard CLI commands reference](https://ironfish.network/docs/onboarding/iron-fish-cli) (`ironfish <command>` format)  
