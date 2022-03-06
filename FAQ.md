@@ -12,8 +12,8 @@ First, you must register and confirm your account via email for the incentivized
 
 ### Is there a GPU miner?
 There is currently no official GPU miner, but there’s nothing stopping you from working on it!
- Note that the mining algorithm will change before the main net release.
- This is to avoid ASIC manufacturers getting a head start building for the current Blake3 algorithm
+  - Note that the mining algorithm will change before the main net release.
+    - This is to avoid ASIC manufacturers getting a head start building for the current Blake3 algorithm
 
 ### Can points be retroactively applied for blocks mined before I registered and confirmed my account?
 Points cannot be retroactively applied for blocks mined prior to the start of the incentivized testnet or prior to your account registration and confirmation.
@@ -28,6 +28,7 @@ Coins will be distributed to eligible participants. It's very likely a KYC proce
 Recommended minimum requirements from other members in the community are:
  * CPU 4 core
  * RAM 8GB RAM
+ - For more information see [Getting Started Wiki: Mining Machine Performance](https://github.com/iron-fish/ironfish/wiki/Getting-Started#8-example-mining-machine-performance)
 
 ### I mined a block, but I'm not getting points for it. Why is that?
 Even if your miner successfully mined a block, there's a chance that someone else has mined a competing heavier block that the network has chosen over your block. This is the difference of a block being on a fork versus on the main (or canonical) chain. Only blocks accepted as part of the canonical chain earn you points.
