@@ -1,14 +1,14 @@
 ## Overview and Table of Contents: 
-1.   **[Sign up for the Testnet](#sign-up-for-the-testnet)**  
-1.   **[Install Iron Fish](#Install-Iron-Fish)**  
-1.   **[Configure your node to use your blockGraffi from your Testnet registration](#Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
+1.   **[Sign up for the Testnet](#1-sign-up-for-the-testnet)**  
+1.   **[Install Iron Fish](#2-Install-Iron-Fish)**  
+1.   **[Configure your node to use your blockGraffi from your Testnet registration](#3-Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
 1.   **[Start your node process, wait for it to sync with the blockchain](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
-1.   **[Start Mining](#start-mining)**  
+1.   **[Start Mining](#5-start-mining)**  
 1.   **[Mining FAQs](#6-mining-faqs)**  
-1.   **[Mining Performance FAQs]()**  
-1.   **[Example mining machine performance]()**
-1.   **[Updating Iron Fish](#updating-iron-fish)**  
-1.   **[References](#references)**  
+1.   **[Mining Performance FAQs](#7-mining-performance-faqs)**  
+1.   **[Example mining machine performance](#8-example-mining-machine-performance)**
+1.   **[Updating Iron Fish](#9-updating-iron-fish)**  
+1.   **[References](#10-references)**  
 
 ## Details:
 #### 1. Sign up for the Testnet 
