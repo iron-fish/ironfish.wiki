@@ -1,5 +1,5 @@
 ## Overview and Table of Contents: 
-1.   **[Sign up for the Testnet](1-sign-up-for-iron-fish-testnet-httpstestnetironfishnetworksignup)**  
+1.   **[Sign up for the Testnet](#sign-up-for-the-testnet)**  
 1.   **[Install Iron Fish](#Install-Iron-Fish)**  
 1.   **[Configure your node to use your blockGraffi from your Testnet registration](#Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
 1.   **[Start your node process, wait for it to sync with the blockchain](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
@@ -11,7 +11,8 @@
 1.   **[References](#references)**  
 
 ## Details:
-#### 1. Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup
+#### 1. Sign up for the Testnet 
+   - Visit https://testnet.ironfish.network/signup and register
    - Q. What should I put for my Graffiti?
    - A. It doesn't matter. It's like a nickname or label. 
       - **The graffiti is how we credit you for mined blocks.  Your node/miner must use it.**  
@@ -34,13 +35,13 @@
           - Download and unzip source files
 
 #### 3. **Configure your node to use your blockGraffiti from your Testnet registration**  
-   - **Setting your graffiti in the node** is **very important**   
+   - _**Setting your graffiti in the node** is **very important**_   
    - **Without it**, blocks you mine **will not be credited to you**, and **cannot be retroactively added**. 
    - Your blocks are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined.
 
    - Run `ironfish testnet` in a terminal window
       - If you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet`
-   - The `User ID` it is asking you for is your URL to your testnet user, like `https://testnet.ironfish.network/users/1080`
+   - The `User ID` it is asking you for is the URL to your testnet user, like `https://testnet.ironfish.network/users/1080`
    - Q. How can I find my User ID?
    - A. Find your user ID by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
 
