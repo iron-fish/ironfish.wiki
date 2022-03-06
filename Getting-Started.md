@@ -2,13 +2,13 @@
 1.   **[Sign up for the Testnet](1-sign-up-for-iron-fish-testnet-httpstestnetironfishnetworksignup)**  
 1.   **[Install Iron Fish](#Install-Iron-Fish)**  
 1.   **[Configure your node to use your blockGraffi from your Testnet registration](#Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
-1.   **[Start your node process, wait for it to sync with the blockchain](https://github.com/iron-fish/ironfish/wiki/Getting-Started/_edit#4-start-your-node-process-and-wait-for-sync-to-complete)**  
-1.   **Start Mining**  
-1.   **Mining FAQs**  
-1.   **Mining Performance FAQs**  
-1.   **Example mining machine performance**
-1.   [Updating Iron Fish](#updating-iron-fish)
-1.   **References**  
+1.   **[Start your node process, wait for it to sync with the blockchain](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
+1.   **[Start Mining](#start-mining)**  
+1.   **[Mining FAQs](#6-mining-faqs)**  
+1.   **[Mining Performance FAQs]()**  
+1.   **[Example mining machine performance]()**
+1.   **[Updating Iron Fish](#updating-iron-fish)**  
+1.   **[References](#10-references)**  
 
 ## Details:
 #### 1. Sign up for Iron Fish Testnet https://testnet.ironfish.network/signup
@@ -66,7 +66,8 @@
          - You can check status of your node in a separate terminal window with the command `ironfish status -f`
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
    
-#### 5. **Start Mining: after sync is complete, you can start a miner process in another terminal window:**  
+#### 5. **Start Mining**
+   -  After sync is complete, you can start a miner process in another terminal window: 
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
      - Maximize mining power with `miners:start -t -1`
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
