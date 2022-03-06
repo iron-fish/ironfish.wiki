@@ -12,6 +12,8 @@ First, you must register and confirm your account via email for the incentivized
 
 ### Is there a GPU miner?
 There is currently no official GPU miner, but there’s nothing stopping you from working on it!
+ Note that the mining algorithm will change before the main net release.
+ This is to avoid ASIC manufacturers getting a head start building for the current Blake3 algorithm
 
 ### Can points be retroactively applied for blocks mined before I registered and confirmed my account?
 Points cannot be retroactively applied for blocks mined prior to the start of the incentivized testnet or prior to your account registration and confirmation.
