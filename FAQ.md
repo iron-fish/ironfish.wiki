@@ -1,23 +1,25 @@
 # Questions
 
-UPDATE - Testnet Phase 1 (mining, community, promotion) ended Friday 11mar22.
+## UPDATE - Testnet Phase 1 (mining, community, promotion) and rewards points ended Friday 11mar22.
+  - Contributions are under review by the Team. 
+  - Please be patient, it will take several days or maybe more than a week for them to review hundreds of recent submissions. Thanks!
 
 **OK to Pause Mining**
 
-There are no more mining rewards, and Phase 2 will have a different focus than mining.
+  - There are no more mining rewards, and Phase 2 will have a different focus than mining.
 
-If you are paying server rent or have high electricity bills, you can stop or reduce mining.
+  - If you are paying server rent or have high electricity bills, you can stop or reduce mining.
 
-You may want to back up your wallets (accounts) on machines you pause or stop or quit renting, in order to retain your Testnet Phase 1 IRON coins.
-  - You can do that with the CLI command: `ironfish accounts:export AccountName` where AccountName is "Default" or whatever your active account name is, if you created one with a unique name.
+  - You may want to back up your wallets (accounts) on machines you pause or stop or quit renting, in order to retain your Testnet Phase 1 IRON coins.
+     - You can do that with the CLI command: `ironfish accounts:export AccountName`, where AccountName is "Default" or whatever your active account name is, if you created one with a unique name.
 
 However, **you are welcome to continue to mine** in order to keep test load on the network. 
   - Newly mined coins won't have any value or reward, but may be useful in Phase 2 for transaction testing, etc.
 
-Testnet Phase 2 will be announced in a few weeks. 
+### Testnet Phase 2 will be announced in a few weeks. 
   - Participation Goals and Rewards are under consideration.
 
-To get updates, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
+### ## To get updates, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
 
 You can also visit the [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord Channel to see updates.
 
