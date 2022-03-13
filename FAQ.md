@@ -38,9 +38,9 @@ You can check roadmap updates here: https://ironfish.network/roadmap
 ### Can I participate in the Incentivized Testnet if I’m in the US? #
 Yes. Please see Testnet Guidelines for more details.
 
-### How do I get points for mining blocks? #
-**Mining no longer earns points as of 12 March 2022**
-First, you must register and confirm your account via email for the incentivized testnet. You must set your graffiti in your node to be what you registered with in https://ironfish.network/. To set your graffiti in your node, see the docs section on mining.
+### How do I get points for mining blocks? # 
+**Mining no longer earns points as of 12 March 2022**  
+  - From Testnet Phase 1: First, you must register and confirm your account via email for the incentivized testnet. You must set your graffiti in your node to be what you registered with in https://ironfish.network/. To set your graffiti in your node, see the docs section on mining.
 
 ### Is there a GPU miner?
 There is currently no official GPU miner, but there’s nothing stopping you from working on it!
