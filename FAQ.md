@@ -1,13 +1,37 @@
 # Questions
 
+UPDATE - Testnet Phase 1 (mining, community, promotion) ended Friday 13mar22.
+
+**OK to Pause Mining:**
+
+There are no more mining rewards, and Phase 2 will have a different focus than mining.
+
+If you are paying server rent or have high electricity bills, you can stop or reduce mining.
+
+However if you own your equipment, you are welcome to continue to mine in order to keep test load on the network.
+
+Testnet Phase 2 will be announced in a few weeks. Participation Goals and Rewards are under consideration.
+
+To get updates, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
+
+You can also visit the [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord Channel to see updates.
+
+To view the Monthly Pulse chat, summary, and recording from Friday, 11 March 2022, visit the [#monthly-pulse-chat](https://discord.com/channels/771503434028941353/910978541556994098) channel.
+
+Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 noon US Pacific Daylight Time (PDT = California) = 19:00 UTC  
+
+The next Pulse Chat will be Friday 8 April at 12:00 PDT. See the "1 event" at the top of the left frame in the Iron Fish Discord.
+
 ### How long will the incentivized testnet run for?
 The testnet will run until the Iron Fish node is stable, feature-complete, and ready for mainnet 🎉 
 You can check roadmap updates here: https://ironfish.network/roadmap
+ - there is a new detailed Engineering Roadmap link on that page.
 
 ### Can I participate in the Incentivized Testnet if I’m in the US? #
 Yes. Please see Testnet Guidelines for more details.
 
 ### How do I get points for mining blocks? #
+**Mining no longer earns points as of 12 March 2022**
 First, you must register and confirm your account via email for the incentivized testnet. You must set your graffiti in your node to be what you registered with in https://ironfish.network/. To set your graffiti in your node, see the docs section on mining.
 
 ### Is there a GPU miner?
@@ -29,6 +53,8 @@ Recommended minimum requirements from other members in the community are:
  * CPU 4 core
  * RAM 8GB RAM
  - For more information see [Getting Started Wiki: Mining Machine Performance](https://github.com/iron-fish/ironfish/wiki/Getting-Started#8-example-mining-machine-performance)
+
+Testnet Phase 2 (April or May 2022?) may have different requirements or recommended configurations. Stay tuned.
 
 ### I mined a block, but I'm not getting points for it. Why is that?
 Even if your miner successfully mined a block, there's a chance that someone else has mined a competing heavier block that the network has chosen over your block. This is the difference of a block being on a fork versus on the main (or canonical) chain. Only blocks accepted as part of the canonical chain earn you points.
