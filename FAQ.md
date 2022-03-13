@@ -13,21 +13,22 @@
   - You may want to back up your wallets (accounts) on machines you pause or stop or quit renting, in order to retain your Testnet Phase 1 IRON coins.
      - You can do that with the CLI command: `ironfish accounts:export AccountName`, where AccountName is "Default" or whatever your active account name is, if you created one with a unique name.
 
-However, **you are welcome to continue to mine** in order to keep test load on the network. 
-  - Newly mined coins won't have any value or reward, but may be useful in Phase 2 for transaction testing, etc.
+However, **you are welcome to continue to mine** to continue to stress-test the network. 
+  - Newly mined coins after 11 March won't have any value or reward, but may be useful in Phase 2 for transaction testing, etc.
 
 ### Testnet Phase 2 will be announced in a few weeks. 
   - Participation Goals and Rewards are under consideration.
 
-### ## To get updates, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
+### To get updates, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
 
 You can also visit the [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord Channel to see updates.
 
 To view the Monthly Pulse chat, summary, and recording from Friday, 11 March 2022, visit the [#monthly-pulse-chat](https://discord.com/channels/771503434028941353/910978541556994098) channel.
 
-Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 noon US Pacific Daylight Time (PDT = California) = 19:00 UTC  
+  - Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 noon US Pacific Daylight Time (PDT = California) = 19:00 UTC  
 
-The next Pulse Chat will be Friday 8 April at 12:00 PDT. See the "1 event" at the top of the left frame in the Iron Fish Discord.
+  - The next Pulse Chat will be Friday 8 April at 12:00 PDT. 
+  - See the "1 event" at the top of the left frame in the Iron Fish Discord.
 
 ### How long will the incentivized testnet run for?
 The testnet will run until the Iron Fish node is stable, feature-complete, and ready for mainnet 🎉 
