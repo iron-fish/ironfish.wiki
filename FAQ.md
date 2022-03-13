@@ -1,14 +1,17 @@
 # Questions
 
-UPDATE - Testnet Phase 1 (mining, community, promotion) ended Friday 13mar22.
+UPDATE - Testnet Phase 1 (mining, community, promotion) ended Friday 11mar22.
 
-**OK to Pause Mining:**
+**OK to Pause Mining**
 
 There are no more mining rewards, and Phase 2 will have a different focus than mining.
 
 If you are paying server rent or have high electricity bills, you can stop or reduce mining.
 
-However if you own your equipment, you are welcome to continue to mine in order to keep test load on the network.
+You may want to back up your wallets (accounts) on machines you pause or stop or quit renting, in order to retain your Testnet Phase 1 IRON coins.
+  - You can do that with the CLI command: `ironfish accounts:export AccountName` where AccountName is "Default" or whatever your active account name is, if you created one with a unique name.
+
+However, you are welcome to continue to mine in order to keep test load on the network. Mined coins won't have any value or reward, but may be useful in Phase 2 for transactions.
 
 Testnet Phase 2 will be announced in a few weeks. Participation Goals and Rewards are under consideration.
 
