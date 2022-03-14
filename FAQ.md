@@ -11,7 +11,7 @@
   - If you are paying server rent or have high electricity bills, you can stop or reduce mining.
 
   - You may want to back up your wallets (accounts) on machines you pause or stop or quit renting, in order to retain your Testnet Phase 1 IRON coins.
-     - You can do that with the CLI command: `ironfish accounts:export AccountName`, where AccountName is "Default" or whatever your active account name is, if you created one with a unique name.
+     - You can do that with the CLI command: `ironfish accounts:export AccountName`, where AccountName is "default" or whatever your active account name is, if you created one with a unique name.  You can see your active account name by `ironfish accounts:list`.
 
 However, **you are welcome to continue to mine** to continue to stress-test the network. 
   - Newly mined coins after 11 March won't have any value or reward, but may be useful in Phase 2 for transaction testing, etc.
