@@ -100,8 +100,7 @@
    - Q. How long will it take my machine to mine a block?
    - A. Use the Beta Hashrate Calculator on the unofficial partner site https://ironfishnet.com
           - Enter the long number in parenthesis from your miner's hashrate line (raw hashrate)
-      - The calculator provides a statistical estimate. Your results may vary due to randomness and luck.  
-
+      - The calculator provides a statistical estimate. Your results may vary due to randomness and luck.
    - Q. Can I combine machines to get more hashrate?
    - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
    - Q. What if I want more Testnet points faster than I'm getting them from mining?
