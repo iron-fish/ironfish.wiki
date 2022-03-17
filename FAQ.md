@@ -19,7 +19,7 @@ However, **you are welcome to continue to mine** to continue to stress-test the 
 ### Testnet Phase 2 will be announced in a few weeks. 
   - Participation Goals and Rewards are under consideration.
 
-### To get updates, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
+### To get updates about Phase 2, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
 
 You can also visit the [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord Channel to see updates.
 
