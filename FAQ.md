@@ -1,12 +1,12 @@
 # Questions
 
-## UPDATE - Testnet Phase 1 (mining, community, promotion) and rewards points ended Friday 11mar22.
+## UPDATE - Testnet Phase 1 (mining, community, promotion) and rewards points ended Friday 11mar22 at block 150,000.
   - Contributions are under review by the Team. 
   - Please be patient, it will take several days or maybe more than a week for them to review hundreds of recent submissions. Thanks!
 
 **OK to Pause Mining**
 
-  - There are no more mining rewards, and Phase 2 will have a different focus than mining.
+  - There are no more mining rewards after block 150,000, and Phase 2 will have a different focus than mining.
 
   - If you are paying server rent or have high electricity bills, you can stop or reduce mining.
 
