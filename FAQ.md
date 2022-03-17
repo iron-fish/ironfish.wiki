@@ -1,8 +1,8 @@
 # Questions
 
 ## UPDATE - Testnet Phase 1 (mining, community, promotion) and rewards points ended Friday 11mar22 at block 150,000.
-  - Contributions are under review by the Team. 
-  - Please be patient, it will take several days or maybe more than a week for them to review hundreds of recent submissions. Thanks!
+  - Prior contributions entered by noon PST / 20:00 UTC Saturday are under review by the Team. 
+  - Please be patient, it will likely take more than a week for the Team to review over 1000 recent submissions. Thanks!
 
 **OK to Pause Mining**
 
