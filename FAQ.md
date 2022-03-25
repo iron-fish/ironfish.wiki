@@ -22,6 +22,9 @@ However, **you are welcome to continue to mine** to continue to stress-test the 
 
 ### To get updates about Phase 2, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
 
+  - The next Pulse Chat will be Friday 8 April at 12:00 PDT. 
+  - See the "1 event" at the top of the left frame in the [Iron Fish Discord](https://discord.gg/wycaHB9y)  
+
 You can also visit the [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord Channel to see updates.
 
 To view the Monthly Pulse chat, summary, and recording from Friday, 11 March 2022, visit the [#monthly-pulse-chat](https://discord.com/channels/771503434028941353/910978541556994098) channel.
