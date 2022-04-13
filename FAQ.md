@@ -30,7 +30,7 @@ More details to be shared on our website soon!
 
 To view the prior Monthly Pulse chat, summary, and recording from Friday, 11 March 2022, visit the [#monthly-pulse-chat](https://discord.com/channels/771503434028941353/910978541556994098) channel.
 
-  - Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 noon US Pacific Daylight Time (PDT = California) = 19:00 UTC  
+  - Monthly Pulse audio calls are held on the 2nd Friday of each month at 11:30 US Pacific Daylight Time (PDT = California) = 18:30 UTC  
 
 
 ### How long will the incentivized testnet run for?
