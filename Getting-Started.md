@@ -126,10 +126,12 @@
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
 #### 9. **Updating Iron Fish**
+ - If you installed Iron Fish using the new command `npm -g install ironfish', run it again. 
 
-Note that this is for updating installations from source
 
-Run all commands from the root (top-level) Iron Fish directory. If you are unsure, if you do `ls` or `dir`, you should see files like `CODE_OF_CONDUCT.md` and `CONTRIBUTING.md`
+ - **If you [installed from source code](https://ironfish.network/docs/onboarding/installation-iron-fish#from-source),
+
+   - Run all commands from the root (top-level) Iron Fish directory. If you are unsure, if you do `ls` or `dir`, you should see files like `CODE_OF_CONDUCT.md` and `CONTRIBUTING.md`
 
 1. Update your local code from GitHub (example using `git` cli, whatever method you got the code from GitHub originally should work)
     1. `git fetch`
@@ -138,7 +140,9 @@ Run all commands from the root (top-level) Iron Fish directory. If you are unsur
 1. `yarn install`
 1. `yarn build`
 
-If for some reason the first 2 `git` commands fail, or you are unsure, you can always delete the folder and download from GitHub again, following the instructions from the README.
+   - If for some reason the first 2 `git` commands fail, or you are unsure, you can always delete the folder and download from GitHub again, following the instructions from the README.
+
+
 
 #### 10. **References:** 
 
