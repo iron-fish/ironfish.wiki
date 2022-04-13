@@ -32,6 +32,11 @@
 
 
 #### 2. **Install Iron Fish** 
+   - There is a newer simpler method for Windows & Linux. It may change slightly before Phase 2.
+       - Install a command-line Git client.
+         - One option on Windows is:  https://git-scm.com/download/win     
+       - Run `npm -g install ironfish'  
+
    - https://ironfish.network/docs/onboarding/installation-iron-fish  
    - _CPU mining only, no GPU required_ 
    - There are installation options for:
@@ -40,10 +45,7 @@
        - From source code on Windows, Linux, or Mac M1
           - Via Git client, or
           - Download and unzip source files
-   - There is a newer simpler method for Windows & Linux. It may change slightly before Phase 2.
-       - Install a command-line Git client.
-         - One option on Windows is:  https://git-scm.com/download/win     
-       - Run `npm -g install ironfish'  
+
 
 
 #### 3. **Configure your node to use your blockGraffiti from your Testnet registration**  
