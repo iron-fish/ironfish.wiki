@@ -32,17 +32,20 @@
 
 
 #### 2. **Install Iron Fish** 
-   - There is a newer simpler method for Windows & Linux. It may change slightly before Phase 2.
+ 
+   - _CPU mining only, no GPU required_  
+
+   - There is a newer method for Windows & Linux, simpler than installing from source. It may change slightly before Phase 2.
        - Install a command-line Git client.
          - One option on Windows is:  https://git-scm.com/download/win     
        - Run `npm -g install ironfish'  
-
-   - https://ironfish.network/docs/onboarding/installation-iron-fish  
-   - _CPU mining only, no GPU required_ 
-   - There are installation options for:
-       - Native on Intel Mac via Homebrew
+ 
+   - Earlier installation methods described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
+ 
+     - There are installation options for:
+       - [Native on Intel Mac via Homebrew (still the easiest method for Intel Macs)](https://ironfish.network/docs/onboarding/installation-iron-fish#homebrew)  
        - Docker on Windows or Linux
-       - From source code on Windows, Linux, or Mac M1
+       - From source code on Windows, Linux, or Mac M1 (new npm method above is easier than this)
           - Via Git client, or
           - Download and unzip source files
 
@@ -88,6 +91,14 @@
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
+
+   - NEW: Mining Pool support is now native in Iron Fish (best to be on ver 0.1.29 = current as of 13april22)  
+      - You can start your own pool, or participate in the main Iron Fish pool.  
+      - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
+      - Main Iron Fish pool is a good option for small miners (e.g. 1-2 machines).  
+      - For more info, see: https://github.com/iron-fish/ironfish/releases/tag/v0.1.26  
+    - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)  
+
  
 #### 6. **Mining FAQs** 
    - Q. How can I know if my miner is working?
