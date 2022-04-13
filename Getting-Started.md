@@ -1,6 +1,6 @@
 ## Announcement: Testnet Phase 1 ended on Friday 11 March, at Block 150,000.
  - Thank you to all who have mined and contributed!! 
- - See more info on the [FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2 in a few weeks.  
+ - See more info on the [FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2 to be announced in mid April.  
  - The date for Phase 2 is not set yet.  
 
  - How to get notified about Phase 2 [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
@@ -8,7 +8,7 @@
 ## Overview and Table of Contents: 
 1.   **[Sign up for the Testnet](#1-sign-up-for-the-testnet)**  
 1.   **[Install Iron Fish](#2-Install-Iron-Fish)**  
-1.   **[Configure your node to use your blockGraffi from your Testnet registration](#3-Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
+1.   **[Configure your node to use your blockGrafitti from your Testnet registration](#3-Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
 1.   **[Start your node process, wait for it to sync with the blockchain](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
 1.   **[Start Mining](#5-start-mining)**  
 1.   **[Mining FAQs](#6-mining-faqs)**  
@@ -22,7 +22,7 @@
    - Visit https://testnet.ironfish.network/signup and register
    - Q. What should I put for my Graffiti?
    - A. It doesn't matter. It's like a nickname or label. 
-      - **The graffiti is how we credit you for mined blocks.  Your node/miner must use it.**  
+      - **The graffiti is how we credit you for mined blocks and other incentivized activities.  Your node/miner must use it.**  
       - You could use your Discord handle, or something completely different, unique to you.
       - Maximum graffiti length is 32 chars. 
       - The registration page checks that your graffiti is unique.
