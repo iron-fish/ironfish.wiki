@@ -92,7 +92,7 @@
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
-         - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8=core CPU)
+         - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8-core CPU)
 
    - NEW: Mining Pool support is now native in Iron Fish (Use ver 0.1.29 = current as of 13april22)  
       - You can start your own pool, or participate in the main Iron Fish pool.  
