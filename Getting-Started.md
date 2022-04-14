@@ -77,7 +77,7 @@
 
 #### 4. **Start your Node process and wait for sync to complete**  
    - Type one of these in a terminal window:  
-      - Mac: `ironfish start`
+      - On an Intel Mac or system installed with new `npm` method above: `ironfish start`
       - If installed from source: `yarn start start`
 
       - Once started, a new node will **sync with the blockchain for at least 2 hours**, up to several hours
@@ -92,8 +92,9 @@
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
+         - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8=core CPU)
 
-   - NEW: Mining Pool support is now native in Iron Fish (best to be on ver 0.1.29 = current as of 13april22)  
+   - NEW: Mining Pool support is now native in Iron Fish (Use ver 0.1.29 = current as of 13april22)  
       - You can start your own pool, or participate in the main Iron Fish pool.  
       - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
       - Main Iron Fish pool is a good option for small miners (e.g. 1-2 machines).  
