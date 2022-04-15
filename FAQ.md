@@ -21,6 +21,12 @@ However, **you are welcome to continue to mine** to continue to stress-test the 
 You can learn more here: the April 8 Monthly Pulse. The recording is here: https://www.youtube.com/watch?v=msy5KHvMiGg&ab_channel=IronFish 
 More details to be shared on our website soon!
 
+    - In Phase 2, we will reward people for
+      - Finding bugs
+      - Contributing to our code base
+      - Running a node
+      - Mining and sending iron
+
 ### To get updates about Phase 2, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
 
   - Watch the [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord Channel to see updates.
