@@ -13,11 +13,9 @@
 
 **OK to Pause Mining until start of Phase 2**
 
-  - There are no more Phase 1 mining rewards after block 150,000, and Phase 2 will reward submitting transactions vs. mining blocks.
+  - There are no more Phase 1 mining rewards after block 150,000
 
-  - If you are paying server rent or have high electricity bills, you can stop or reduce mining.
-
-
+  - If you are paying server rent or have high electricity bills, you can stop or reduce mining until Phase 2  
 
 However, **you are welcome to continue to mine** to continue to stress-test the network. 
   - Newly mined coins after 11 March won't have any value or reward.
@@ -28,7 +26,7 @@ However, **you are welcome to continue to mine** to continue to stress-test the 
 You can learn more here: the April 8 Monthly Pulse. The recording is here: https://www.youtube.com/watch?v=msy5KHvMiGg&ab_channel=IronFish 
 More details to be shared on our website soon!
 
-    - In Phase 2, we will reward people for
+    - Phase 2 Overview: we will reward people for:
       - Finding bugs
       - Contributing to our code base
       - Running a node
