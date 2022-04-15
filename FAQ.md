@@ -56,7 +56,8 @@ Yes. Please see Testnet Guidelines for more details.
 **Mining no longer earns points as of 12 March 2022**  
   - See Phase 2 rules when they are published on the Testnet website
 
-  - From Testnet Phase 1: First, you must register and confirm your account via email for the incentivized testnet. You must set your graffiti in your node to be what you registered with in https://ironfish.network/. To set your graffiti in your node, see the docs section on mining.
+  - From Testnet Phase 1: First, you must register and confirm your account via email for the incentivized testnet. You must set your graffiti in your node to be what you registered with in https://ironfish.network/. 
+  - More info in the [Getting Started](https://github.com/iron-fish/ironfish/wiki/Getting-Started) page of this Wiki on registering and configuring your node  
 
 ### Is there a GPU miner?
 There is currently no official GPU miner, but there’s nothing stopping you from working on it!
