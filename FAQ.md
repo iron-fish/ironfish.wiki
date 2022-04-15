@@ -82,4 +82,8 @@ Recommended minimum requirements from other members in the community are:
 Testnet Phase 2 (April or May 2022?) may have different requirements or recommended configurations. Stay tuned.
 
 ### I mined a block, but I'm not getting points for it. Why is that?
-Even if your miner successfully mined a block, there's a chance that someone else has mined a competing heavier block that the network has chosen over your block. This is the difference of a block being on a fork versus on the main (or canonical) chain. Only blocks accepted as part of the canonical chain earn you points.
+  - No mining points are earned after 11 March 22, when Testnet Phase 1 ended
+
+ - Applies to the output of `ironfish accounts:balance`: why is "Amount available to spend" sometimes less than "Balance"?
+
+  - Even if your miner successfully mined a block, there's a chance that someone else has mined a competing heavier block that the network has chosen over your block. This is the difference of a block being on a fork versus on the main (or canonical) chain. Only blocks accepted as part of the canonical chain earn you coins that are "available to spend".
