@@ -1,5 +1,12 @@
 # Questions
 
+## Wen token, ser?
+   - There is no pre-sale.  Anyone offering to sell you IRON is a scammer.  
+   - Please report the Discord user details (@name#number) in [#report-scams](https://discord.com/channels/771503434028941353/923301303420084224)
+     - This helps us ban them
+   - Advice: disable "allow direct messages from server members", in your Discord settings for Iron Fish  
+     -  Gear in lower left in your Profile, Privacy & Safety tab
+
 ## UPDATE - Testnet Phase 1 (mining, community, promotion) and rewards points ended Friday 11March22 at block 150,000.
   - Prior contributions entered by noon PST / 20:00 UTC Saturday 12Mar were reviewed by the Team and leaderboard points were added. 
   - No points will be given for new contributions during this time between Phases
