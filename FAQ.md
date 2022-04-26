@@ -30,7 +30,7 @@ More details to be shared on our website soon!
       - Finding bugs
       - Contributing to our code base
       - Running a node
-      - Mining and sending iron
+      - Sending IRON in transactions, which will require mining to get the IRON
 
 ### To get updates about Phase 2, visit the [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel and select the notifications you want to receive.
 
