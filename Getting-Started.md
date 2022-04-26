@@ -8,7 +8,7 @@
       - Finding bugs
       - Contributing to our code base
       - Running a node
-      - Mining and sending iron
+      - Sending IRON in transactions, which will require mining to get the IRON
 
  - How to get notified about Phase 2 [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
