@@ -8,7 +8,7 @@
       - Finding bugs
       - Contributing to our code base
       - Running a node
-      - Sending IRON in transactions, which will require mining to get the IRON
+      - Sending testnet IRON in transactions, which will require mining to get the IRON
 
  - How to get notified about Phase 2 [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
@@ -43,11 +43,14 @@
    - _CPU mining only, no GPU required_  
 
    - There is a newer method for Windows & Linux, simpler than installing from source. It may change slightly before Phase 2.
-       - Install a command-line Git client.
-          - One option on Windows is:  https://git-scm.com/download/win     
+       - Install current Node 16.x from https://nodejs.org/en/download/
+          -- **Important:** check the box for "Also Install required tools" so you get Chocolatey (on Windows), Python and NPM.
+       - Install a command-line Git client.  
+          - One option on Windows is:  https://git-scm.com/download/win    
+             - Take the defaults
        - Run `npm -g install ironfish'  
  
-   - Earlier installation methods described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
+   - Earlier installation methods are described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
  
      - There are installation options for:
        - [Native on Intel Mac via Homebrew (still the easiest method for Intel Macs)](https://ironfish.network/docs/onboarding/installation-iron-fish#homebrew)  
