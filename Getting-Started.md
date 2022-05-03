@@ -63,8 +63,8 @@
 
 #### 3. **Configure your node to use your blockGraffiti from your Testnet registration**  
    - _**Setting your graffiti in the node** is **very important**_   
-   - **Without it**, blocks you mine **will not be credited to you**, and **cannot be retroactively added**. 
-   - Your blocks are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined.
+   - **Without it**, transactions you submit **will not be credited to you**, and **cannot be retroactively added**. 
+   - Your mined blocks and transactions your node submits are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined or transaction is submitted.
 
    - Run `ironfish testnet` in a terminal window
       - If you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet`
