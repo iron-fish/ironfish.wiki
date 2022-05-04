@@ -1,5 +1,7 @@
 The Iron Fish RPC protocol is a JSON protocol used to communicate with the node over TCP, or IPC. It follows a request response model similar to HTTP, except that it also allows a third type of message which are streaming responses.
 
+If you want to see what the format of the messages are, it's best to inspect our TCP RPC adapter. https://github.com/iron-fish/ironfish/blob/staging/ironfish/src/rpc/adapters/tcpAdapter.ts
+
 ## node/getStatus
 
 ### Request to Node
