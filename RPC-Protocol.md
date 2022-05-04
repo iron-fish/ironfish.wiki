@@ -1,5 +1,6 @@
 ## node/getStatus
 
+### Request to Node
 ```json
 {
     "type": "message",
@@ -10,6 +11,7 @@
 }
 ```
 
+### Response from Node
 ```json
 {
     "type": "message",
@@ -28,6 +30,9 @@
 }
 ```
 
+## miner/blockTemplateStream
+
+### Request to Node
 ```json
 {
     "type": "message",
@@ -38,6 +43,7 @@
 }
 ```
 
+### Response from Node
 ```json
 {
     "type": "stream",
