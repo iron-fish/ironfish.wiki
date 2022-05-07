@@ -2,7 +2,7 @@
  - Thank you to all who have mined and contributed!! 
  - See more info on the [FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2.
 
- - The date for Phase 2 is not set yet, but news is coming soon (mid-April).  
+ - The date for Phase 2 is not set yet, but news is coming soon (early-mid May).  
  
    - In Phase 2, we will reward people for
       - Finding bugs
