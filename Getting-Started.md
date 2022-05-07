@@ -1,6 +1,9 @@
 ## Announcement: Testnet Phase 1 ended on Friday 11 March, at Block 150,000.
  - Thank you to all who have mined and contributed!! 
- - See more info on the [FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2.
+
+ - Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about
+
+ - See also more info on the [FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2.
 
  - The date for Phase 2 is not set yet, but news is coming soon (early-mid May).  
  
