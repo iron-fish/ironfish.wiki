@@ -11,9 +11,7 @@
    - you will need that to collect points
  
 
- - See also more info on the [Wiki FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2.
-
-    - In Phase 2, we will reward people for
+   - In Phase 2, we will reward people for
       - Finding bugs
       - Contributing to our code base
       - Running a node
