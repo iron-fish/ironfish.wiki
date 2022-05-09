@@ -187,7 +187,7 @@
    - Q. Can I combine machines to get more hashrate?
    - A. Yes.  Easiest way is to configure your blockGraffiti into the node on each machine. 
        - Better way is to combine them in a mining pool - your own, or the Iron Fish one.  
-           - See   **General mining pool recommendations** above
+           - See   [**General mining pool recommendations**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#general-mining-pool-recommendations) above  
    - Q. What if I want more Testnet points faster than I'm getting them submitting transactions from coins I've mined?
    - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
        - You need to request points for Submitting Pull Requests or Bugs using the buttons on that page.
