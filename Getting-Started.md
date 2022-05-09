@@ -146,8 +146,9 @@
 
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
-      - you can find your <account-public-address> by typing ` ironfish accounts:export` in another terminal window.
-          - Copy the long string of numbers labeled **`publicAddress`** (without the quotes)
+      - you can find your <account-public-address> by typing ` ironfish accounts:publickey` in another terminal window.
+          - Copy the long string of numbers that's returned after `Account: default, public key:`
+          - enter it into the miners:start command above.
 
        _Reminder: If your machines located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
 
