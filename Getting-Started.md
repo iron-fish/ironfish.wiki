@@ -56,7 +56,7 @@
        - Install a command-line Git client.  
           - One option on Windows is:  https://git-scm.com/download/win    
              - Take the defaults
-       - Run `npm -g install ironfish'  
+       - Run `npm -g install ironfish`  The same command is used for updating.    
  
    - Earlier installation methods are described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
  
@@ -112,6 +112,13 @@
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
          - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8-core CPU)
+         - Default view no longer shows hashrate updated every few seconds. It shows this once:  
+             -      Listening to node for new blocks  
+           - Then it shows updates only when you win a block:  
+             - `Found block: 0000000006189501 3528 55.02 MH/s`  
+             - `Block submitted successfully! 55.02 MH/s`
+         - If you want to see hashrate displayed continuously, add `-v` in the string.
+             Example: `ironfish miners:start -t -1 -v`  
 
    - NEW: Mining Pool support is now native in Iron Fish (Use ver 0.1.31 = current as of 9may22)  
       - You can start your own pool, or participate in the main Iron Fish pool.  
@@ -123,15 +130,15 @@
     - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)
 
   #### General mining pool recommendations
-  There are 2 options to participate in pool: your own pool where you can add all your machines to pool, other option is to participate in the official Ironfish pool.
+  There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
   
   1) Your own local pool:
      - First of all you need to run Ironfish node and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**
-     - Next step is to run mining pool with no payouts (since you running only your machines).
+     - Next step is to run mining pool with no payouts (since you are running only your machines).
        Use this command to set up pool: 
 
        `ironfish miners:pools:start --no-payouts`
-     - Now you almost done and can make connection to your pool:
+     - Now you are almost done and can make connection to your pool:
 
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
@@ -139,7 +146,7 @@
        _Reminder: If your machines located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
 
   2) Official Ironfish Pool
-     - If you want to connect to official pool you don't need to run you own node, just create account and start miner with this command:
+     - If you want to connect to official pool you don't need to run your own node, just create account and start miner with this command:
 
 
        `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`
@@ -148,9 +155,19 @@
  
 #### 6. **Mining FAQs** 
    - Q. How can I know if my miner is working?
-   - A. It will show something like this on the terminal window:
-     - `Starting to mine with 16 threads`
-     - `Mining block 127375 on request 17910... | 60.09 MH/s (60099999)`  This will update about once per second.
+   - A. After you run a command like: ironfish miners:start -t 15
+     - It will show '"starting to mine" and confirm the graffiti it is using (important to match yours!):  
+       - `Starting to mine with graffiti: ProductGuy connecting to node`
+       - `Connecting to node...`  
+       - `Successfully connected to node`  
+       - `Listening to node for new blocks`  
+
+      - You won't see anything else until your machine wins a block.  You can confirm activity by checking that your CPU is busy.
+     - Alternatively, you can enable `-v` "verbose" option to show Hashrate every few seconds, like on v.0.1.29 and earlier:
+       - `ironfish miners:start -t 15 -v`
+       - Then ever few seconds you will see a line like this:
+         - new work 00000000047a6af7588a12727000ef2cd070b58118ba867d180e33868d5f96b1 1683 58.80 MH/s
+
    - Q. If I stop my miner and restart it, will I lose anything?
    - A. No, only a gap in hashpower for as many minutes as it's stopped.
        - Your submitted transactions are safe and permanent on the blockchain. 
@@ -169,9 +186,9 @@
       - The calculator provides a statistical estimate. Your results may vary due to randomness and luck.
    - Q. Can I combine machines to get more hashrate?
    - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
-   - Q. What if I want more Testnet points faster than I'm getting them from mining?
+   - Q. What if I want more Testnet points faster than I'm getting them submitting transactions from coins I've mined?
    - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
-       - You need to request points for those activities using the buttons on that page.
+       - You need to request points for Submitting Pull Requests or Bugs using the buttons on that page.
        - It may take a few days to receive points; the Developers are improving the code _and_ reviewing many submissions
           - Please be patient with them. Thanks!
 
