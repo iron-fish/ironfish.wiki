@@ -1,5 +1,6 @@
 ## Announcement: - Phase 2 begins (and points start accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC
  - The network will be reset at that time, meaning 0 height new blockchain
+     - Everyone starts with 0 mined blocks in Phase 2.  You Phase 1 incentive points are safe.
 
  - Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about
  
