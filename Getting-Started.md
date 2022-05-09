@@ -120,8 +120,31 @@
 
       - Main Iron Fish pool is a good option for small miners (e.g. 1-2 machines).  
       - For more info, see: https://github.com/iron-fish/ironfish/releases/tag/v0.1.26  
-    - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)  
+    - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)
 
+  #### General mining pool recommendations
+  There are 2 options to participate in pool: your own pool where you can add all your machines to pool, other option is to participate in the official Ironfish pool.
+  
+  1) Your own local pool:
+     - First of all you need to run Ironfish node and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**
+     - Next step is to run mining pool with no payouts (since you running only your machines).
+       Use this command to set up pool: 
+
+       `ironfish miners:pools:start --no-payouts`
+     - Now you almost done and can make connection to your pool:
+
+
+       `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
+
+       _Reminder: If your machines located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
+
+  2) Official Ironfish Pool
+     - If you want to connect to official pool you don't need to run you own node, just create account and start miner with this command:
+
+
+       `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`
+
+   
  
 #### 6. **Mining FAQs** 
    - Q. How can I know if my miner is working?
