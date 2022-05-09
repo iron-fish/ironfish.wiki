@@ -42,7 +42,10 @@
       - Maximum graffiti length is 32 chars. 
       - The registration page checks that your graffiti is unique.
    - Q. How can I verify my registration and graffiti?
-   - A. Log into the [Leaderboard](https://testnet.ironfish.network/leaderboard). Search for your graffiti, click into your line, view your individual page.
+   - A. Log into the [Leaderboard](https://testnet.ironfish.network/leaderboard). 
+       - Search for your graffiti, click into your line, view your individual page.  
+       - That whole URL is your **`User ID`** that you will use below with `testnet` command.  
+
       - Tip: you can bookmark your Leaderboard page (ending in your user ID number) to easily see your points  
 
 
@@ -74,11 +77,11 @@
    - **Without it**, transactions you submit **will not be credited to you**, and **cannot be retroactively added**. 
    - Your submitted transactions are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined or transaction is submitted.
 
-   - Run `ironfish testnet` in a terminal window
+   - Run `ironfish testnet` in a terminal window, and enter your User ID (**not** your Graffiti)  
       - If you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet`
-   - The `User ID` it is asking you for is the URL to your testnet user, like `https://testnet.ironfish.network/users/1080`
+   - The **`User ID`** it is asking you for is the **URL** to your testnet user, like `https://testnet.ironfish.network/users/1080`
    - Q. How can I find my User ID?
-   - A. Find your user ID by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
+   - A. Find your **`user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
 
    - Q. How can I check that my graffiti was set correctly in my node?
    - A. View it by running `ironfish config:show` from a terminal window 
@@ -142,6 +145,8 @@
 
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
+      - you can find your <account-public-address> by typing ` ironfish accounts:export` in another terminal window.
+          - Copy the long string of numbers labeled **`publicAddress`** (without the quotes)
 
        _Reminder: If your machines located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
 
