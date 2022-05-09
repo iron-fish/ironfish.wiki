@@ -117,8 +117,8 @@
            - Then it shows updates only when you win a block:  
              - `Found block: 0000000006189501 3528 55.02 MH/s`  
              - `Block submitted successfully! 55.02 MH/s`
-         - If you want to see hashrate displayed continuously, add `-v` in the string.
-             Example: `ironfish miners:start -t -1 -v`  
+         - If you want to see hashrate displayed continuously, add `-v` in the string.  
+             - Example: `ironfish miners:start -t -1 -v`  
 
    - NEW: Mining Pool support is now native in Iron Fish (Use ver 0.1.31 = current as of 9may22)  
       - You can start your own pool, or participate in the main Iron Fish pool.  
