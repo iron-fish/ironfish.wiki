@@ -12,11 +12,11 @@
    - you will need that to collect points
  
 
-   - In Phase 2, we will reward people for
-      - Finding bugs
-      - Contributing to our code base
-      - Running a node
-      - Sending testnet IRON in transactions, which will require mining to get the IRON
+ - In Phase 2, we will reward people for
+    - Finding bugs
+    - Contributing to our code base
+    - Running a node
+    - Sending testnet IRON in transactions, which will require mining to get the IRON
 
  - How to get notified about Phase 2 and releases [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
