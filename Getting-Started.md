@@ -185,7 +185,9 @@
           - Enter the long number in parenthesis from your miner's hashrate line (raw hashrate)
       - The calculator provides a statistical estimate. Your results may vary due to randomness and luck.
    - Q. Can I combine machines to get more hashrate?
-   - A. Yes, simply configure your blockGraffiti into the node on each machine. They will mine independently and combine results in your Leaderboard entry  
+   - A. Yes.  Easiest way is to configure your blockGraffiti into the node on each machine. 
+       - Better way is to combine them in a mining pool - your own, or the Iron Fish one.  
+           - See   **General mining pool recommendations** above
    - Q. What if I want more Testnet points faster than I'm getting them submitting transactions from coins I've mined?
    - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
        - You need to request points for Submitting Pull Requests or Bugs using the buttons on that page.
