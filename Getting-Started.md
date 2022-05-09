@@ -1,19 +1,24 @@
-## Announcement: Testnet Phase 1 ended on Friday 11 March, at Block 150,000.
- - Thank you to all who have mined and contributed!! 
+## Announcement: - Phase 2 begins (and points start accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC
+ - The network will be reset at that time, meaning 0 height new blockchain
 
  - Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about
-
- - See also more info on the [FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2.
-
- - The date for Phase 2 is not set yet, but news is coming soon (early-mid May).  
  
-   - In Phase 2, we will reward people for
+     - Please read Phase 2 FAQs here: https://testnet.ironfish.network/faq
+
+ - If you registered in Phase 1, you are already registered for Phase 2. 
+ - If you never registered, go to the sign-up page above and register an email and blockGraffiti
+   - you will need that to collect points
+ 
+
+ - See also more info on the [Wiki FAQ page](https://github.com/iron-fish/ironfish/wiki/FAQ) about the transition from Phase 1 to future Phase 2.
+
+    - In Phase 2, we will reward people for
       - Finding bugs
       - Contributing to our code base
       - Running a node
       - Sending testnet IRON in transactions, which will require mining to get the IRON
 
- - How to get notified about Phase 2 [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
+ - How to get notified about Phase 2 and releases [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
 ## Overview and Table of Contents: 
 1.   **[Sign up for the Testnet](#1-sign-up-for-the-testnet)**  
