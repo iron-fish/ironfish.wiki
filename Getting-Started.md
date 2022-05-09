@@ -36,7 +36,7 @@
    - Visit https://testnet.ironfish.network/signup and register
    - Q. What should I put for my Graffiti?
    - A. It doesn't matter. It's like a nickname or label. 
-      - **The graffiti is how we credit you for mined blocks and other incentivized activities.  Your node/miner must use it.**  
+      - **The graffiti is how we credit you for submitting transactions and other incentivized activities.  Your node/miner must use it.**  
       - You could use your Discord handle, or something completely different, unique to you.
       - Maximum graffiti length is 32 chars. 
       - The registration page checks that your graffiti is unique.
@@ -71,7 +71,7 @@
 #### 3. **Configure your node to use your blockGraffiti from your Testnet registration**  
    - _**Setting your graffiti in the node** is **very important**_   
    - **Without it**, transactions you submit **will not be credited to you**, and **cannot be retroactively added**. 
-   - Your mined blocks and transactions your node submits are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined or transaction is submitted.
+   - Your submitted transactions are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined or transaction is submitted.
 
    - Run `ironfish testnet` in a terminal window
       - If you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet`
@@ -129,7 +129,7 @@
      - `Mining block 127375 on request 17910... | 60.09 MH/s (60099999)`  This will update about once per second.
    - Q. If I stop my miner and restart it, will I lose anything?
    - A. No, only a gap in hashpower for as many minutes as it's stopped.
-       - Your mined blocks are safe and permanent on the blockchain. 
+       - Your submitted transactions are safe and permanent on the blockchain. 
        - Your Testnet points are captured automatically from the blockchain when you mine a block and are logged into the Leaderboard.
        - Your node will retain your block count and IRON tokens in your local Account.
 
@@ -161,7 +161,7 @@
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
 #### 9. **Updating Iron Fish**
- - If you installed Iron Fish using the new command `npm -g install ironfish', run it again. 
+ - If you installed Iron Fish using the new command `npm -g install ironfish', run it again to update.
 
 
  - **If you [installed from source code](https://ironfish.network/docs/onboarding/installation-iron-fish#from-source),
