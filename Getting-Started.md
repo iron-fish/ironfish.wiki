@@ -5,8 +5,9 @@
  
      - Please read Phase 2 FAQs here: https://testnet.ironfish.network/faq
 
- - If you registered in Phase 1, you are already registered for Phase 2. 
- - If you never registered, go to the sign-up page above and register an email and blockGraffiti
+ - If you registered in Phase 1, you are already registered for Phase 2.  
+
+ - If you never registered, go to the info page above, click Sign Up, register an email and blockGraffiti
    - you will need that to collect points
  
 
@@ -102,7 +103,9 @@
          - You can check status of your node in a separate terminal window with the command `ironfish status -f`
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
    
-#### 5. **Start Mining**
+#### 5. **Start Mining**   - you can mine solo or in a pool  
+
+   -  Solo mining (same as Phase 1).  
    -  After sync is complete, you can start a miner process in another terminal window: 
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
      - Maximize mining power with `miners:start -t -1`
@@ -111,9 +114,11 @@
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
          - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8-core CPU)
 
-   - NEW: Mining Pool support is now native in Iron Fish (Use ver 0.1.29 = current as of 13april22)  
+   - NEW: Mining Pool support is now native in Iron Fish (Use ver 0.1.31 = current as of 9may22)  
       - You can start your own pool, or participate in the main Iron Fish pool.  
       - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
+      -  Pool mining benefit: no duplicate work for multiple mining machines or miner instances on high-core-count CPUs  
+
       - Main Iron Fish pool is a good option for small miners (e.g. 1-2 machines).  
       - For more info, see: https://github.com/iron-fish/ironfish/releases/tag/v0.1.26  
     - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)  
