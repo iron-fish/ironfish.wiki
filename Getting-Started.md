@@ -81,7 +81,8 @@
       - If you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet`
    - The **`User ID`** it is asking you for is the **URL** to your testnet user, like `https://testnet.ironfish.network/users/1080`
    - Q. How can I find my User ID?
-   - A. Find your **`user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line
+   - A. Find your **`user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line.  
+      - Then **copy the URL of that page**, which ends in your User Number. The **URL** is your `User ID`
 
    - Q. How can I check that my graffiti was set correctly in my node?
    - A. View it by running `ironfish config:show` from a terminal window 
