@@ -133,12 +133,12 @@
   There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
   
   1) Your own local pool:
-     - First of all you need to run Ironfish node and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**
+     - First of all you need to run Ironfish node on your main machine and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**
      - Next step is to run mining pool with no payouts (since you are running only your machines).
        Use this command to set up pool: 
 
        `ironfish miners:pools:start --no-payouts`
-     - Now you are almost done and can make connection to your pool:
+     - Now you are almost done and can make connection to your pool from every machine you have:
 
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
