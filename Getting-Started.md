@@ -107,7 +107,7 @@
    - Your submitted transactions are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined or transaction is submitted.
 
    - Run `ironfish testnet` in a terminal window, hit <Enter>  
-         - OR, if you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet <Enter>`  
+         - OR, if you installed from source, cd to the ironfish-cli directory and run `yarn start:once testnet <Enter>`  
       - You will be prompted:
     -  `Enter the user graffiti or url to a testnet user like https://testnet.ironfish.network/users/1080`  
     -  `User Graffiti or URL:`  
