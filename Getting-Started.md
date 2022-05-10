@@ -65,7 +65,7 @@
 
    -  **Windows:**  
        - Install current Node 16.x from https://nodejs.org/en/download/
-          -- **Important:** check the box for "Also Install required tools" so you get Chocolatey (on Windows), Python and NPM.
+          -- **Important:** check the box for **"Also Install required tools"** so you get Chocolatey and Python.
        - Install a command-line Git client.  
           - One option on Windows is:  https://git-scm.com/download/win    
              - Take the defaults
