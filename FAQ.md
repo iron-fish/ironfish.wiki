@@ -18,11 +18,13 @@
       - Sending IRON in transactions, which will require mining to get the IRON
 
 ### How can I get news?   
+  
+  - Follow [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel
+ 
   - Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 PM US Pacific Daylight Time (PDT = California) = 19:00 UTC  
-  - Next one is May 13  
+  - Next one is May 13   
   - See the 1 Event at the top of the Discord channel list  
-
- - Follow [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel  
+  
  
 
 
