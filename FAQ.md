@@ -24,9 +24,9 @@
   - Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 PM US Pacific Daylight Time (PDT = California) = 19:00 UTC  
      - Next one is May 13   
      - See the 1 Event at the top of the Discord channel list  
-  
- 
 
+     - How to get notified about Phase 2 and releases [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
+  
 
 ### How long will the incentivized testnet run for?
 The testnet will run until the Iron Fish node is stable, feature-complete, and ready for mainnet 🎉 
