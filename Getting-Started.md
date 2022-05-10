@@ -1,8 +1,11 @@
-## Announcement: - Phase 2 begins (and points start accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC
- - **The network will be reset at that time**, meaning 0 height new blockchain
-     - Everyone starts with 0 mined blocks in Phase 2.  Your Phase 1 incentive points are safe.
+  
+  
+## Announcement: - Phase 2 begins (and points start accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC  
 
  - When Phase 2 launches, **we will reset the chain**, and there will be **another mandatory update** with a new genesis block.
+     - Everyone starts with 0 mined blocks in Phase 2.  
+     - No carry-over of old coins.
+     - Your Phase 1 incentive points are safe.
 
  - **Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about**
  
@@ -57,15 +60,33 @@
  
    - _CPU mining only, no GPU required_  
 
-   - There is a newer method for Windows & Linux, simpler than installing from source. It may change slightly before Phase 2.
+   - There is a **new simpler installation method for Windows & Linux**, easier than installing from source.  
+       - It uses Node and the `**npm**` command in a terminal window.
+
+   -  **Windows:**  
        - Install current Node 16.x from https://nodejs.org/en/download/
           -- **Important:** check the box for "Also Install required tools" so you get Chocolatey (on Windows), Python and NPM.
        - Install a command-line Git client.  
           - One option on Windows is:  https://git-scm.com/download/win    
              - Take the defaults
-       - Run `npm -g install ironfish`  The same command is used for updating.    
+       - In a CMD window: (any directory is OK), install Iron Fish:   
+         -  `npm -g install ironfish`  
+          
+           - The same command is used for updating versions   
+     
+   - **Linux:**  
+       - Install current Node 16.x from https://nodejs.org/en/download/
+
+       - Install build-essential/base-devel package:
+         - `sudo apt update` 
+         - `sudo apt install build-essential` 
+    
+       - Install Iron Fish:
+         -  `npm -g install ironfish`  
+
+          - The same command is used for updating versions    
  
-   - Earlier installation methods are described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
+   - All official installation methods are described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
  
      - There are installation options for:
        - [Native on Intel Mac via Homebrew (still the easiest method for Intel Macs)](https://ironfish.network/docs/onboarding/installation-iron-fish#homebrew)  
