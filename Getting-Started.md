@@ -78,9 +78,12 @@
    - **Linux npm:**  
        - Install current Node 16.x from https://nodejs.org/en/download/
 
+       - Install `git`: 
+          - `sudo apt install git`
+
        - Install build-essential/base-devel package:
-         - `sudo apt update` 
-         - `sudo apt install build-essential` 
+          - `sudo apt update` 
+          - `sudo apt install build-essential` 
     
        - Install Iron Fish:
          -  `npm -g install ironfish`  
