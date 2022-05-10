@@ -44,7 +44,8 @@
    - Visit https://testnet.ironfish.network/signup and register
    - Q. What should I put for my Graffiti?
    - A. It doesn't matter. It's like a nickname or label. 
-      - **The graffiti is how we credit you for submitting transactions and other incentivized activities.  Your node/miner must use it.**  
+      - **The graffiti is how we credit you for submitting transactions and other incentivized activities.**  
+        - **Your node/miner must use it.**  
       - You could use your Discord handle, or something completely different, unique to you.
       - Maximum graffiti length is 32 chars. 
       - The registration page checks that your graffiti is unique.
@@ -63,7 +64,7 @@
    - There is a **new simpler installation method for Windows & Linux**, easier than installing from source.  
        - It uses Node and the **`npm`** command in a terminal window.
 
-   -  **Windows:**  
+   -  **Windows npm:**  
        - Install current Node 16.x from https://nodejs.org/en/download/
           -- **Important:** check the box for **"Also Install required tools"** so you get Chocolatey and Python.
        - Install a command-line Git client.  
@@ -74,7 +75,7 @@
           
            - The same command is used for updating versions   
      
-   - **Linux:**  
+   - **Linux npm:**  
        - Install current Node 16.x from https://nodejs.org/en/download/
 
        - Install build-essential/base-devel package:
@@ -108,7 +109,7 @@
     -  `Enter the user graffiti or url to a testnet user like https://testnet.ironfish.network/users/1080`  
     -  `User Graffiti or URL:`  
 
-   - The **`User ID`** it is asking you for is the **URL** to your testnet user, like `https://testnet.ironfish.network/users/1080`  
+   - The **`User ID`** it is asking you for is the **URL** to your testnet user, like `**https://testnet.ironfish.network/users/1080**`  
 
    - Q. How can I find my User ID?
    - A. Find **your `user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line.  
@@ -116,8 +117,8 @@
 
      - Paste the URL, and confirm the change if it's your correct graffiti
 
-   - Q. How can I check that my graffiti was set correctly in my node?
-   - A. View it by running `ironfish config:show` from a terminal window 
+   - Q. How can I check that my graffiti and Node Name were set correctly in my node?
+   - A. View them by running `ironfish config:show` from a terminal window 
 
   
    - **If you [installed from source code](https://ironfish.network/docs/onboarding/installation-iron-fish#from-source), you will run Ironfish commands by typing `yarn start:once <command>` instead of `ironfish <command>`**
@@ -144,11 +145,13 @@
    -  After sync is complete, you can start a miner process in another terminal window: 
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
      - Maximize mining power with `miners:start -t -1`
-         - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU
+         - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU  
+
      - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
-         - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8-core CPU)
-         - Default view no longer shows hashrate updated every few seconds. It shows this once:  
+         - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8-core CPU)  
+
+         - **NEW**: Default view **no longer shows hashrate updated every few seconds**. It shows this once:  
              -      Listening to node for new blocks  
            - Then it shows updates only when you win a block:  
              - `Found block: 0000000006189501 3528 55.02 MH/s`  
