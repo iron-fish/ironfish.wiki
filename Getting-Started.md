@@ -145,8 +145,9 @@
 #### 5. **Start Mining**   - you can mine solo or in a pool  
 
    -  Solo mining (same as Phase 1).  
-   -  After sync is complete, you can start a miner process in another terminal window: 
-   - `ironfish miners:start -t N` where N is the number of mining threads you want to run.
+   -  After sync is complete, you can start a miner process in another terminal window:  
+   - `ironfish miners:start -t N` where N is the number of mining threads you want to run.  
+
      - Maximize mining power with `miners:start -t -1`
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU  
 
@@ -188,10 +189,10 @@
           - Copy the long string of numbers that's returned after `Account: default, public key:`
           - enter it into the miners:start command above.
 
-       _Reminder: If your machines located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
+       _Reminder: If your machines are located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
 
   2) Official Ironfish Pool
-     - If you want to connect to official pool you don't need to run your own node, just create account and start miner with this command:
+     - If you want to connect to the official pool you don't need to run your own node, just create account and start miner with this command:
 
 
        `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`
