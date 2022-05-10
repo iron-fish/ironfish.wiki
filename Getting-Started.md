@@ -118,7 +118,8 @@
    - A. Find **your `user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line.  
       - Then **copy the URL of that page**, which ends in your User Number. The **URL** is your `User ID`
 
-     - Paste the URL, and confirm the change if it's your correct graffiti
+     - Paste the URL, hit Enter. 
+       - Confirm the change.  It's OK that it changes your Graffiti and Node Name.  Node Name is not used. 
 
    - Q. How can I check that my graffiti and Node Name were set correctly in my node?
    - A. View them by running `ironfish config:show` from a terminal window 
@@ -196,10 +197,11 @@
      - Now you are almost done and can make connection to your pool from every machine you have (LAN or remote):
 
 
-       `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
-      - you can find your `account-public-address` by typing ` ironfish accounts:publickey` in another terminal window.
-          - Copy the long string of numbers that's returned after `Account: default, public key:`
-          - enter it into the miners:start command above.
+       `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`  
+           
+         - you can find your `account-public-address` by typing ` ironfish accounts:publickey` in another terminal window.
+            - Copy the long string of numbers that's returned after `Account: default, public key:`
+            - enter it into the miners:start command above.
 
        _Reminder: If your machines are located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
 
