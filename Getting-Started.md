@@ -12,7 +12,7 @@
 
  - If you never registered, go to the info page above, click Sign Up, register an email and blockGraffiti
    - You will need to register in order to collect points
-   - Only 1 email and graffiti per person.  No multiple accounts!
+   - Only 1 email and graffiti per person.  **No multiple accounts!**
       - Multiple machines and miners with 1 graffiti are OK.
  
 
