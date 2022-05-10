@@ -69,4 +69,4 @@ Recommended minimum requirements from other members in the community are:
  - Similar question:
  - In the output of `ironfish accounts:balance`: why is "Amount available to spend" sometimes less than "Balance"?
 
-  - Even if your miner successfully mined a block, there's a chance that someone else has mined a competing heavier block that the network has chosen over your block. This is the difference of a block being on a fork versus on the main (or canonical) chain. Only blocks accepted as part of the canonical chain earn you coins that are "available to spend".
+  - Even if your miner successfully mined a block, there's a chance that someone else has mined a competing heavier block that the network has chosen over your block. This is the difference of a block being on a fork versus on the main (or canonical) chain. Only blocks accepted as part of the canonical chain earn you coins that are "available to spend" and submit for transactions for Testnet points.
