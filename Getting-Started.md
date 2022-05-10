@@ -153,7 +153,7 @@
 
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
-      - you can find your <account-public-address> by typing ` ironfish accounts:publickey` in another terminal window.
+      - you can find your `account-public-address` by typing ` ironfish accounts:publickey` in another terminal window.
           - Copy the long string of numbers that's returned after `Account: default, public key:`
           - enter it into the miners:start command above.
 
@@ -179,7 +179,7 @@
       - You won't see anything else until your machine wins a block.  You can confirm activity by checking that your CPU is busy.
      - Alternatively, you can enable `-v` "verbose" option to show Hashrate every few seconds, like on v.0.1.29 and earlier:
        - `ironfish miners:start -t 15 -v`
-       - Then ever few seconds you will see a line like this:
+       - Then ever few seconds you will see a line like this, with your machine's hashrate at the end.  
          - new work 00000000047a6af7588a12727000ef2cd070b58118ba867d180e33868d5f96b1 1683 58.80 MH/s
 
    - Q. If I stop my miner and restart it, will I lose anything?
