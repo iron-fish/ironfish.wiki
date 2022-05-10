@@ -151,9 +151,9 @@
      - Maximize mining power with `miners:start -t -1`
          - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU  
 
-     - Balance mining with other activities by using a positive number less than 2x the number of CPU cores.
+     - Reserve some CPU power for other activities by using a positive number **less than 2x** the number of CPU cores.
          - `-t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
-         - You may want to reserve 1 thread for node & communications (mine with 15 threads on an 8-core CPU)  
+         - You may want to reserve 1 thread for node & communications (for example start 15 threads on an 8-core CPU)  
 
          - **NEW**: Default view **no longer shows hashrate updated every few seconds**. It shows this once:  
              -      Listening to node for new blocks  
