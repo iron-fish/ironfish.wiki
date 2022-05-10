@@ -61,7 +61,7 @@
    - _CPU mining only, no GPU required_  
 
    - There is a **new simpler installation method for Windows & Linux**, easier than installing from source.  
-       - It uses Node and the `**npm**` command in a terminal window.
+       - It uses Node and the **`npm`** command in a terminal window.
 
    -  **Windows:**  
        - Install current Node 16.x from https://nodejs.org/en/download/
