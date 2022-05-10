@@ -77,12 +77,19 @@
    - **Without it**, transactions you submit **will not be credited to you**, and **cannot be retroactively added**. 
    - Your submitted transactions are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined or transaction is submitted.
 
-   - Run `ironfish testnet` in a terminal window, and enter your User ID (**not** your Graffiti)  
-      - If you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet`
-   - The **`User ID`** it is asking you for is the **URL** to your testnet user, like `https://testnet.ironfish.network/users/1080`
+   - Run `ironfish testnet` in a terminal window, hit <Enter>  
+         - OR, if you installed from source, cd to the ironfish-cli directory and run `yarn start:once ironfish testnet <Enter>`  
+      - You will be prompted:
+    -  `Enter the user graffiti or url to a testnet user like https://testnet.ironfish.network/users/1080`  
+    -  `User Graffiti or URL:`  
+
+   - The **`User ID`** it is asking you for is the **URL** to your testnet user, like `https://testnet.ironfish.network/users/1080`  
+
    - Q. How can I find my User ID?
-   - A. Find your **`user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line.  
+   - A. Find **your `user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line.  
       - Then **copy the URL of that page**, which ends in your User Number. The **URL** is your `User ID`
+
+     - Paste the URL, and confirm the change if it's your correct graffiti
 
    - Q. How can I check that my graffiti was set correctly in my node?
    - A. View it by running `ironfish config:show` from a terminal window 
