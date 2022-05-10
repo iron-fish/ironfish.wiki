@@ -176,10 +176,10 @@
   #### General mining pool recommendations
   There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
   
-  1) Your own local pool:
+  1) Your own local pool:  (good for combining mining results on multiple machines or miner instances on high-core CPUs)  
      - First of all you need to run Ironfish node on your main machine and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
 
-     - Decide on you private pool name. **Easiest and best is your Graffiti value.** 
+     - Decide on your private pool name. **Easiest and best is your Graffiti value.** 
         - Like Graffiti, this is **important for your pool rewards logging and payout**!
 
         - Configure pool name on your node:
