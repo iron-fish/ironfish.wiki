@@ -109,9 +109,9 @@
     -  `Enter the user graffiti or url to a testnet user like https://testnet.ironfish.network/users/1080`  
     -  `User Graffiti or URL:`  
 
-   - The **`User ID`** it is asking you for is the **URL** to your testnet user, like `**https://testnet.ironfish.network/users/1080**`  
+   - The **`User ID`** it is asking you for is the **URL** to your testnet user, like **`https://testnet.ironfish.network/users/1080`**  
 
-   - Q. How can I find my User ID?
+   - Q. How can I find my User ID URL?
    - A. Find **your `user ID`** by searching for your blockGraffiti in the [Leaderboard](https://testnet.ironfish.network/leaderboard) and clicking into your line.  
       - Then **copy the URL of that page**, which ends in your User Number. The **URL** is your `User ID`
 
