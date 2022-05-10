@@ -163,7 +163,8 @@
          - If you want to see hashrate displayed continuously, add `-v` in the string.  
              - Example: `ironfish miners:start -t -1 -v`  
 
-   - NEW: Mining Pool support is now native in Iron Fish (Use ver 0.1.31 = current as of 9may22)  
+   - **NEW: Mining Pool support is now native in Iron Fish** since v 0.1.26 
+ 
       - You can start your own pool, or participate in the main Iron Fish pool.  
       - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
       -  Pool mining benefit: no duplicate work for multiple mining machines or miner instances on high-core-count CPUs  
@@ -176,12 +177,23 @@
   There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
   
   1) Your own local pool:
-     - First of all you need to run Ironfish node on your main machine and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**
+     - First of all you need to run Ironfish node on your main machine and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
+
+     - Decide on you private pool name. **Easiest and best is your Graffiti value.** 
+        - Like Graffiti, this is **important for your pool rewards logging and payout**!
+
+        - Configure pool name on your node:
+
+           - '**ironfish config:set poolName name-goes-here**'  
+
+        - Check it by displaying your whole config:  
+           - `ironfish config:show`  
+
      - Next step is to run mining pool with no payouts (since you are running only your machines).
        Use this command to set up pool: 
 
        `ironfish miners:pools:start --no-payouts`
-     - Now you are almost done and can make connection to your pool from every machine you have:
+     - Now you are almost done and can make connection to your pool from every machine you have (LAN or remote):
 
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`
@@ -194,10 +206,11 @@
   2) Official Ironfish Pool
      - If you want to connect to the official pool you don't need to run your own node, just create account and start miner with this command:
 
+       - you can leave config poolName as the default: 'Iron Fish Pool'  
 
-       `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`
+       `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`  
 
-   
+    - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
  
 #### 6. **Mining FAQs** 
    - Q. How can I know if my miner is working?
