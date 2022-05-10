@@ -199,7 +199,7 @@
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`  
            
-         - you can find your `account-public-address` by typing ` ironfish accounts:publickey` in another terminal window.
+         - you can find your **`account-public-address`** by typing ` ironfish accounts:publickey` in another terminal window.
             - Copy the long string of numbers that's returned after `Account: default, public key:`
             - enter it into the miners:start command above.
 
@@ -208,9 +208,11 @@
   2) Official Ironfish Pool
      - If you want to connect to the official pool you don't need to run your own node, just create account and start miner with this command:
 
-       - you can leave config poolName as the default: 'Iron Fish Pool'  
+         `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`  
 
-       `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`  
+         - See above for how to find your **account-public-address**
+
+         - you can leave poolName as the default: 'Iron Fish Pool' in your config
 
     - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
  
@@ -246,8 +248,7 @@
           - Enter the long number in parenthesis from your miner's hashrate line (raw hashrate)
       - The calculator provides a statistical estimate. Your results may vary due to randomness and luck.
    - Q. Can I combine machines to get more hashrate?
-   - A. Yes.  Easiest way is to configure your blockGraffiti into the node on each machine. 
-       - Better way is to combine them in a mining pool - your own, or the Iron Fish one.  
+   - A. Yes.  Best way is to combine them in a mining pool - your own, or the Iron Fish one.  
            - See   [**General mining pool recommendations**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#general-mining-pool-recommendations) above  
    - Q. What if I want more Testnet points faster than I'm getting them submitting transactions from coins I've mined?
    - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
