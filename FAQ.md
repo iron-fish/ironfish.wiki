@@ -17,9 +17,13 @@
       - Running a node
       - Sending IRON in transactions, which will require mining to get the IRON
 
-
+### How can I get news?   
   - Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 PM US Pacific Daylight Time (PDT = California) = 19:00 UTC  
-  - Next one is May 13
+  - Next one is May 13  
+  - See the 1 Event at the top of the Discord channel list  
+
+ - Follow #announcements Discord channel
+ 
 
 
 ### How long will the incentivized testnet run for?
