@@ -2,6 +2,8 @@
  - The network will be reset at that time, meaning 0 height new blockchain
      - Everyone starts with 0 mined blocks in Phase 2.  Your Phase 1 incentive points are safe.
 
+ - When Phase 2 launches, **we will reset the chain again**, and there will be **another mandatory update** with a new genesis block.
+
  - Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about
  
      - Please read Phase 2 FAQs here: https://testnet.ironfish.network/faq
