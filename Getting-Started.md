@@ -4,9 +4,9 @@
 
  - When Phase 2 launches, **we will reset the chain again**, and there will be **another mandatory update** with a new genesis block.
 
- - Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about
+ - **Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about**
  
-     - Please read Phase 2 FAQs here: https://testnet.ironfish.network/faq
+     - **Please read Phase 2 FAQs here: https://testnet.ironfish.network/faq**
 
  - If you registered in Phase 1, you are already registered for Phase 2.  
 
