@@ -11,7 +11,9 @@
  - If you registered in Phase 1, you are already registered for Phase 2.  
 
  - If you never registered, go to the info page above, click Sign Up, register an email and blockGraffiti
-   - you will need that to collect points
+   - You will need to register in order to collect points
+   - Only 1 email and graffiti per person.  No multiple accounts!
+      - Multiple machines and miners with 1 graffiti are OK.
  
 
  - In Phase 2, we will reward people for
