@@ -22,7 +22,7 @@
   - Next one is May 13  
   - See the 1 Event at the top of the Discord channel list  
 
- - Follow #announcements Discord channel
+ - Follow [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel  
  
 
 
