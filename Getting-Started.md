@@ -13,7 +13,7 @@
 
  - If you registered in Phase 1, you are already registered for Phase 2.  
 
- - If you never registered, go to the info page above, click Sign Up, register an email and blockGraffiti
+ - If you never registered, go to the https://testnet.ironfish.network/signup, register an email and blockGraffiti
    - You will need to register in order to collect points
    - Only 1 email and graffiti per person.  **No multiple accounts!**
       - Multiple machines and miners with 1 graffiti are OK.
@@ -62,21 +62,21 @@
    - _CPU mining only, no GPU required_  
 
    - There is a **new simpler installation method for Windows & Linux**, easier than installing from source.  
-       - It uses Node and the **`npm`** command in a terminal window.
+       - It uses Node.js and the **`npm`** command in a terminal window.
 
    -  **Windows npm:**  
-       - Install current Node 16.x from https://nodejs.org/en/download/
+       - Install current Node.js 16.x from https://nodejs.org/en/download/
           -- **Important:** check the box for **"Also Install required tools"** so you get Chocolatey and Python.
        - Install a command-line Git client.  
           - One option on Windows is:  https://git-scm.com/download/win    
              - Take the defaults
-       - In a CMD window: (any directory is OK), install Iron Fish:   
+       - In a CMD window(terminal): (any directory is OK), install Iron Fish:   
          -  `npm -g install ironfish`  
           
            - The same command is used for updating versions   
      
    - **Linux npm:**  
-       - Install current Node 16.x from https://nodejs.org/en/download/
+       - Install current Node.js 16.x from https://nodejs.org/en/download/
 
        - Install `git`: 
           - `sudo apt install git`
@@ -103,7 +103,7 @@
 
 #### 3. **Configure your node to use your blockGraffiti from your Testnet registration**  
    - _**Setting your graffiti in the node** is **very important**_   
-   - **Without it**, transactions you submit **will not be credited to you**, and **cannot be retroactively added**. 
+   - **Without it**, transactions you submit and node hosting time **will not be credited to you**, and **cannot be retroactively added**. 
    - Your submitted transactions are permanently stored into the blockchain with graffiti setting in your node's configuration when the block is mined or transaction is submitted.
 
    - Run `ironfish testnet` in a terminal window, hit <Enter>  
@@ -217,7 +217,7 @@
    - Q. If I stop my miner and restart it, will I lose anything?
    - A. No, only a gap in hashpower for as many minutes as it's stopped.
        - Your submitted transactions are safe and permanent on the blockchain. 
-       - Your Testnet points are captured automatically from the blockchain when you mine a block and are logged into the Leaderboard.
+       - Your Testnet points for hosting a node are assigned automatically from telemetry.
        - Your node will retain your block count and IRON tokens in your local Account.
 
 #### 7. **Mining Performance FAQs**
