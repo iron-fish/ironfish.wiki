@@ -11,12 +11,15 @@ From [Discord #Announcements](https://discord.com/channels/771503434028941353/81
 
 **We've deployed Iron Fish v0.1.32!**
 
-This is a mandatory release for participating in the Phase 2 testnet. It breaks backward compatibility with older versions. If you'd like to back up your accounts, please do so before upgrading to this version.  `ironfish accounts:export <accountname> <filename>`
+This is a mandatory release for participating in the Phase 2 testnet. It breaks backward compatibility with older versions. If you'd like to back up your accounts, please do so before upgrading to this version.  
+   Export command: `ironfish accounts:export <accountname> <filename>`
+   Example: `ironfish accounts:export default default`
 
-After updating, you should run ironfish reset to clear your local data. 
- - See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started/_edit#9-updating-iron-fish) below  
+ - After updating, you should run **`ironfish reset`** to clear your local data. 
 
-You **may also** need to **create a new account** with **`ironfish accounts:create`**
+   - See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started/_edit#9-updating-iron-fish) below  
+
+   - You **may also** need to **create a new account** with **`ironfish accounts:create`**
 
  - **Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about**
  
@@ -36,7 +39,7 @@ You **may also** need to **create a new account** with **`ironfish accounts:crea
     - Running a node
     - Sending testnet IRON in transactions, which will require mining to get the IRON
 
- - How to get notified about Phase 2 and releases [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
+ - How to get notified about releases and news [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
 ## Overview and Table of Contents: 
 1.   **[Sign up for the Testnet](#1-sign-up-for-the-testnet)**  
