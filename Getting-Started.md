@@ -1,11 +1,22 @@
   
   
-## Announcement: - Phase 2 begins (and points start accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC  
+## Announcement: - Phase 2 began (and points started accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC  
 
- - When Phase 2 launches, **we will reset the chain**, and there will be **another mandatory update** with a new genesis block.
+ - At Phase 2 launch, **we reset the chain**, and there is **another mandatory update** with a new genesis block.
      - Everyone starts with 0 mined blocks in Phase 2.  
      - No carry-over of old coins.
      - Your Phase 1 incentive points are safe.
+
+From [Discord #Announcements](https://discord.com/channels/771503434028941353/816795744680935445)  
+
+**We've deployed Iron Fish v0.1.32!**
+
+This is a mandatory release for participating in the Phase 2 testnet. It breaks backward compatibility with older versions. If you'd like to back up your accounts, please do so before upgrading to this version.  `ironfish accounts:export <accountname> <filename>`
+
+After updating, you should run ironfish reset to clear your local data. 
+ - See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started/_edit#9-updating-iron-fish) below  
+
+You **may also** need to **create a new account** with **`ironfish accounts:create`**
 
  - **Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about**
  
