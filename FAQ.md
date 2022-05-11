@@ -67,11 +67,8 @@ There is currently no official GPU miner, but there’s nothing stopping you fro
   - Note that the mining algorithm will change before the main net release.
     - This is to avoid ASIC manufacturers getting a head start building for the current Blake3 algorithm
 
-### Can points be retroactively applied for transactions I sent or blocks I mined before I registered and confirmed my account?
-No, points cannot be retroactively applied for blocks mined prior to the start of the incentivized testnet or prior to your account registration and confirmation.
-
-### Can I claim points for blocks under a different graffiti than the one I registered with?
-Points can only be earned for transactions and blocks with the same graffiti as your testnet account.
+### Can points be retroactively applied for deposit transactions I sent before I registered and confirmed my account?
+No, points cannot be retroactively applied prior to the start of the incentivized testnet or prior to your account registration and confirmation.
 
 ### Will there be a KYC process for participants in order to claim coins? #
 Coins will be distributed to eligible participants. It's very likely a KYC process will be part of determining eligibility.
