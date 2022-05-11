@@ -10,7 +10,7 @@
 ## UPDATE 
 
 
-### Testnet Phase 2 Starts noon PDT US Time Tues 10 May, = 1900 UTC.
+### Testnet Phase 2 Starte noon PDT US Time Tues 10 May, = 1900 UTC.
     - Phase 2 Overview: we will reward people for:
       - Finding bugs
       - Contributing to our code base
@@ -43,6 +43,18 @@ Yes.
   - You must set your graffiti in your node to be what you registered with in https://ironfish.network/  
   
   - More info in the [Getting Started](https://github.com/iron-fish/ironfish/wiki/Getting-Started) page of this Wiki on registering and configuring your node  
+
+### Phase 2 Transaction Questions: 
+
+Q:  I see insufficient balance errors when trying to send transactions quickly one after another. 
+A: Transactions use something similar to the UTXO model in Bitcoin (but not the same). Think of it this way:
+- 1. You mine a block and you get a special $20 bill with all this cryptographic info inside.
+- 2. You send $5 to an address using this special bill.
+- 3. The $20 bill gets destroyed and then bills for $5 and $15 get created. Both have all the fancy cryptographic info inside as well.
+- 4. To get your $15 bill back, the network has to confirm your transaction, which means that it has to verify that the cryptographic info is actually valid and then include that transaction in a mined block.
+- 5. When all that happens, you will eventually receive the mined block with your transaction and your $15 bill will show up in your wallet. Then you will have sufficient funds.
+
+
 
 ### Is there a GPU miner?
 There is currently no official GPU miner, but there’s nothing stopping you from working on it!
