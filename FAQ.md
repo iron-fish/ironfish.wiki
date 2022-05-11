@@ -54,7 +54,13 @@ A: Transactions use something similar to the UTXO model in Bitcoin (but not the 
 - 4. To get your $15 bill back, the network has to confirm your transaction, which means that it has to verify that the cryptographic info is actually valid and then include that transaction in a mined block.
 - 5. When all that happens, you will eventually receive the mined block with your transaction and your $15 bill will show up in your wallet. Then you will have sufficient funds.
 
+### Phase 2 Node Questions: 
 
+Q: If I run my node for 11 hours and stop it, then restart later, does the 11 hours get counted?  
+A: If you run for 11 hours and get credited for 11 hours, then stop your node and start your node again later, you will then be credited another hour for a total of 12. **It's a running total that does not reset.**
+
+
+### General questions: 
 
 ### Is there a GPU miner?
 There is currently no official GPU miner, but there’s nothing stopping you from working on it!
