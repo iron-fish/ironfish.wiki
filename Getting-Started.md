@@ -47,11 +47,12 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 1.   **[Configure your node to use your blockGrafitti from your Testnet registration](#3-Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
 1.   **[Start your node process, wait for it to sync with the blockchain](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
 1.   **[Start Mining](#5-start-mining)**  
-1.   **[Mining FAQs](#6-mining-faqs)**  
-1.   **[Mining Performance FAQs](#7-mining-performance-faqs)**  
-1.   **[Example mining machine performance](#8-example-mining-machine-performance)**
-1.   **[Updating Iron Fish](#9-updating-iron-fish)**  
-1.   **[References](#10-references)**  
+1.  
+1.   **[Mining FAQs](#7-mining-faqs)**  
+1.   **[Mining Performance FAQs](#8-mining-performance-faqs)**  
+1.   **[Example mining machine performance](#9-example-mining-machine-performance)**
+1.   **[Updating Iron Fish](#10-updating-iron-fish)**  
+1.   **[References](#11-references)**  
 
 ## Details:
 #### 1. Sign up for the Testnet 
@@ -177,8 +178,8 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
              - `Block submitted successfully! 55.02 MH/s`
          - If you want to see hashrate displayed continuously, add `-v` in the string.  
              - Example: `ironfish miners:start -t -1 -v`  
-
-   - **NEW: Mining Pool support is now native in Iron Fish** since v 0.1.26 
+ 
+ - **NEW: Mining Pool support is now native in Iron Fish** since v 0.1.26 
  
       - You can start your own pool, or participate in the main Iron Fish pool.  
       - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
@@ -188,7 +189,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
       - For more info, see: https://github.com/iron-fish/ironfish/releases/tag/v0.1.26  
     - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)
 
-  #### General mining pool recommendations
+#### 6. **General mining pool recommendations**
   There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
   
   1) Your own local pool:  (good for combining mining results on multiple machines or miner instances on high-core CPUs)  
@@ -230,7 +231,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 
     - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
  
-#### 6. **Mining FAQs** 
+#### 7. **Mining FAQs** 
    - Q. How can I know if my miner is working?
    - A. After you run a command like: ironfish miners:start -t 15
      - It will show '"starting to mine" and confirm the graffiti it is using (important to match yours!):  
@@ -251,7 +252,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
        - Your Testnet points for hosting a node are assigned automatically from telemetry.
        - Your node will retain your block count and IRON tokens in your local Account.
 
-#### 7. **Mining Performance FAQs**
+#### 8. **Mining Performance FAQs**
    - Q. How can I know how powerful my machine is?
    - A. The number in your miner command window like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
          - Machines with hashrates < 50 MH/s may take more than a week to mine a block  
@@ -270,7 +271,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
        - It may take a few days to receive points; the Developers are improving the code _and_ reviewing many submissions
           - Please be patient with them. Thanks!
 
-#### 8. **Example mining machine performance** 
+#### 9. **Example mining machine performance** 
    - Q. What are some example machines and their hashrates?
    - A.: 
       - 4-core 2012 MacBook Pro: 9 MH/s   - gets hot, unlikely to mine any  blocks
@@ -279,7 +280,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
       - 16-core Ryzen 9 5950X: 110 MH/s   - an efficient Iron Fish mining machine! Very popular
       - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
 
-#### 9. **Updating Iron Fish**
+#### 10. **Updating Iron Fish**
  - If you installed Iron Fish using the new command `npm -g install ironfish', run it again to update.
 
 
@@ -298,7 +299,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 
 
 
-#### 10. **References:** 
+#### 11. **References:** 
 
 Command References:
   - [Standard CLI commands reference](https://ironfish.network/docs/onboarding/iron-fish-cli) (`ironfish <command>` format)  
