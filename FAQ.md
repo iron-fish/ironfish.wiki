@@ -10,7 +10,7 @@
 ## UPDATE 
 
 
-### Testnet Phase 2 Starte noon PDT US Time Tues 10 May, = 1900 UTC.
+### Testnet Phase 2 Started just after noon PDT US Time Tues 10 May, = 1900 UTC.
     - Phase 2 Overview: we will reward people for:
       - Finding bugs
       - Contributing to our code base
