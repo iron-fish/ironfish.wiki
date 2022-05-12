@@ -1,3 +1,4 @@
+## [RPC Protocol](https://github.com/iron-fish/ironfish/wiki/RPC-Protocol)
 ## Running a local chain for testing
 
 ### 1. Starting a node that won't connect to an existing network
