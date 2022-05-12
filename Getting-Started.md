@@ -193,7 +193,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
  - There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
   
   1) Your own local pool:  (good for combining mining results on multiple strong machines or miner instances on high-core CPUs) 
-     - Not recommended for under 300 MH/s total hashrat. You may not mine any blocks within a day. 
+     - Not recommended for under 300 MH/s total hashrate. You may not mine any blocks within a day. 
      - Default `Iron Fish Pool` will give more IRON for smaller miners < 300 MH/s with present difficulty (11may22) 
     
      - First of all you need to run Ironfish node on your main machine and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
