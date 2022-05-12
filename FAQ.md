@@ -63,6 +63,14 @@ A: Transactions use something similar to the UTXO model in Bitcoin (but not the 
 - 4. To get your $15 bill back, the network has to confirm your transaction, which means that it has to verify that the cryptographic info is actually valid and then include that transaction in a mined block.
 - 5. When all that happens, you will eventually receive the mined block with your transaction and your $15 bill will show up in your wallet. Then you will have sufficient funds.
 
+A2: More detailed explanation when you have multiple 20-iron "notes" in your account from mining 3 blocks:
+  - Lets say you mined 3 blocks, so your balance is 60 $IRON, which you received in 3 different transactions (creating 3 notes)
+  - You deposit once, which would spend 0.1 IRON from one of those notes, which would make the entire 20 IRON note unspendable until the transaction is confirmed. 
+  - You now have a remaining available balance of 40 (but a total balance of ~59.9 once its confirmed and change is returned).
+   - You could deposit again immediately, which would leave your available balance as 20 (but a total unconfirmed balance of ~59.8).
+   - If you deposit one more time before the transactions are confirmed, you'd have 0 IRON available until your transactions are confirmed
+     - Which would result in an Insufficient Funds error if you tried to do `ironfish deposit` or `ironfish send` before confirmation.
+
 ### Phase 2 Node Questions: 
 
 Q: If I run my node for 11 hours and stop it, then restart later, does the 11 hours get counted?  
