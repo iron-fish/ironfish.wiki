@@ -232,7 +232,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 
          - you can leave poolName as the default: `Iron Fish Pool` in your config  
 
-            - To revert to the default node config and join the central Iron Fish Pool, run:  
+            - To revert to the default node pool config and join the central Iron Fish Pool (overwriting a private pool config), run:  
                 - `ironfish config:set poolName "Iron Fish Pool"` 
 
 
