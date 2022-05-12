@@ -92,7 +92,7 @@ Coins will be distributed to eligible participants. It's very likely a KYC proce
 
 ### What are the minimum hardware requirements for running a node?
 Recommended minimum requirements from other members in the community are:
- * CPU 4 core
+ * CPU 4 core  (node only with no miner could be 1-2 core, 4GB).
  * RAM 8GB RAM
  - For more information see [Getting Started Wiki: Mining Machine Performance](https://github.com/iron-fish/ironfish/wiki/Getting-Started#8-example-mining-machine-performance)
 
