@@ -4,7 +4,7 @@
 
  - At Phase 2 launch, **we reset the chain**, and there is **another mandatory update to v0.1.32** with a new genesis block.
      - Everyone starts with 0 mined blocks in Phase 2.  
-     - No carry-over of old coins.
+     - No carry-over of old coins from Phase 1 or the period before 10may22.
      - Your Phase 1 incentive points are safe.
 
 From [Discord #Announcements](https://discord.com/channels/771503434028941353/816795744680935445)  
@@ -232,8 +232,9 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 
          - you can leave poolName as the default: `Iron Fish Pool` in your config  
 
-            - To revert to the default and join the central Iron Fish Pool, run:  
+            - To revert to the default node config and join the central Iron Fish Pool, run:  
                 - `ironfish config:set poolName "Iron Fish Pool"` 
+
 
     - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
  
