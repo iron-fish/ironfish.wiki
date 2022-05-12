@@ -71,6 +71,21 @@ A2: More detailed explanation when you have multiple 20-iron "notes" in your acc
    - If you deposit one more time before the transactions are confirmed, you'd have 0 IRON available until your transactions are confirmed
      - Which would result in an Insufficient Funds error if you tried to do `ironfish deposit` or `ironfish send` before confirmation.
 
+Q: Can I automate sending transactions as soon as I have sufficient balance of IRON?
+A: Yes, on Linux here are 2 ways contributed by Community members: (unofficial - YMMV) 
+  - 1) Credit: @DaveC: 
+
+      - I have this going in a cron job:  
+           - `#!/bin/bash`      
+           - `echo -en '\n' >> /var/log/deposits.log`  
+           - `date >> /var/log/deposits.log`  
+           - `/path/to/ironfish-0.1.32/ironfish-cli/bin/ironfish deposit --confirm >> /var/log/deposits.log 2>&1`  
+
+  - 2) Credit @ChiaFTW 
+       - Here's another way to do it in one line:  
+          - `watch -n 600 "yarn start deposit --confirm" `  
+
+
 ### Phase 2 Node Questions: 
 
 Q: If I run my node for 11 hours and stop it, then restart later, does the 11 hours get counted?  
