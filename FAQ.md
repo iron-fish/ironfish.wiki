@@ -46,6 +46,15 @@ Yes.
 
 ### Phase 2 Transaction Questions: 
 
+Q: How do I get points by creating transactions?
+A: First, mine some IRON by joining a pool (Iron Fish Pool is easiest).  
+   - As soon as you have > 0.1 IRON, you can send it to the `IRON BANK`, 0.1 IRON at a time.  
+   - The easiest way to send IRON is `ironfish deposit`, which will earn 1 point.  
+   - Note that some time between sending is required to let the previous transaction settle 
+        - It has to be confirmed on the blockchain and your "change" be returned to you.
+        - For more info, see the "insufficient balance errors" question below.  
+
+
 Q:  I see insufficient balance errors when trying to send transactions quickly one after another. 
 A: Transactions use something similar to the UTXO model in Bitcoin (but not the same). Think of it this way:
 - 1. You mine a block and you get a special $20 bill with all this cryptographic info inside.
