@@ -47,7 +47,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 1.   **[Configure your node to use your blockGrafitti from your Testnet registration](#3-Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
 1.   **[Start your node process, wait for it to sync with the blockchain](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
 1.   **[Start Mining](#5-start-mining)**  
-1.  
+1.   **[General Mining Pool Recommendations](#6-general-mining-pool-recommendations)** 
 1.   **[Mining FAQs](#7-mining-faqs)**  
 1.   **[Mining Performance FAQs](#8-mining-performance-faqs)**  
 1.   **[Example mining machine performance](#9-example-mining-machine-performance)**
@@ -189,8 +189,8 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
       - For more info, see: https://github.com/iron-fish/ironfish/releases/tag/v0.1.26  
     - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)
 
-#### 6. **General mining pool recommendations**
-  There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
+#### 6. **General mining pool recommendations**   
+ - There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
   
   1) Your own local pool:  (good for combining mining results on multiple machines or miner instances on high-core CPUs)  
      - First of all you need to run Ironfish node on your main machine and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
@@ -227,7 +227,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 
          - See above for how to find your **account-public-address**
 
-         - you can leave poolName as the default: 'Iron Fish Pool' in your config
+         - you can leave poolName as the default: `Iron Fish Pool` in your config  
 
     - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
  
