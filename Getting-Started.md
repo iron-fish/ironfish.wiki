@@ -2,7 +2,7 @@
   
 ## Announcement: - Phase 2 began (and points started accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC  
 
- - At Phase 2 launch, **we reset the chain**, and there is **another mandatory update** with a new genesis block.
+ - At Phase 2 launch, **we reset the chain**, and there is **another mandatory update to v0.1.32** with a new genesis block.
      - Everyone starts with 0 mined blocks in Phase 2.  
      - No carry-over of old coins.
      - Your Phase 1 incentive points are safe.
