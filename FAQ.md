@@ -46,12 +46,14 @@ Yes.
 
 ### Phase 2 Transaction Questions: 
 
+See also [transaction reference](https://ironfish.network/docs/onboarding/send-receive-iron-fish-transactions)  
+
 Q: How do I get points by creating transactions?
-A: First, mine some IRON by joining a pool (Iron Fish Pool is easiest).  
+A: First, mine some IRON by joining a pool (Iron Fish Pool is easiest - the default, and also best for small miners with less than 300 MH/s hashrate).  
    - As soon as you have > 0.1 IRON, you can send it to the `IRON BANK`, 0.1 IRON at a time.  
    - The easiest way to send IRON is `ironfish deposit`, which will earn 1 point.  
-   - Note that some time between sending is required to let the previous transaction settle 
-        - It has to be confirmed on the blockchain and your "change" be returned to you.
+   - Note that some time between `deposit` or `send` commands is required to let your previous transaction(s) finalize. 
+        - Each transaction has to be confirmed on the blockchain and your "change" (UTXO) be returned to you.
         - For more info, see the "insufficient balance errors" question below.  
 
 
