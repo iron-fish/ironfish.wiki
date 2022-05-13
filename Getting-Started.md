@@ -46,7 +46,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 1.   **[Install Iron Fish](#2-Install-Iron-Fish)**  
 1.   **[Configure your node to use your blockGrafitti from your Testnet registration](#3-Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
 1.   **[Start your node process, wait for it to sync with the blockchain](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
-1.   **[Start Mining](#5-start-mining)**  
+1.   **[Start Mining](#5-start-mining---you-can-mine-solo-or-in-a-pool)**  
 1.   **[General Mining Pool Recommendations](#6-general-mining-pool-recommendations)** 
 1.   **[Mining FAQs](#7-mining-faqs)**  
 1.   **[Mining Performance FAQs](#8-mining-performance-faqs)**  
@@ -158,7 +158,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
          - You can check status of your node in a separate terminal window with the command `ironfish status -f`
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
    
-#### 5. **Start Mining**   - you can mine solo or in a pool  
+#### 5. **Start Mining - you can mine solo or in a pool**   
 
    -  Solo mining (same as Phase 1).  
    -  After sync is complete, you can start a miner process in another terminal window:  
