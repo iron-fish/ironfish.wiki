@@ -1,4 +1,7 @@
-## [RPC Protocol](https://github.com/iron-fish/ironfish/wiki/RPC-Protocol)
+## Table of Contents
+ - ### [RPC Protocol](https://github.com/iron-fish/ironfish/wiki/RPC-Protocol)
+ - ### [Linting and Formatting](https://github.com/iron-fish/ironfish/wiki/Linting-and-Formatting)
+
 ## Running a local chain for testing
 
 ### 1. Starting a node that won't connect to an existing network
