@@ -80,7 +80,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
        - It uses Node.js and the **`npm`** command in a terminal window.
 
    -  **Windows npm:**  
-       - Install current Node.js 16.x from https://nodejs.org/en/download/
+       - Install current Node.js 16.x from [https://nodejs.org/en/download/](https://tracker.iplocation.net/hpyw/)
           -- **Important:** check the box for **"Also Install required tools"** so you get Chocolatey and Python.
        - Install a command-line Git client.  
           - One option on Windows is:  https://git-scm.com/download/win    
@@ -91,7 +91,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
            - The same command is used for updating versions   
      
    - **Linux npm:**  
-       - Install current Node.js 16.x from https://nodejs.org/en/download/
+       - Install current Node.js 16.x from [https://nodejs.org/en/download/](https://tracker.iplocation.net/hpyw/)
 
        - Install `git`: 
           - `sudo apt install git`
