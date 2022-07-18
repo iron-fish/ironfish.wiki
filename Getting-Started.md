@@ -11,7 +11,9 @@ From [Discord #Announcements](https://discord.com/channels/771503434028941353/81
 
 **We've deployed Iron Fish v0.1.32!**
 
-This is a mandatory release for participating in the Phase 2 testnet. It breaks backward compatibility with older versions. If you'd like to back up your accounts, please do so before upgrading to this version.  
+(Current version as of 17july2022 is 0.1.38 - you need to run that for Node and Miner to get points).
+
+V0.1.32 was a mandatory release for participating in the Phase 2 testnet. It breaks backward compatibility with older versions. If you'd like to back up your Phase 1 accounts, please do so before upgrading to this version or newer.
    Export command: `ironfish accounts:export <accountname> <filename>`
    Example: `ironfish accounts:export default default`
 
@@ -33,7 +35,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
       - Multiple machines and miners with 1 graffiti are OK.
  
 
- - In Phase 2, we will reward people for
+ - In Phase 2, we reward people for
     - Finding bugs
     - Contributing to our code base
     - Running a node
@@ -160,14 +162,17 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
    
 #### 5. **Start Mining - you can mine solo or in a pool**   
 
-   -  Solo mining (same as Phase 1).  
+   -  Solo mining (same as Phase 1).    
+   -  CAUTION: Solo mining or running your own pool is **not** recommended unless you have a LOT of hashpower (like 3-5+ machines). 
+   -  Joining a mining pools is better for most smaller miners, so you can earn predictable IRON every day.
    -  After sync is complete, you can start a miner process in another terminal window:  
    - `ironfish miners:start -t N` where N is the number of mining threads you want to run.  
 
      - Maximize mining power with `ironfish miners:start -t -1`
-         - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU  
+         - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU.  Only recommended on a dedicated mining machine without a node.
+     - Caution: The Node currently requires significant CPU, like 2-3 cores of 3+ GHz.
 
-     - Reserve some CPU power for other activities by using a positive number **less than 2x** the number of CPU cores.
+     - Reserve some CPU power for the Node & other activities by using a positive number **less than 2x** the number of CPU cores for a shared machine.
          - `ironfish miners:start -t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
          - You may want to reserve 1 thread for node & communications (for example start 15 threads on an 8-core CPU)  
 
@@ -186,6 +191,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
       -  Pool mining benefit: no duplicate work for multiple mining machines or miner instances on high-core-count CPUs  
 
       - Main Iron Fish pool is a good option for small miners (e.g. 1-2 machines).  
+      - There are other mining pools.  See 
       - For more info, see: https://github.com/iron-fish/ironfish/releases/tag/v0.1.26  
     - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)
 
@@ -237,6 +243,7 @@ This is a mandatory release for participating in the Phase 2 testnet. It breaks 
 
 
     - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
+    - See also the Discord #miningpool-general channel: https://discord.com/channels/771503434028941353/953051680017117235
  
 #### 7. **Mining FAQs** 
    - Q. How can I know if my miner is working?
