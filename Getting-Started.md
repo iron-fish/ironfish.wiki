@@ -5,7 +5,8 @@
  - At Phase 2 launch, **we reset the chain**, and there is **another mandatory update to v0.1.32** with a new genesis block.
      - Everyone starts with 0 mined blocks in Phase 2.  
      - No carry-over of old coins from Phase 1 or the period before 10may22.
-     - Your Phase 1 incentive points are safe.
+     - Your Phase 1 incentive points are safe.  
+     - You can see Phase 1 Points results here: https://phase1.testnet.ironfish.network/leaderboard
 
 From [Discord #Announcements](https://discord.com/channels/771503434028941353/816795744680935445)  
 
