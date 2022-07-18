@@ -175,7 +175,7 @@ V0.1.32 was a mandatory release for participating in the Phase 2 testnet. It bre
 
      - Reserve some CPU power for the Node & other activities by using a positive number **less than 2x** the number of CPU cores for a shared machine.
          - `ironfish miners:start -t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
-         - You may want to reserve 1 thread for node & communications (for example start 15 threads on an 8-core CPU)  
+         - On a shared Node + Miner machine, you want to reserve 2-3 or more threads for node & communications (for example start only 12-13 mining threads on an 8-core CPU with 16 hyperthreads)  
 
          - **NEW**: Default view **no longer shows hashrate updating every few seconds**. It shows this once:  
              -      Listening to node for new blocks  
