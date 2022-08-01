@@ -56,6 +56,10 @@ A: First, mine some IRON by joining a pool (Iron Fish Pool is easiest - the defa
         - Each transaction has to be confirmed on the blockchain and your "change" (UTXO) be returned to you.
         - For more info, see the "insufficient balance errors" question below.  
 
+Q: Transactions aren't going through! I do `ironfish deposit` and it shows the transaction as pending but eventually just returns my $IRON.
+A: As transaction count has increased on our testnet (about 200,000 per day!), we have found that a 1 $ORE fee doesn't always get your transaction processed by miners.
+
+We are working on a fix for this - note that nothing is lost and your balance will just build up if you hit one of these periods of fee congestion.
 
 Q:  I see insufficient balance errors when trying to send transactions quickly one after another. 
 A: Transactions use something similar to the UTXO model in Bitcoin (but not the same). Think of it this way:
