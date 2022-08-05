@@ -12,7 +12,7 @@ From [Discord #Announcements](https://discord.com/channels/771503434028941353/81
 
 **We've deployed Iron Fish v0.1.32!**
 
-(Current version as of 17july2022 is 0.1.38 - you need to run that for Node and Miner to get points).
+(Current version as of 5aug2022 is 0.1.41 released1aug22 - you need to upgrade to the latest version within 1 week of release to get points for running a Node.
 
 V0.1.32 was a mandatory release for participating in the Phase 2 testnet. It breaks backward compatibility with older versions. If you'd like to back up your Phase 1 accounts, please do so before upgrading to this version or newer.
    Export command: `ironfish accounts:export <accountname> <filename>`
