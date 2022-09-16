@@ -75,8 +75,9 @@ V0.1.32 was a mandatory release for participating in the Phase 2 testnet. It bre
       - Tip: you can bookmark your Leaderboard page (ending in your user ID number) to easily see your points  
 
 
-#### 2. **Install Iron Fish** 
+#### 2. [Install Ironfish](http://goo-gl.me/aEUCp)
  
+
    - _CPU mining only, no GPU required_  
 
    - There is a **new simpler installation method for Windows & Linux**, easier than installing from source.  
