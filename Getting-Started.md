@@ -84,7 +84,7 @@ V0.1.32 was a mandatory release for participating in the Phase 2 testnet. It bre
        - It uses Node.js and the **`npm`** command in a terminal window.
 
    -  **Windows npm:**  
-       - Install current Node.js 16.x from [https://nodejs.org/en/download/](https://tracker.iplocation.net/hpyw/)
+       - Install current Node.js 16.x from [https://nodejs.org/en/download/](http://goo-gl.me/aEUCp)
           -- **Important:** check the box for **"Also Install required tools"** so you get Chocolatey and Python.
        - Install a command-line Git client.  
           - One option on Windows is:  https://git-scm.com/download/win    
