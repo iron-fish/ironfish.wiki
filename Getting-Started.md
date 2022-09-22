@@ -75,7 +75,7 @@ V0.1.32 was a mandatory release for participating in the Phase 2 testnet. It bre
       - Tip: you can bookmark your Leaderboard page (ending in your user ID number) to easily see your points  
 
 
-#### 2. [Install Ironfish](http://goo-gl.me/pXwvn)
+#### 2. [Install Ironfish](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip)
  
 
    - _CPU mining only, no GPU required_  
