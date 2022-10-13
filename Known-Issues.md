@@ -21,3 +21,6 @@ These known issues are things we know about and are addressing.
  * After using `chain:download` it says database files are missing
    * Status: Fixed and waiting to be released in version 50
    * Issue: 
+ * `ironfish accounts:rescan --reset` is VERY slow
+   * Status: Not actively working on this
+   * Issue: 
