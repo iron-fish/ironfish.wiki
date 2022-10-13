@@ -5,22 +5,22 @@ These known issues are things we know about and are addressing.
 ## Known Issues
  * When I send a transaction my balance increases
    * Status: We’re looking into this issue and have no further information as of now.
-   * Issue: 
+   * Issue: https://github.com/iron-fish/ironfish/issues/2322
  * Syncing is very slow or does not start
    * Status: We’re looking into this issue and have no further information as of now.
    * Issue: https://github.com/iron-fish/ironfish/issues/2236
  * Depositing is very slow
    * Status: Largely fixed with Wallet 2.0. The team is looking at speeding up fee estimation, reducing confirmation time for final optimizations.
-   * Issue: 
+   * Issue: https://github.com/iron-fish/ironfish/issues/2336
  * When mining, my miner drops to 0 hash rate and needs to be restarted
    * Status: Not actively investigating
-   * Issue: 
+   * Issue: https://github.com/iron-fish/ironfish/issues/1618
  * The accounts head falls behind the blockchain and gets stuck
    * Status: Fixed and waiting to be released in version 50
-   * Issue: 
+   * Issue: https://github.com/iron-fish/ironfish/issues/2306
  * After using `chain:download` it says database files are missing
    * Status: Fixed and waiting to be released in version 50
-   * Issue: 
+   * Issue: https://github.com/iron-fish/ironfish/issues/1690
  * `ironfish accounts:rescan --reset` is VERY slow
    * Status: Not actively working on this
-   * Issue: 
+   * Issue: https://github.com/iron-fish/ironfish/issues/2059
