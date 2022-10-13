@@ -7,5 +7,4 @@
  * [Linting and formatting](https://github.com/iron-fish/ironfish/wiki/Linting-and-Formatting)
  * [RPC Protocol](https://github.com/iron-fish/ironfish/wiki/RPC-Protocol)
 
-_[Copy this page to the sidebar](https://github.com/iron-fish/ironfish/wiki/_Sidebar/_edit)_
-_[Copy this page to the home page](https://github.com/iron-fish/ironfish/wiki/Home/_edit)_
+_Copy this page to the [sidebar](https://github.com/iron-fish/ironfish/wiki/_Sidebar/_edit), [home page](https://github.com/iron-fish/ironfish/wiki/Home/_edit)_
