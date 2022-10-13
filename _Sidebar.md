@@ -1,6 +1,7 @@
  * [Home](Home)
  * [FAQ](FAQ)
  * [Getting Started](Getting-Started)
+ * [Known Issues](Known-Issues)
 
 **Contributors**
  * [Development](Development)
