@@ -9,3 +9,15 @@ These known issues are things we know about and are addressing.
  * Syncing is very slow or does not start
    * Status: We’re looking into this issue and have no further information as of now.
    * Issue: https://github.com/iron-fish/ironfish/issues/2236
+ * Depositing is very slow
+   * Status: Largely fixed with Wallet 2.0. The team is looking at speeding up fee estimation, reducing confirmation time for final optimizations.
+   * Issue: 
+ * When mining, my miner drops to 0 hash rate and needs to be restarted
+   * Status: Not actively investigating
+   * Issue: 
+ * The accounts head falls behind the blockchain and gets stuck
+   * Status: Fixed and waiting to be released in version 50
+   * Issue: 
+ * After using `chain:download` it says database files are missing
+   * Status: Fixed and waiting to be released in version 50
+   * Issue: 
