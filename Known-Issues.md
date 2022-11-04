@@ -3,9 +3,9 @@ These known issues are things we know about and are addressing.
 **Have something new? https://github.com/iron-fish/ironfish/issues**
 
 ## Known Issues
- * Running `npm install -g ironfish` fails with `command failed`
-   * Status: We're fixing this right now. You can install v49 to try and help
-   * https://github.com/iron-fish/ironfish/issues/2473
+ * I am not receiving points on a leaderboard for a successful deposit
+   * Status: We're fixing this right now.
+   * Issue:
  * When I send a transaction my balance increases
    * Status: We’re looking into this issue and have no further information as of now.
    * Issue: https://github.com/iron-fish/ironfish/issues/2322
