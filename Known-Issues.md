@@ -3,9 +3,12 @@ These known issues are things we know about and are addressing.
 **Have something new? https://github.com/iron-fish/ironfish/issues**
 
 ## Known Issues
+ * `X` has been banned: Double spend
+   * Status: We're investigating this issue. See 
+   * Issue: https://github.com/iron-fish/ironfish/issues/2566
  * I am not receiving points on a leaderboard for a successful deposit
    * Status: We're fixing this right now.
-   * Issue:
+   * Issue: https://github.com/iron-fish/ironfish/issues/2566
  * When I send a transaction my balance increases
    * Status: We’re looking into this issue and have no further information as of now.
    * Issue: https://github.com/iron-fish/ironfish/issues/2322
