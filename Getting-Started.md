@@ -15,23 +15,30 @@
      - You can see your Phase 1 Points here: https://phase1.testnet.ironfish.network/leaderboard
      - You can see your Phase 2 Points here: https://phase2.testnet.ironfish.network/leaderboard
 
+Hardware requirements to run a Node in Phase 3 are being finalized officially and will be updated before 18 Jan.
+
+A bare minimum is at least 2 cores at 3.0 GHz or higher, 8 GB RAM, at least 100 GB free space on an SSD or hard disk.
+
 
 If you participated in Phase 2, you will need to upgrade 2 things:
-   - Node.js version to 18.x here: https://testnet.ironfish.network/about#guidelines
-      - download and run.  Be sure to check the box for "install other neeccessary software" and take the defaults
+   - Node.js version to 18.x here: https://nodejs.org/en/download/
+      - download and run the appropriate installer.  
+         - Be sure to check the box for *"install other necessary software"* and take the defaults
         - Do this *before* upgrading iron fish
    
    - Ironfish version via your typical upgrade mechanism
      - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
        - Upgrade ironfish by `npm install -g ironfish` 
          
-   - After doing both these upgrades you can start iron fish the usual way: `ironfish start` 
+   - After doing both these upgrades you can start your iron fish node the usual way: `ironfish start` 
 
 It is *not* recommended to install from source using GitHub unless you are a developer and will be contributing to code improvements.
 
+NOTE - Mining will not work with the Official Pool and Wallet Address that you used in Phase 2.
 
 
-THE FOLLOWING IS NOT YET UPDATED for Phase 3
+
+THE REST OF THIS PAGE IS NOT YET UPDATED for Phase 3
 
  - After updating, you should run **`ironfish reset`** to clear your local data. 
 
