@@ -1,22 +1,37 @@
   
   
-## Announcement: - Phase 2 began (and points started accruing) on Tuesday 10 May at 12 PM US PDT = 19:00 UTC  
+## Announcement: - Phase 3 is coming on 18 January 2023
 
- - At Phase 2 launch, **we reset the chain**, and there is **another mandatory update to v0.1.32** with a new genesis block.
-     - Everyone starts with 0 mined blocks in Phase 2.  
-     - No carry-over of old coins from Phase 1 or the period before 10may22.
-     - Your Phase 1 incentive points are safe.  
-     - You can see Phase 1 Points results here: https://phase1.testnet.ironfish.network/leaderboard
+ - Info here: https://testnet.ironfish.network/about#guidelines
 
-From [Discord #Announcements](https://discord.com/channels/771503434028941353/816795744680935445)  
+ - Official instructions here: https://www.ironfish.network/docs/onboarding/iron-fish-tutorial
 
-**We've deployed Iron Fish v0.1.32!**
+ - Prior to Phase 3 launch, **we reset the chain**, and there is **another mandatory update to v0.1.58** with a new genesis block.
+     - Running a node is an important part of Phase 3
+     - Mining is *not* a part of Phase 3 (no testnet points)
+        - You can mine for fun, but there will be no carry-over of Phase 3 coins to Mainnet coins
+     - No carry-over of old IRON coins from Phase 1 or Phase 2
+     - Your Phase 1 and Phase 2 incentive points are safe.  
+     - You can see your Phase 1 Points here: https://phase1.testnet.ironfish.network/leaderboard
+     - You can see your Phase 2 Points here: https://phase2.testnet.ironfish.network/leaderboard
 
-(Current version as of 5aug2022 is 0.1.41 released1aug22 - you need to upgrade to the latest version within 1 week of release to get points for running a Node.
 
-V0.1.32 was a mandatory release for participating in the Phase 2 testnet. It breaks backward compatibility with older versions. If you'd like to back up your Phase 1 accounts, please do so before upgrading to this version or newer.
-   Export command: `ironfish accounts:export <accountname> <filename>`
-   Example: `ironfish accounts:export default default`
+If you participated in Phase 2, you will need to upgrade 2 things:
+   - Node.js version to 18.x here: https://testnet.ironfish.network/about#guidelines
+      - download and run.  Be sure to check the box for "install other neeccessary software" and take the defaults
+        - Do this *before* upgrading iron fish
+   
+   - Ironfish version via your typical upgrade mechanism
+     - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
+       - Upgrade ironfish by `npm install -g ironfish` 
+         
+   - After doing both these upgrades you can start iron fish the usual way: `ironfish start` 
+
+It is *not* recommended to install from source using GitHub unless you are a developer and will be contributing to code improvements.
+
+
+
+THE FOLLOWING IS NOT YET UPDATED for Phase 3
 
  - After updating, you should run **`ironfish reset`** to clear your local data. 
 
