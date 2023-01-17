@@ -48,7 +48,7 @@ THE REST OF THIS PAGE IS NOT YET UPDATED for Phase 3
 
  - **Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about**
  
-     - **Please read Phase 2 FAQs here: https://testnet.ironfish.network/faq**
+     - **Please read Phase 3 FAQs here: https://testnet.ironfish.network/faq**
 
  - If you registered in Phase 1, you are already registered for Phase 2.  
 
@@ -58,11 +58,13 @@ THE REST OF THIS PAGE IS NOT YET UPDATED for Phase 3
       - Multiple machines and miners with 1 graffiti are OK.
  
 
- - In Phase 2, we reward people for
-    - Finding bugs
+ - In Phase 3, we reward people for
+    - Minting and Burning assets, where the asset name is your graffiti (You can mint and burn 1X/week)
+    - Sending assets, where the asset name is your graffiti (You can send assets 1X/week)
     - Contributing to our code base
+    - Finding bugs
     - Running a node
-    - Sending testnet IRON in transactions, which will require mining to get the IRON
+  Please note that mining will not be rewarded, though you are free to mine for fun, if you like.
 
  - How to get notified about releases and news [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
