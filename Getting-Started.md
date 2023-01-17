@@ -46,11 +46,11 @@ THE REST OF THIS PAGE IS NOT YET UPDATED for Phase 3
 
    - You **may also** need to **create a new account** with **`ironfish accounts:create`**
 
- - **Info and sign-up page for Testnet Phase 2 has been posted, see https://testnet.ironfish.network/about**
+ - **Info and sign-up page for Testnet Phase 3 has been posted, see https://testnet.ironfish.network/about**
  
      - **Please read Phase 3 FAQs here: https://testnet.ironfish.network/faq**
 
- - If you registered in Phase 1, you are already registered for Phase 2.  
+ - If you registered in Phases 1 or 2, you are already registered for Phase 3.  
 
  - If you never registered, go to the https://testnet.ironfish.network/signup, register an email and blockGraffiti
    - You will need to register in order to collect points
