@@ -36,10 +36,6 @@ It is *not* recommended to install from source using GitHub unless you are a dev
 
 NOTE - Mining will not work with the Official Pool and Wallet Address that you used in Phase 2.
 
-
-
-THE REST OF THIS PAGE IS NOT YET UPDATED for Phase 3
-
  - After updating, you should run **`ironfish reset`** to clear your local data. 
 
    - See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started/_edit#9-updating-iron-fish) below  
