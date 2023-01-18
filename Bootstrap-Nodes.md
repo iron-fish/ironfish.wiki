@@ -8,7 +8,7 @@ TODO
    - Provider: AWS us-east-1
 
 ## Community
- * <address>
-   - Runner: <your name>
-   - Location: <geographical region>
-   - Provider: <host providor or "self hosted">
+ - "address"
+   - Runner: "your name"
+   - Location: "geographical region"
+   - Provider: "host providor or 'self hosted'"
