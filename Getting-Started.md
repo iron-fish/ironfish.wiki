@@ -1,6 +1,6 @@
   
   
-## Announcement: - Phase 3 is coming on 18 January 2023
+## Announcement: - Phase 3 is live on 18 January 2023, version 0.1.61
 
  - Info here: https://testnet.ironfish.network/about#guidelines
 
@@ -19,8 +19,11 @@ Hardware requirements to run a Node in Phase 3 are being finalized officially an
 
 A bare minimum is at least 2 cores at 3.0 GHz or higher, 8 GB RAM, at least 100 GB free space on an SSD or hard disk.
 
+A reasonable minimum is 4 cores, 8GB RAM, 100+ GB free space
 
-If you participated in Phase 2, you will need to upgrade 2 things:
+
+If you participated in Phase 2, you will need to upgrade 2 things and reset ironfish
+
    - Node.js version to 18.x here: https://nodejs.org/en/download/
       - download and run the appropriate installer.  
          - Be sure to check the box for *"install other necessary software"* and take the defaults
@@ -28,13 +31,17 @@ If you participated in Phase 2, you will need to upgrade 2 things:
    
    - Ironfish version via your typical upgrade mechanism
      - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
-       - Upgrade ironfish by `npm install -g ironfish` 
+       - Upgrade ironfish by `npm install -g ironfish` in a PowerShell or CMD terminal window
+
+   - run this in a terminal window: `ironfish reset`
+      -  it will erase your Phase 2 database, required for the Phase 3 network reset
          
-   - After doing both these upgrades you can start your iron fish node the usual way: `ironfish start` 
+   - After doing both these upgrades and reset, you can start your iron fish node the usual way: `ironfish start` 
 
-It is *not* recommended to install from source using GitHub unless you are a developer and will be contributing to code improvements.
+It is **not** recommended to install from source using GitHub unless you are a developer and will be contributing to code improvements.
 
-NOTE - Mining will not work with the Official Pool and Wallet Address that you used in Phase 2.
+
+NOTE - Mining will **not** work with the Official Pool and Wallet Address that you used in Phase 2.
 
  - After updating, you should run **`ironfish reset`** to clear your local data. 
 
