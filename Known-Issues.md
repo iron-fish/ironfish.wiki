@@ -6,9 +6,9 @@ These known issues are things we know about and are addressing.
 
 ## Known Issues
  * #### I am not receiving any $IRON from the faucet
-  * Type the command: `ironfish status`
-  * Check that you are running version 0.1.61 or greater
-  * Check that your blockchain is "(SYNCED)"
+   * Type the command: `ironfish status`
+   * Check that you are running version 0.1.61 or greater
+   * Check that your blockchain is "(SYNCED)"
  * #### I am receiving an "invalid email address" error when trying to use the faucet
    * The faucet has limits on how often you can request funds from it.
    * If you have requested more than 2 times in the last 3 days, you will need to wait.
