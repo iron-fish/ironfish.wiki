@@ -13,7 +13,7 @@ These known issues are things we know about and are addressing.
    * The faucet has limits on how often you can request funds from it.
    * If you have requested more than 2 times in the last 3 days, you will need to wait.
  * #### I am not receiving points on the leaderboard for a successful mint/burn
-   * Check that the asset name matches your graffiti on the testnet website
+   * Check that the asset name matches your graffiti on the testnet website. If you have quotes around your asset name, you should re-create it.
    * `ironfish wallet:balances`
  * #### I am not receiving points on the leaderboard for a successful send
    * Check that you are sending to the correct address.
