@@ -53,7 +53,7 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
 
    - See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started/_edit#9-updating-iron-fish) below  
 
-   - You **may also** need to **create a new account** with **`ironfish accounts:create`**
+   - You **may also** need to **create a new account** with **`ironfish wallet:create`**
 
    - Find your wallet address by typing `ironfish wallet:address` 
       - The long public key string is your address. Use it for receiving IRON from pool mining.
@@ -262,8 +262,9 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
 
        `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`  
            
-         - you can find your **`account-public-address`** by typing ` ironfish accounts:publickey` in another terminal window.
-            - Copy the long string of numbers that's returned after `Account: default, public key:`
+         - Find your wallet address by typing `ironfish wallet:address`
+
+            - The long public key string is your address. 
             - enter it into the miners:start command above.
 
        _Reminder: If your machines are located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
