@@ -13,11 +13,11 @@
   
   - Follow [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel
  
-  - Monthly Pulse audio calls are held on the 2nd Friday of each month at 12:00 PM US Pacific Daylight Time (PDT = California) = 19:00 UTC  
-     - Next one is May 13   
-     - See the 1 Event at the top of the Discord channel list  
+  - Monthly Pulse audio calls are held on the 2nd Friday of each month late morning US Pacific time 
+     - Next one is will be in mid-February 2023   
+     - Register in [#choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel to receive an alert 1 hour before
 
-     - How to get notified about Phase 2 and releases [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
+     - How to get notified about Phase 3 and releases [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
   
 
 ### How long will the incentivized testnet run for?
@@ -29,7 +29,7 @@ You can check roadmap updates here: https://ironfish.network/roadmap
 Yes. 
 
  - Rules for everyone:
-  - Please see the Testnet Phase 2 Info page: https://testnet.ironfish.network/about  
+  - Please see the Testnet Phase 3 Info page: https://testnet.ironfish.network/about  
 
   - First, you must register and confirm your account via email for the incentivized testnet. 
   - You must set your graffiti in your node to be what you registered with in https://ironfish.network/  
