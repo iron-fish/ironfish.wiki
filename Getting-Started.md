@@ -27,8 +27,10 @@
 
 
 Node HW minimum is at least 2 cores at 2.5 GHz or higher, 8 GB RAM, at least 100 GB free space on an SSD or hard disk.
+   - Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
+      - Current Phase 3 average node traffic is under 30 Kbps upstream & downstream, with an occasional burst of 1 Mbps.
 
-   - Another good choice is 4 cores, 8GB RAM, 100+ GB free space
+   - Another good HW choice is 4 cores, 8GB RAM, 100+ GB free space, but the extra 2 cores are not really used.
    - You could mine with 2 cores on such a system to earn a little ORE for gas for transactions
 
 
@@ -278,7 +280,7 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
 
          `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`  
 
-         - run `ironfish wallet:address` to return your public key address.
+         - run `ironfish wallet:address` to return your public key address for above command. It's the long number string
 
          - you can leave poolName as the default: `Iron Fish Pool` in your config  
 
@@ -290,8 +292,8 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
     - See also the Discord #miningpool-general channel: https://discord.com/channels/771503434028941353/953051680017117235
  
 #### 7. **Mining FAQs** 
-   - Q. How can I know if my miner is working?
-   - A. After you run a command like: ironfish miners:start -t 15
+   - Q. How can I know if my solo miner is working? (not pool mining)
+   - A. After you run a solo mining command like: ironfish miners:start -t 15
      - It will show '"starting to mine" and confirm the graffiti it is using (important to match yours!):  
        - `Starting to mine with graffiti: ProductGuy connecting to node`
        - `Connecting to node...`  
@@ -330,7 +332,10 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
 #### 9. **Example mining machine performance** 
    - Q. What are some example machines and their hashrates?
    - A.: 
-      - 4-core 2012 MacBook Pro: 9 MH/s   - gets hot, unlikely to mine any  blocks
+      - 2-core late 2020 Athlon Silver 2-core, 2-thread laptop chip: 6.5 to 7 MH/s,
+          - enough to earn 1 IRON per 8 hours in Official Pool on 22 Jan 2023
+             - 1 IRON is enough for whole Testnet Phase 3 for submitting transactions like minting, burning, sending
+      - 4-core 2012 MacBook Pro: 9 MH/s   - gets hot, unlikely to mine any  blocks in solo mining
       - 6-core 2018 MacBook Pro: 19 MH/s  - gets hot, low likelihood to mine blocks, but has happened
       - 8-core Ryzen 7 5700G: 70 MH/s at 4.1 GHz on V0.1.62 in Phase 3 - earning about 3 IRON/hour in official pool on 21 Jan 2023
       - 16-core Ryzen 9 5950X: 110 MH/s   - an efficient Iron Fish mining machine! Very popular
