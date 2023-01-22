@@ -16,6 +16,10 @@
      - Running a node is an important part of Phase 3
      - Mining is *not* a part of Phase 3 (no testnet points)
         - You can mine for fun, but there will be no carry-over of Phase 3 coins to Mainnet coins
+        - Pool mining on Official Ironfish Pool even with 1-2 cores is a good way to get some ORE for transaction gas.
+        - Consider if you are not getting ORE from Faucet.
+        - For instructions search below for "Official Ironfish Pool"
+
      - No carry-over of old IRON coins from Phase 1 or Phase 2
      - Your Phase 1 and Phase 2 incentive points are safe.  
      - You can see your Phase 1 Points here: https://phase1.testnet.ironfish.network/leaderboard
