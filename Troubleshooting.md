@@ -11,6 +11,6 @@ In most cases, this is because you need to link your Iron Fish account to the wa
 2. Open your email and click the Iron Fish **login link** sent to you.
 3. The page that opens will show the *Iron Fish Leaderboard*.  Hover the mouse over your **graffiti/name** that appears in the upper-right hand corner of the screen and click on it to be taken to your Testnet user page. The URL will read something like: *testnet.ironfish.network/users/12345*. 
 4. Copy **the URL** of your testnet account page.
-5. Back at the command line, Type in `ironfish testnet`, and at the prompt, paste **the URL** of your Iron Fish user account pag
+5. Back at the command line, Type in `ironfish testnet`, and at the prompt, paste **the URL** of your Iron Fish user account page.
 6. Type **Y** to register your username
 7. At the command line, enter `ironfish status`. You should now see your **graffiti** listed next to Node name. Your actions such as minting, burning etc. will now earn points that will transfer to your Testnet account.****
