@@ -9,7 +9,10 @@ In most cases, this is because you need to link your Iron Fish account to the wa
 *If you do not see your graffiti listed next to **Node Name**, this means that you have not linked the wallet to the Iron Fish account. To fix this, take the following steps:*  
 1. Visit https://testnet.ironfish.network/login, enter your email address and click **Login**.
 2. Open your email and click the Iron Fish **login link** sent to you.
-3. The page that opens will show the *Iron Fish Leaderboard*.  Hover the mouse over your **graffiti/name** that appears in the upper-right hand corner of the screen and click on it to be taken to your Testnet user page. The URL will read something like: *testnet.ironfish.network/users/12345*. 
+3. The page that opens will show the *Iron Fish Leaderboard*.  Hover the mouse over your **graffiti/name** that appears in the upper-right hand corner of the screen and click on it to be taken to your Testnet user page. The URL will read something like: *testnet.ironfish.network/users/12345*.
+ 
+![3-UserProfilePage](https://user-images.githubusercontent.com/118491407/215025628-e45fe2e1-cf3d-4690-8f4c-cba8825e5155.png)
+
 4. Copy **the URL** of your testnet account page.
 5. Back at the command line, Type in `ironfish testnet`, and at the prompt, paste **the URL** of your Iron Fish user account page.
 6. Type **Y** to register your username
