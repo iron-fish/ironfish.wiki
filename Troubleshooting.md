@@ -1,4 +1,4 @@
-**This is a preliminary list of problems that users encounter. It will be expanded over time:**
+**This is a list of frequent problems that users encounter. It will be expanded over time:**
 
 ### 1. I never received testnet points/I am not receiving testnet points for actions I have completed.
 **Solution:**
