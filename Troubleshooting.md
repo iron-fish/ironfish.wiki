@@ -33,6 +33,6 @@ To check to see if your node and wallet is linked:
 10. Is your node's Iron Fish Version out of date by more than a week?
 11. Check the Version shown at the top of the output of `ironfish status`
 12. Compare it to the most recent released version listed in the [Announcements Discord Channel](https://discord.com/channels/771503434028941353/816795744680935445)
-13. If your node version is lower than the newest release version, and more than a week has passed since the newest release announcement, you won't get node-running points.  
+13. If your node version is lower than the newest release version, and more than a week old, you won't get node-running points.  
 14. You should update now to start receiving points again.
 15. To update, see https://github.com/iron-fish/ironfish/wiki/Getting-Started#10-updating-iron-fish
