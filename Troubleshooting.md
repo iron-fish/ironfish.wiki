@@ -5,9 +5,10 @@
 In most cases, this is because you need to link your Iron Fish account to the wallet/node that you are running. 
 
 Other causes of missing node-running points include:
- -  Your node's Iron Fish version is too old (more than a week behind latest)
+ -  Your node's Iron Fish version is too old (more than a week behind latest). 
+    - See 9. below to check and fix
  -  Your node's Telemetry setting = false and Telemetry is STOPPED
-  - see below for how to fix
+    - See 11. below for how to check and fix
 
 To check to see if your node and wallet is linked: 
 
