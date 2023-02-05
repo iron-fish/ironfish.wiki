@@ -6,19 +6,20 @@
  - Find the current Iron Fish version here:  https://github.com/iron-fish/ironfish/releases
       - v0.1.64 as of 5 feb 2023
 
-   - NOTE - you must **Upgrade Iron Fish to current version within 1 week of each release** in order to continue to receive Testnet points for running a node.  
+   - NOTE - you must **Upgrade Iron Fish to current version within *1 week* of each new release** in order to continue to receive Testnet points for running a node.  
 
  - Testnet Info and Points-earning rules here: https://testnet.ironfish.network/about#guidelines
 
  - Official installation instructions here: https://www.ironfish.network/docs/onboarding/iron-fish-tutorial
 
- - Prior to Phase 3 launch, **we reset the chain**, and there is **another mandatory update to v0.1.58+** with a new genesis block.
+ - Prior to Phase 3 launch, **we reset the chain**
      - Running a node is an important part of Phase 3
      - Mining is *not* a part of Phase 3 (no testnet points)
-        - You can mine for fun, but there will be no carry-over of Phase 3 coins to Mainnet coins
+        - You can mine for fun or to earn transaction fees, but there will be no carry-over of Phase 3 coins to Mainnet coins
         - Pool mining on Official Ironfish Pool even with 1-2 cores is a good way to get some ORE for transaction gas.
         - Consider if you are not getting ORE from Faucet.
         - For instructions search below for "Official Ironfish Pool"
+           - GPUs are not supported by the Official Pool and are not needed for Phase 3
 
      - No carry-over of old IRON coins from Phase 1 or Phase 2
      - Your Phase 1 and Phase 2 incentive points are safe.  
@@ -26,16 +27,17 @@
      - You can see your Phase 2 Points here: https://phase2.testnet.ironfish.network/leaderboard
 
 
-Node HW minimum is at least 2 cores at 2.5 GHz or higher, 8 GB RAM (4GB if you won't be mining)
+Node HW minimum is at least 2 cores at 2.5 GHz or higher, 8 GB RAM (4GB is OK if you won't be mining to get IRON for fees)
        - at least 100 GB free space on an SSD or hard disk.
-   - Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
-      - Current Phase 3 average node traffic is under 30 Kbps upstream & downstream, with an occasional burst of 1 Mbps.
-
-   - Another good HW choice is 4 cores, 8GB RAM, 100+ GB free space, but the extra 2 cores are not really used unless you do mining to get some IRON for transaction fees instead of the faucet.
+ 
+   - Another good HW choice is 4 cores, 8GB RAM, 100+ GB free space, but the extra 2 cores are not really used unless you do mining 
    - You could mine with 2-3 cores on such a system to earn a little ORE for gas for transactions
     - for pool mining instructions, search for `Official Ironfish Pool` below
 
-If you participated in Phase 2, you will need to upgrade 2 things and reset ironfish
+Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
+    - Current Phase 3 average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
+
+If you participated in Phase 2, you will need to upgrade 2 things and reset ironfish. You will need to create a new wallet.
 
    - Node.js version to 18.x here: https://nodejs.org/en/download/
       - download and run the appropriate installer.  
@@ -46,24 +48,13 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
      - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
        - Upgrade ironfish by `npm install -g ironfish` in a PowerShell or CMD terminal window
 
-   - run this in a terminal window: `ironfish reset`
+   - Then run this in a terminal window: `ironfish reset`
       -  it will erase your Phase 2 database, required for the Phase 3 network reset
-         
-   - After doing both these upgrades and reset, you can start your iron fish node the usual way: `ironfish start` 
 
-It is **not** recommended to install from source using GitHub unless you are a developer and will be contributing to code improvements.
-
-
-NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2.
-
- - After updating, you should run **`ironfish reset`** to clear your local data. 
-
-   - See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started/_edit#9-updating-iron-fish) below  
-
-   - You **may also** need to **create a new account** with **`ironfish wallet:create`**
+   - You *will likely** need to **create a new account** with **`ironfish wallet:create`**
 
    - Find your wallet address by typing `ironfish wallet:address` 
-      - The long public key string is your address. Use it for receiving IRON from pool mining
+      - The long public key string is your address. Use it for receiving IRON from pool mining or someone else
 
  - **Info and sign-up page for Testnet Phase 3 has been posted, see https://testnet.ironfish.network/about**
  
@@ -74,7 +65,8 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
  - If you never registered, go to the https://testnet.ironfish.network/signup, register an email and blockGraffiti
    - You will need to register in order to collect points
    - Only 1 email and graffiti per person.  **No multiple accounts!**
-      - Multiple machines and miners with 1 graffiti are OK.
+      - Expect KYC before reward payout later
+      - Multiple nodes with 1 grafitti are not recommended.  They may not sync correctly with each other. 
  
 
  - In Phase 3, we reward people for
@@ -83,7 +75,8 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
     - Contributing to our code base
     - Finding bugs
     - Running a node
-  Please note that mining will not be rewarded, though you are free to mine for fun, if you like.
+    - 
+  Please note that mining will ***not*** be rewarded, though you are free to mine for fun, if you like, or to get a little IRON to mint assets and for transaction fees
 
  - How to get notified about releases and news [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
@@ -120,9 +113,6 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
 
 #### 2. [Install Ironfish](https://ironfish.network/docs/onboarding/installation-iron-fish)
  
-
-   - _CPU mining, no GPU required_, but there are 3rd party mining pools that support GPU mining  
-
    - The easiest installation method for Windows and Linux uses `npm` in a terminal window.
 
    -  **Windows npm:**  
@@ -182,7 +172,9 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
      - Paste the URL, hit Enter. 
        - Confirm the change.  It's OK that it changes your Graffiti and Node Name.  Node Name is not used. 
 
-   - Q. How can I check that my graffiti and Node Name were set correctly in my node?
+     - the `ironfish testnet` command also enables Telemetry, needed for getting points for running a node.
+
+   - Q. How can I check that my graffiti is set correctly in my node?
    - A. View them by running `ironfish config:show` from a terminal window 
 
   
@@ -203,152 +195,105 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
          - Log messages will show the percent of syncing
          - You can check status of your node in a separate terminal window with the command `ironfish status -f`
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
+
+     - If syncing is slow, you can jump ahead by downloading a snapshot of the database.
+      - See [Discord #snapshot-alerts](https://discord.com/channels/771503434028941353/1044346709389627473)
    
-#### 5. Optional Mining, does not earn Phase 3 Points  you can mine in the Official Ironfish pool**   
+#### 5. Optional Mining, does not earn Phase 3 Points!  
+   - You can mine in the Official Ironfish pool to get a little IRON for transaction and fees, as an alternative to faucet **   
 
-   -  Solo mining (same as Phase 1).    
-   -  CAUTION: Solo mining or running your own pool is **not** recommended unless you have a LOT of hashpower (like 3-5+ machines). 
-   -  Joining a mining pools is better for most smaller miners, so you can earn predictable IRON every day.
-   -  After sync is complete, you can start a miner process in another terminal window:  
-   - `ironfish miners:start -t N` where N is the number of mining threads you want to run.  
-
-     - Maximize mining power with `ironfish miners:start -t -1`
-         - "-1" means "all possible threads", like 16 threads on an 8-core, 16-hyperthread CPU.  Only recommended on a dedicated mining machine without a node.
-     - Caution: The Node requires some CPU, like 1-2 cores of 2.5+ GHz.
-
-     - Reserve some CPU power for the Node & other activities by using a positive number **less than 2x** the number of CPU cores for a shared machine.
-         - `ironfish miners:start -t 24` would use 24 threads (3/4 of total capacity) on a 16-core, 32-hyperthread CPU  
-         - On a shared Node + Miner machine, you want to reserve 1 or more threads for node & communications (for example start only 14-15 mining threads on an 8-core CPU with 16 hyperthreads)  
-
-         - **NEW**: Default view shows this once:  
-             -      Listening to node for new blocks
-               - Hashrate ... 54.9 MH/s
-           - Then it shows updates when you win a block:  
-             - `Found block: 0000000006189501 3528 55.02 MH/s`  
-             - `Block submitted successfully! 55.02 MH/s`
-         - If you want to see every new block attempt, add `-v` in the string.  
-             - Example: `ironfish miners:start -t -1 -v`  
- 
- - **Mining Pool support is native in Iron Fish** since v 0.1.26 in Phase 2 
- 
-      - You can start your own pool, or participate in the Official Iron Fish pool.  
-      - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
-      -  Pool mining benefit: no duplicate work for multiple mining machines or miner instances on high-core-count CPUs  
-
-      - Official Iron Fish pool is a good option for small miners (e.g. 1-2 machines).  
-      - There are other mining pools, but no central list.  See this Discord message: 
-         - https://discord.com/channels/771503434028941353/828803908067262484/1064564548654354524 
-      - For more pool info, see: https://github.com/iron-fish/ironfish/releases/tag/v0.1.26  
+   -  CAUTION: Solo mining or your own pool is not recommended in Phase 3.
+   
+       - Official Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
+   
     - Ask questions in [Discord #mining pool - General](https://discord.com/channels/771503434028941353/953051680017117235)
 
-#### 6. **General mining pool recommendations**   
- - There are 2 options to participate in pool: your own pool where you can add all your machines to pool. The other option is to participate in the official Ironfish pool.
+#### 6. ** Mining on Official Ironfish Pool**   
+   
+     - First run Ironfish node on your main machine and wait for full synchronization. 
+
+      - Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
+      
+     - Open a separate terminal window
   
-  1) Your own local pool:  (good for combining mining results on multiple strong machines or miner instances on high-core CPUs) 
-     - Not recommended for under 300 MH/s total hashrate. You may not mine any blocks within a day. 
-     - Default `Iron Fish Pool` will give more IRON for smaller miners < 300 MH/s with present difficulty (11may22) 
-    
-     - First of all you need to run Ironfish node on your main machine and wait for full synchronization. Look at **[Section 4](#4-start-your-node-process-and-wait-for-sync-to-complete)**  
-
-     - Decide on your private pool name. **Easiest and best is your Graffiti value.** 
-        - Like Graffiti, this is **important for your pool rewards logging and payout**!
-
-        - Configure pool name on your node:
-
-           - '**ironfish config:set poolName name-goes-here**'  
-
-        - Check it by displaying your whole config:  
-           - `ironfish config:show`  
-
-     - Next step is to run mining pool with no payouts (since you are running only your machines).
-       Use this command to set up pool: 
-
-       `ironfish miners:pools:start --no-payouts`
-     - Now you are almost done and can make connection to your pool from every machine you have (LAN or remote):
-
-
-       `ironfish miners:start -p <ip-address-of-your-node> -a <account-public-address>`  
-           
-         - Find your wallet address by typing `ironfish wallet:address`
-
-            - The long public key string is your address. 
-            - enter it into the miners:start command above.
-
-       _Reminder: If your machines are located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
-
-  2) Mine on Official Ironfish Pool - good to get a little IRON for transaction fees (gas)
-     - If you want to connect to the official pool, do the following while your node is running
-       - A) Get your wallet's public address `ironfish wallet:address`
-           - If it says no wallet, you can create a wallet with `ironfish wallet:create`
-         - your public address is the long number string
+     - Find your Phase 3 wallet address by running `ironfish wallet:address`
+           - If it says no wallet, you can create a wallet with `ironfish wallet:create`, then repeat `ironfish wallet:address` command.
            -
-         -  start miner on Official Pool with one of these commands.  Substitute your public address instead of <public address> below
+         - your public address is the long number string. That is where you will receive IRON from the pool or others
+           -
+         -  start a miner process on Official Pool with one of these commands.  
+            - Substitute your public address from `ironfish wallet:address` instead of <public address> below
            -     
              - on a 2-core machine or VPS, mine with 1 thread using:     (-t 1 parameter below means "mine with 1 thread")
                -   `ironfish miners:start -t 1 -p pool.ironfish.network -a <public-address>`  
+           -
              - on a 4-core machine or VPS, you can mine with up to 3 threads:   (the -t 3 parameter below means "mine with 3 threads")
                -   `ironfish miners:start -t 3 -p pool.ironfish.network -a <account-public-address>`  
 
-   
-    - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
     - See also the Discord #miningpool-general channel: https://discord.com/channels/771503434028941353/953051680017117235
  
 #### 7. **Mining FAQs** 
-   - Q. How can I know if my solo miner is working? (not pool mining)
-   - A. After you run a solo mining command like: ironfish miners:start -t 15
-     - It will show '"starting to mine" and confirm the graffiti it is using (important to match yours!):  
+   - Q. How can I know if my pool miner is working?
+   - A. Your miner window will show:
+     - '"starting to mine with public address"  (which should match your wallet address above)  
        - `Starting to mine with graffiti: ProductGuy connecting to node`
-       - `Connecting to node...`  
-       - `Successfully connected to node`  
-       - `Listening to node for new blocks`  
+       - `Connecting to pool...`  
+       - `Successfully connected to pool`  
+       - `Subscribing to pool to receive work`  
+       - `Hashrate... | 3.81 MH/s (38147430
+         - The Hashrate line will refresh until your machine wins a share of a block found by the pool.
+            - this can take a few minutes or up to an hour
 
-      - You won't see anything else until your machine wins a block.  You can confirm activity by checking that your CPU is busy.
-     - Alternatively, you can enable `-v` "verbose" option to show Hashrate every few seconds, like on v.0.1.29 and earlier:
-       - `ironfish miners:start -t 15 -v`
-       - Then every few seconds you will see a line like this:
-           - Hashrate ...  58.80 MH/s (588032921
+      - Whenever your machine wins a share, it will show:
+         - `Found share: 0000000000000006783244 16784 3.78 MH/s`     
+
+    - To see your mining earnings, you can check your balance every couple of hours with `ironfish wallet:balances`
+    - The Official Pool pays out shares (fractional IRON) every 2 hours
+    - You can see when the pool finds a block and when it pays out in [Mining Pool #alerts](https://discord.com/channels/771503434028941353/953051484008874014)
 
    - Q. If I stop my miner and restart it, will I lose anything?
    - A. No, only a gap in hashpower for as many minutes as it's stopped.
        - Your submitted transactions are safe and permanent on the blockchain. 
        - Your Testnet points for hosting a node are assigned automatically from telemetry.
-       - Your node will retain your block count and IRON tokens in your local Account.
+
 
 #### 8. **Mining Performance FAQs**
    - Q. How can I know how powerful my machine is?
-   - A. The number in your miner command window like "60.09 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
-         - Machines with hashrates < 50 MH/s may take more than a week to mine a block  
-         - Machines with hashrates > 300 MH/s will usually mine a few blocks in a week  
-         - These numbers will change as the network grows. They are also quite variable due to randomness!  
-   - Q. How long will it take my machine to mine a block?
-   - A. It's hard to predict. Could be some days or even weeks.
-   - Q. Can I combine machines to get more hashrate?
-   - A. Yes.  Best way is to combine them in a mining pool - your own, or the Iron Fish one. There are other third-party pools. 
-           - See   [**General mining pool recommendations**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#general-mining-pool-recommendations) above  
+   - A. The number in your miner command window like "4.2 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
+         - Machines with hashrates < 5 MH/s may take 30 minutes or more to find a share in the Official Pool.  Over a few hours you will get enough IRON for transaction fees. 
+         - Machines with hashrates > 10 MH/s will usually earn a few shares in an hour.  2-3 hours of mining should be enough for IRON for fees for Minting, Burning, Sending for all of Phase 3 if you use a very small fraction of IRON for each transaction.
+
+ 
    - Q. How can I get Testnet Points since mining does not earn points in Phase 3?
    - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
        - You need to request points for Submitting Pull Requests or Bugs using the buttons on that page.
        - It may take a few days to receive points; the Developers are improving the code _and_ reviewing many submissions
           - Please be patient with them. Thanks!
 
-#### 9. **Example mining machine performance** 
+#### 9. **Example mining machine performance**  
+   - NOTE - even 2 core machines are OK for Phase 3 to get a little IRON for transactions & fees
    - Q. What are some example machines and their hashrates?
    - A.: 
-      - 2-core late 2020 Athlon Silver 2-core, 2-thread laptop chip: 6.5 to 7 MH/s,
-          - enough to earn 1 IRON per 8 hours in Official Pool on 22 Jan 2023
-             - 1 IRON is enough for whole Testnet Phase 3 for submitting transactions like minting, burning, sending
-      - 4-core 2012 MacBook Pro: 9 MH/s   - gets hot, unlikely to mine any  blocks in solo mining
-      - 6-core 2018 MacBook Pro: 19 MH/s  - gets hot, low likelihood to mine blocks, but has happened
-      - 8-core Ryzen 7 5700G: 70 MH/s at 4.1 GHz on V0.1.62 in Phase 3 - earning about 3 IRON/hour in official pool on 21 Jan 2023
-      - 16-core Ryzen 9 5950X: 110 MH/s   - an efficient Iron Fish mining machine! Very popular
-      - For more exotic and powerful systems (EPYC, XEON), read through the [Mining channel](https://discord.com/channels/771503434028941353/828803908067262484) in our Discord  
+      - 2-core late 2020 Athlon Silver 2-core, 2-thread laptop chip: 4 MH/s mining with 1 core
+          - enough to earn 0.1 IRON per 8 hours in Official Pool in 5 Feb 2023
+             - 0.1 IRON is enough for whole Testnet Phase 3 for submitting transactions like minting, burning, sending
+      - 4-core 2012 MacBook Pro: 10 MH/s   - gets hot if mining on all 3 cores
+      - 6-core 2018 MacBook Pro: 20 MH/s  - gets hot if mining on 4-5 cores
+
+    - Strong machines below, strength not needed for Phase 3, but can run node and miners well to earn IRON for fees or fun
+
+      - 8-core Ryzen 7 5700G: 70 MH/s at 4.1 GHz on V0.1.64 in Phase 3 - earning about 8 IRON per 12 hours in official pool on 4 Feb 2023
+      - 16-core Ryzen 9 5950X: 130+ MH/s 
+
 
 #### 10. **Updating Iron Fish**
  - If you installed Iron Fish using the command `npm -g install ironfish', run it again to update.
  - Ensure you upgrade to Node.js 18.x for Phase 3, else node and miner won't work.
+    - go to https://nodejs.org/en/download/, check the box to install other required software
 
 
  - **If you [installed from source code](https://ironfish.network/docs/onboarding/installation-iron-fish#from-source),
+     - Uncommon - developers only
 
    - Run all commands from the root (top-level) Iron Fish directory. If you are unsure, if you do `ls` or `dir`, you should see files like `CODE_OF_CONDUCT.md` and `CONTRIBUTING.md`
 
