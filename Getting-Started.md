@@ -4,9 +4,9 @@
 
 
  - Find the current Iron Fish version here:  https://github.com/iron-fish/ironfish/releases
-      - v0.1.62 as of 21jan2023
+      - v0.1.64 as of 5 feb 2023
 
-   - NOTE - you must **Upgrade Iron Fish to current version within a week of each release** in order to continue to receive Testnet points for running a node.  
+   - NOTE - you must **Upgrade Iron Fish to current version within 1 week of each release** in order to continue to receive Testnet points for running a node.  
 
  - Testnet Info and Points-earning rules here: https://testnet.ironfish.network/about#guidelines
 
@@ -26,13 +26,14 @@
      - You can see your Phase 2 Points here: https://phase2.testnet.ironfish.network/leaderboard
 
 
-Node HW minimum is at least 2 cores at 2.5 GHz or higher, 8 GB RAM, at least 100 GB free space on an SSD or hard disk.
+Node HW minimum is at least 2 cores at 2.5 GHz or higher, 8 GB RAM (4GB if you won't be mining)
+       - at least 100 GB free space on an SSD or hard disk.
    - Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
       - Current Phase 3 average node traffic is under 30 Kbps upstream & downstream, with an occasional burst of 1 Mbps.
 
-   - Another good HW choice is 4 cores, 8GB RAM, 100+ GB free space, but the extra 2 cores are not really used.
-   - You could mine with 2 cores on such a system to earn a little ORE for gas for transactions
-
+   - Another good HW choice is 4 cores, 8GB RAM, 100+ GB free space, but the extra 2 cores are not really used unless you do mining to get some IRON for transaction fees instead of the faucet.
+   - You could mine with 2-3 cores on such a system to earn a little ORE for gas for transactions
+    - for pool mining instructions, search for `Official Ironfish Pool` below
 
 If you participated in Phase 2, you will need to upgrade 2 things and reset ironfish
 
@@ -62,7 +63,7 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
    - You **may also** need to **create a new account** with **`ironfish wallet:create`**
 
    - Find your wallet address by typing `ironfish wallet:address` 
-      - The long public key string is your address. Use it for receiving IRON from pool mining.
+      - The long public key string is your address. Use it for receiving IRON from pool mining
 
  - **Info and sign-up page for Testnet Phase 3 has been posted, see https://testnet.ironfish.network/about**
  
@@ -196,14 +197,14 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
 #### 4. **Start your Node process and wait for sync to complete**  
    - Type one of these in a terminal window:  
       - On an Intel Mac or system installed with `npm` method above: `ironfish start`
-      - If installed from source: `yarn start start`
+      - If installed from source: `yarn start start`  (most people should not use source method)
 
       - Once started, a new node will **sync with the blockchain for at least 2 hours**, up to several hours
          - Log messages will show the percent of syncing
          - You can check status of your node in a separate terminal window with the command `ironfish status -f`
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes
    
-#### 5. Optional Mining, does not earn Phase 3 Points  **Start Mining - you can mine solo or in a pool**   
+#### 5. Optional Mining, does not earn Phase 3 Points  you can mine in the Official Ironfish pool**   
 
    -  Solo mining (same as Phase 1).    
    -  CAUTION: Solo mining or running your own pool is **not** recommended unless you have a LOT of hashpower (like 3-5+ machines). 
@@ -275,19 +276,20 @@ NOTE - Mining will **not** work with the Wallet Address that you used in Phase 2
 
        _Reminder: If your machines are located in different networks you have to forward **9034** port with firewall (e.g. UFW)._
 
-  2) Official Ironfish Pool
-     - If you want to connect to the official pool you don't need to run your own node, just create account and start miner with this command:
+  2) Mine on Official Ironfish Pool - good to get a little IRON for transaction fees (gas)
+     - If you want to connect to the official pool, do the following while your node is running
+       - A) Get your wallet's public address `ironfish wallet:address`
+           - If it says no wallet, you can create a wallet with `ironfish wallet:create`
+         - your public address is the long number string
+           -
+         -  start miner on Official Pool with one of these commands.  Substitute your public address instead of <public address> below
+           -     
+             - on a 2-core machine or VPS, mine with 1 thread using:     (-t 1 parameter below means "mine with 1 thread")
+               -   `ironfish miners:start -t 1 -p pool.ironfish.network -a <public-address>`  
+             - on a 4-core machine or VPS, you can mine with up to 3 threads:   (the -t 3 parameter below means "mine with 3 threads")
+               -   `ironfish miners:start -t 3 -p pool.ironfish.network -a <account-public-address>`  
 
-         `ironfish miners:start -p pool.ironfish.network -a <account-public-address>`  
-
-         - run `ironfish wallet:address` to return your public key address for above command. It's the long number string
-
-         - you can leave poolName as the default: `Iron Fish Pool` in your config  
-
-            - To revert to the default node pool config and join the offical Iron Fish Pool (overwriting a private pool config), run:  
-                - `ironfish config:set poolName "Iron Fish Pool"` 
-
-
+   
     - For more details on mining pools, see https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
     - See also the Discord #miningpool-general channel: https://discord.com/channels/771503434028941353/953051680017117235
  
