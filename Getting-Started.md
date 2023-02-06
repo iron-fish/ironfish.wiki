@@ -215,7 +215,9 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
 
 
 #### 6. **[Optional Mining on Official Ironfish Pool](#6-optional-mining-on-official-ironfish-pool)**  
-  - You can mine in the Official Ironfish pool to get a little IRON for transaction and fees, as an alternative to Faucet **   
+  - Mining is not required or rewarded in Phase 3.
+   - But there is 1 benefit:
+  - You can mine in the Official Ironfish pool to get a little IRON for transaction and fees, as an alternative to `ironfish faucet` command **   
      - you only need to mine a few hours or a day to get plenty of IRON for whole Phase 3 if you use only small amounts when Minting.
        - Beware that continuous mining for many hours or days could get a VPS banned by your hoster.
           - 
@@ -298,12 +300,13 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
    - Q. What are some example machines and their hashrates?
    - A.: 
       - 2-core late 2020 Athlon Silver 2-core, 2-thread laptop chip: 4 MH/s mining with 1 core
-          - enough to earn 0.1 IRON per 8 hours in Official Pool in 5 Feb 2023
-             - 0.1 IRON is enough for whole Testnet Phase 3 for submitting transactions like minting, burning, sending
+          - enough to earn 0.05 to 0.1 IRON per 12 hours in Official Pool in 5 Feb 2023
+             - 0.05 IRON is enough for whole Testnet Phase 3 for submitting transactions like minting, burning, sending
+               - simply Mint very small amounts like 0.0001 of your Custom Asset. Burn 0.0005, Send 0.0005.
       - 4-core 2012 MacBook Pro: 10 MH/s   - gets hot if mining on all 3 cores
       - 6-core 2018 MacBook Pro: 20 MH/s  - gets hot if mining on 4-5 cores
 
-    - Strong machines below, such strength is not needed for Phase 3, but can run node and miners well to earn IRON for fees or fun
+    - Strong machines are listed below. Such strength is not needed for Phase 3, but can run node and miners well to earn IRON for fees or fun
 
       - 8-core Ryzen 7 5700G: 70 MH/s at 4.1 GHz on V0.1.64 in Phase 3 - earning about 8 IRON per 12 hours in official pool on 4 Feb 2023
       - 16-core Ryzen 9 5950X: 130+ MH/s 
