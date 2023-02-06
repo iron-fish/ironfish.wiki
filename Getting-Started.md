@@ -216,13 +216,17 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
 
 #### 6. **[Optional Mining on Official Ironfish Pool](#6-optional-mining-on-official-ironfish-pool)**  
   - You can mine in the Official Ironfish pool to get a little IRON for transaction and fees, as an alternative to Faucet **   
-      -  CAUTION: Solo mining or your own pool is not recommended in Phase 3. 
+     - you only need to mine a few hours or a day to get plenty of IRON for whole Phase 3 if you use only small amounts when Minting.
+       - Beware that continuous mining for many hours or days could get a VPS banned by your hoster.
+          - 
+      -  CAUTION: Solo mining or your own pool is not recommended in Phase 3. Why?
         - Low chance of earning blocks. 
         - Don't need much IRON for Minting assets and transaction fees
           - Need less than 0.1 IRON for all of phase 3. Don't need a full block reward.
         - Pool mining for a few hours is better and more reliable way to get IRON
 
-       - Official Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
+       - How does Official Pool mining work?
+           - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
 
     - First run Ironfish node on your main machine and wait for full synchronization to the blockchain 
        - (run `ironfish status -f` in a separate terminal, wait for Blockchain line to show (SYNCED) at end
@@ -242,6 +246,10 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
            -
              - on a 4-core machine or VPS, you can mine with up to 3 threads:   (the -t 3 parameter below means "mine with 3 threads")
                -   `ironfish miners:start -t 3 -p pool.ironfish.network -a <account-public-address>`  
+
+         - To see your mining earnings, you can check your balance every couple of hours with `ironfish wallet:balances`
+          - OK to stop if you have 0.1 IRON.  It will last you the whole Phase 3 if you only Mint small amounts at a time.
+
 
     - See also the Discord #miningpool-general channel: https://discord.com/channels/771503434028941353/953051680017117235
  
