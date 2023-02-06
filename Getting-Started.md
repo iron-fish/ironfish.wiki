@@ -100,7 +100,7 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
      - at least 100 GB free space on an SSD or hard disk.
  
    - A good HW choice is 4 cores, 8GB RAM, 100+ GB free space, but the extra 2 cores are not really used unless you do mining 
-      - You could mine with 2-3 cores on such a system to earn a little IRON for transactions and fees
+      - You could mine with 2-3 cores for a few hours on such a system to earn a little IRON for transactions and fees
       - for pool mining instructions, search for `Official Ironfish Pool` below
 
    - Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
