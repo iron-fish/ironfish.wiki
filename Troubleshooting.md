@@ -6,11 +6,11 @@ In most cases, this is because you need to link your Iron Fish account to the wa
 
 Other causes of missing node-running points include:
  -  Your node's Iron Fish version is too old (more than a week behind latest). 
-    - See 9. below to check and fix
+    - See 11. below to check and fix
  -  Your node's Telemetry setting = false and Telemetry is STOPPED
-    - See 11. below for how to check and fix
+    - See 9. below for how to check and fix
 
-To check to see if your node and wallet is linked: 
+To check to see if your node and wallet are linked: 
 
  - At the command line, enter `ironfish status` to check the status of your node. In the information returned, you should see information including the version of Iron Fish you have installed, an indication of whether the node is started or stopped, and crucially, the **Node Name** , which should be your **graffiti**
 
@@ -25,7 +25,7 @@ To check to see if your node and wallet is linked:
 5. Back at the command line, Type in `ironfish testnet`, and at the prompt, paste **the URL** of your Iron Fish user account page.
 6. Type **Y** to register your username
 7. At the command line, enter `ironfish status`. You should now see your **graffiti** listed next to Node name (not used) and Block Grafitti (critically important). Your actions such as minting, burning etc. will now earn points that will transfer to your Testnet account.
-8. The `ironfish testnet` command will also enable your node's Telemetry to report its running hours to earn points. 
+The `ironfish testnet` command will also enable your node's Telemetry to report its running hours to earn points. 
 
 8. Is your node's Telemetry disabled? (shows "Telemetry STOPPED" at the bottom when you run `ironfish status`. 
 9. You can fix it by running `ironfish config:set enableTelemetry true`
