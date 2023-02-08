@@ -14,7 +14,7 @@ To check to see if your node and wallet are linked:
 
  - At the command line, enter `ironfish status` to check the status of your node. In the information returned, you should see information including the version of Iron Fish you have installed, an indication of whether the node is started or stopped, and crucially, the **Node Name** , which should be your **graffiti**
 
-*If you do not see your graffiti listed next to **Node Name**, this means that you have not linked the node and wallet to the Iron Fish account. To fix this, take the following steps:*  
+*If you do not see your graffiti listed next to **Node Name**, this means that you have not linked the node and wallet to the Iron Fish account. We recommend running through the following steps:*  
 1. Visit https://testnet.ironfish.network/login, enter your email address and click **Login**.
 2. Open your email and click the Iron Fish **login link** sent to you.
 3. The page that opens will show the *Iron Fish Leaderboard*.  Hover the mouse over your **graffiti/name** that appears in the upper-right hand corner of the screen and click on it to be taken to your Testnet user page. The URL will read something like: *testnet.ironfish.network/users/12345*.
