@@ -9,6 +9,12 @@ Other causes of missing node-running points include:
     - See 11. below to check and fix
  -  Your node's Telemetry setting = false and Telemetry is STOPPED
     - See 9. below for how to check and fix
+ - You aren't using your Grafitti as the name of Assets you mint, burn, and send. 
+    - This is required.  
+      - Enter your registered Grafitti as both "name" and "metatadata" when you Mint an asset. It's case-sensitive
+      - Use the same Grafitti for every week's tasks
+      - Select your grafitti-named asset when you Burn and Send
+         - you can see your asset balance and your IRON balance with `ironfish wallet:balances`   (balance only shows IRON) 
 
 To check to see if your node and wallet are linked: 
 
