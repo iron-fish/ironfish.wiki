@@ -14,7 +14,8 @@ Other causes of missing node-running points include:
       - Enter your registered Grafitti as both "name" and "metatadata" when you Mint an asset. It's case-sensitive
       - Use the same Grafitti for every week's tasks
       - Select your grafitti-named asset when you Burn and Send
-         - you can see your asset balance and your IRON balance with `ironfish wallet:balances`   (balance only shows IRON) 
+         - you can see your custom asset balance(s) and your IRON balance with `ironfish wallet:balances`   
+           - `ironfish balance` is different: it only shows IRON balance
 
 To check to see if your node and wallet are linked: 
 
