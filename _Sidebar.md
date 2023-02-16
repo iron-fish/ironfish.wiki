@@ -3,6 +3,7 @@
  * [Getting Started](Getting-Started)
  * [Known Issues](Known-Issues)
  * [Bootstrap Nodes](Bootstrap-Nodes)
+
 **Contributors**
  * [Development](Development)
  * [Linting and formatting](https://github.com/iron-fish/ironfish/wiki/Linting-and-Formatting)
