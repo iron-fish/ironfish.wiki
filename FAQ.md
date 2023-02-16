@@ -16,7 +16,7 @@ In the response to `ironfish status`, you’d see that the Syncer is 'idle' when
 Else, it appears as 'In Progress'
 
 To sync up faster, use our blockchain snapshot. The command to do so is 
-`ironfish chain: download`
+`ironfish chain:download`
 
 2: Ensure that telemetry is enabled.
 You can see In the response to `ironfish status` whether Telemetry is disabled.
