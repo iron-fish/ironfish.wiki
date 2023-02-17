@@ -2,6 +2,8 @@ These known issues are things we know about and are addressing.
 
 **Check the official FAQ: https://testnet.ironfish.network/faq**
 
+** See also the Troubleshooting page: https://github.com/iron-fish/ironfish/wiki/Troubleshooting
+
 **Have something new? https://github.com/iron-fish/ironfish/issues**
 
 ## Known Issues
