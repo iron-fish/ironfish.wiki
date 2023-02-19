@@ -15,6 +15,10 @@
 
    - NOTE - you must **Upgrade Iron Fish to current version within *1 week* of each new release** in order to *continue* to receive Testnet points for running a node.  
 
+## New to Iron Fish?  Jump down to [**Table Of Contents and Overview**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#overview-and-table-of-contents)   
+
+##  Upgrading from Phase 2?
+
  - Testnet Info and Points-earning rules here: https://testnet.ironfish.network/about#guidelines
 
  - Official installation instructions here: https://www.ironfish.network/docs/onboarding/iron-fish-tutorial
