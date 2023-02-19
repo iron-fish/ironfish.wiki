@@ -11,11 +11,13 @@ These known issues are things we know about and are addressing.
    * Type the command: `ironfish status`
    * Check that you are running version 0.1.67 or greater 
      * You must upgrade to current version within 1 week of release.  
-     * See [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) channel in Discord to find when latest version was released  
-   * Check that your blockchain is "(SYNCED)" in the output of `ironfish status`
+     * See [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) channel in Discord to find when latest version was released
+     * See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started#10-updating-iron-fish)    
+   * If no faucet, check that your blockchain is "(SYNCED)" in the output of `ironfish status`
  * #### I am receiving an "invalid email address" error when trying to use the faucet
    * The faucet has limits on how often you can request funds from it.
    * If you have requested more than 2 times in the last 3 days, you will need to wait.
+ 
  * #### I am not receiving points on the leaderboard for a successful mint/burn
    * Check that the asset name matches your graffiti on the testnet website. If you have quotes around your asset name, you should re-create it.
    * `ironfish wallet:balances`
