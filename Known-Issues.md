@@ -7,7 +7,7 @@ These known issues are things we know about and are addressing.
 **Have something new? https://github.com/iron-fish/ironfish/issues**
 
 ## Known Issues
- * #### I am not receiving any $IRON from the faucet
+ * #### I am not receiving Node-running points, or not receiving any $IRON from the faucet
    * Type the command: `ironfish status`
    * Check that you are running version 0.1.67 or greater 
      * You must upgrade to current version within 1 week of release.  
