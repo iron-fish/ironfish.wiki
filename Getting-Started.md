@@ -325,8 +325,9 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
 #### 10. **Updating Iron Fish**  
  - If you installed Iron Fish using the command `npm -g install ironfish', run it again to update.
  - Ensure you upgrade to Node.js 18.x for Phase 3, else node and miner won't work.
-    - go to https://nodejs.org/en/download/, check the box to install other required software
-
+    - go to https://nodejs.org/en/download/, check the box to install other required software  
+  
+ - If you installed Iron Fish using some other instructions (NodesGuru, Abraham Chase, some video, etc), please see their instructions.  
 
  - **If you [installed from source code](https://ironfish.network/docs/onboarding/installation-iron-fish#from-source),
      - Uncommon - developers only
