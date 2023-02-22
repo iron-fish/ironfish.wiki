@@ -11,9 +11,9 @@
 
  - Find the current Iron Fish version here:  https://github.com/iron-fish/ironfish/releases
       - v0.1.67 was released on 10 feb 2023
-      - to continue to get node points, you must upgrade to it within 1 week of release, by 17feb23
+      - v0.1.68 was released 21 feb 2023. Upgrade by 28 Feb to continue to get node points.
+      - CAUTION: to continue to get node points, you **must** upgrade to current version within 1 week of a new release
 
-   - NOTE - you must **Upgrade Iron Fish to current version within *1 week* of each new release** in order to *continue* to receive Testnet points for running a node.  
 
 ## New to Iron Fish?  Jump down to [**Table Of Contents and Overview**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#overview-and-table-of-contents)   
 
