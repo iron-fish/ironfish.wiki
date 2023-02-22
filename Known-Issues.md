@@ -10,6 +10,7 @@ These known issues are things we know about and are addressing.
  * #### I am not receiving Node-running points, or not receiving any $IRON from the faucet
    * Type the command: `ironfish status`
    * Check that you are running version 0.1.67 or greater 
+    * 1.68 was released 21 Feb and is required starting 28 Feb to get node points
      * You must upgrade to current version within 1 week of release.  
      * See [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) channel in Discord to find when latest version was released
      * See [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started#10-updating-iron-fish)    
