@@ -2,16 +2,20 @@
   
 ## Announcement: - Phase 3 went live on 18 January 2023.  Node.js and Iron Fish upgrades are required from Testnet Phase 2
 
-##  Phase 3 will end on 7 March 2023.  Learn more in the [10 Feb Monthly Pulse YouTube](https://www.youtube.com/watch?v=BPn2O96TbIg)
+##  UPDATE -- Phase 3 will end *EARLY* on Saturday 25 Feb 2023.  
+  -  Reason: due to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
 
-## MANDATORY UPGRADE TO 1.67: 
+## Mainnet will start on 14 March.  Rewards will be after that.
+
+
+## MANDATORY UPGRADE TO at least 1.67 or better: 1.68: 
    -  If you stopped getting node points on 17 Feb, 
    -   upgrade your node according to the instructions you used to install.
    - For Iron Fish standard update "npm" method : see [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started#10-updating-iron-fish)
 
  - Find the current Iron Fish version here:  https://github.com/iron-fish/ironfish/releases
       - v0.1.67 was released on 10 feb 2023
-      - v0.1.68 was released 21 feb 2023. Upgrade by 28 Feb to continue to get node points.
+      - v0.1.68 was released 21 feb 2023. 
       - CAUTION: to continue to get node points, you **must** upgrade to current version within 1 week of a new release
 
 
