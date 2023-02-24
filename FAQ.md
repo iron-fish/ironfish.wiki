@@ -1,5 +1,9 @@
 # Questions
 
+**Update: Testnet Phase 3 ends *EARLY* - now on Saturday 23feb23** 
+  -  Reason: to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
+
+
 ### How do I get started?
 A: The best way to setup is to use the npm install -g ironfish command, you can read more about it here: https://ironfish.network/docs/onboarding/installation-iron-fish
 
