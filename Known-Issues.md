@@ -1,5 +1,8 @@
 These known issues are things we know about and are addressing.
 
+**Update: Testnet Phase 3 ends *EARLY* - now on Saturday 23feb23** 
+  -  Reason: to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
+
 **Check the official FAQ: https://testnet.ironfish.network/faq**
 
 ** See also the Troubleshooting page: https://github.com/iron-fish/ironfish/wiki/Troubleshooting
