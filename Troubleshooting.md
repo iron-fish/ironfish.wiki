@@ -6,7 +6,7 @@ In most cases, this is because you need to link your Iron Fish account to the wa
 
 Other causes of missing node-running points include:
  -  Your node's Iron Fish version is too old (more than a week behind latest). 
-    - **Mandatory upgrade to 1.67 as of 17feb23 to get node points**  
+    - **Mandatory upgrade to 1.67 or 1.68 (current) to get node points**  
     - See 11. below to check and fix
  -  Your node's Telemetry setting = false and Telemetry is STOPPED
     - See 9. below for how to check and fix
