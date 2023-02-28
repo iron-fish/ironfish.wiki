@@ -11,6 +11,9 @@ Testnet history: - Phase 3 went live on 18 January 2023.
 ### Testnet Rewards will be distributed some time after mainnet start. Expect KYC  
  - Watch #announcements Discord channel for news.  
 
+- **For additional news, register in Discord channel [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066)**    
+
+
 Instructions below will be updated before Mainnet starts.
 
 ##  What to do after end of Testnet Phase 3 (last Testnet Phase)  
