@@ -1,6 +1,6 @@
 # Questions
 
-**Update: Testnet Phase 3 ends *EARLY* - now on Saturday 23feb23** 
+**Update: Testnet Phase 3 ends *EARLY* - now on Saturday 25feb23** 
   -  Reason: to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
 
 
