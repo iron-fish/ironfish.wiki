@@ -1,6 +1,6 @@
   
   
-## Announcement: - Phase 3 went live on 18 January 2023.  Node.js and Iron Fish upgrades are required from Testnet Phase 2
+## Testnet history: - Phase 3 went live on 18 January 2023.  Node.js and Iron Fish upgrades were required from Testnet Phase 2
 
 ##  UPDATE -- Phase 3 ended on Saturday 25 Feb 2023 at 23:59 UTC.  
   -  Reason for sudden end: due to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
