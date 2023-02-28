@@ -2,45 +2,64 @@
   
 ## Announcement: - Phase 3 went live on 18 January 2023.  Node.js and Iron Fish upgrades are required from Testnet Phase 2
 
-##  UPDATE -- Phase 3 will end *EARLY* on Saturday 25 Feb 2023 at 23:59 UTC.  
-  -  Reason: due to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
+##  UPDATE -- Phase 3 ended on Saturday 25 Feb 2023 at 23:59 UTC.  
+  -  Reason for sudden end: due to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
 
-## Mainnet will start on 14 March.  Rewards will be after that.
+  - Your points were captured for activities done by that day & time
+  - Bug Reports and PRs are still being reviewed by the team
 
 
-## MANDATORY UPGRADE TO at least 1.67 or better: 1.68: 
-   -  If you stopped getting node points on 17 Feb, 
+## Mainnet will start on 14 March.  See [Mainnet Announcement] (https://discord.com/channels/771503434028941353/816795744680935445/1079856613902524426)  
+
+### Testnet Rewards will be distributed some time after mainnet start. Expect KYC  
+ - Watch #announcements Discord channel for news.  
+
+Instructions below will be updated before Mainnet starts.
+
+ - What to do after end of Testnet Phase 3 (last Testnet Phase)  
+1)  Good but not required: back up your wallet:  
+    - run this in a terminal window: `ironfish wallet:export` and save the long string someplace safe.  
+    - it's not really needed, but it's good practice for mainnet  
+
+  - No Carry-over of Phase 3 IRON or other assets.  
+
+  - You can still run a node or mine for fun and practice, but there are no rewards, and coins won't be worth anything.  
+
+  - If you don't want to keep running,  
+
+2) Delete the big things off your node:   Node.js directories, and .ironfish directory (under username)
+
+3) Stop your node
+   - kill the processes or Ctrl-C out of the windows.  See the installation guide you followed for how.
+
+
+## In Mainnet:
+ - You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for getting Mined IRON
+ - You can mine.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
+  - There are 2 known proprietary GPU pools: Zk.work and Hpool.
+     - They have different payment policies.  You should read TOS to see if you want to participate
+   - There may be other GPU pools
+
+  - Iron Fish Official Pool is CPU-Only so far.  You could mine there with CPUs, but don't expect much IRON
+    - In the future there may be GPU support
+
+
+    - See Section 6 below, Optional Mining on Official Ironfish Pool
+
+
+##  Current node version = 0.1.70
    -   upgrade your node according to the instructions you used to install.
    - For Iron Fish standard update "npm" method : see [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started#10-updating-iron-fish)
 
  - Find the current Iron Fish version here:  https://github.com/iron-fish/ironfish/releases
-      - v0.1.67 was released on 10 feb 2023
-      - v0.1.68 was released 21 feb 2023. 
-      - CAUTION: to continue to get node points, you **must** upgrade to current version within 1 week of a new release
-
+    
 
 ## New to Iron Fish?  Jump down to [**Table Of Contents and Overview**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#overview-and-table-of-contents)   
 
-##  Upgrading from Phase 2?
-
- - Testnet Info and Points-earning rules here: https://testnet.ironfish.network/about#guidelines
 
  - Official installation instructions here: https://www.ironfish.network/docs/onboarding/iron-fish-tutorial
 
- - Prior to Phase 3 launch, **we reset the chain**
-     - Running a node is an important part of Phase 3
-     - Mining is *not* a part of Phase 3 (no testnet points)
-        - You can mine for fun or to earn transaction fees, but there will be no carry-over of Phase 3 coins to Mainnet coins
-        - Pool mining on Official Ironfish Pool even with 1-2 cores is a good way to get some ORE for transaction gas.
-        - Consider if you are not getting ORE from Faucet.
-        - For instructions search below for "Official Ironfish Pool"
-           - GPUs are not supported by the Official Pool and are not needed for Phase 3
-
-     - No carry-over of old IRON coins from Phase 1 or Phase 2
-     - Your Phase 1 and Phase 2 incentive points are safe.  
-     - You can see your Phase 1 Points here: https://phase1.testnet.ironfish.network/leaderboard
-     - You can see your Phase 2 Points here: https://phase2.testnet.ironfish.network/leaderboard
-
+ - Sufficient for Node, not miner
 
 Node HW minimum is at least 2 cores at 2.5 GHz or higher, 8 GB RAM (4GB is OK if you won't be mining to get IRON for fees)
        - at least 100 GB free space on an SSD or hard disk.
@@ -50,9 +69,7 @@ Node HW minimum is at least 2 cores at 2.5 GHz or higher, 8 GB RAM (4GB is OK if
     - for pool mining instructions, search for `Official Ironfish Pool` below
 
 Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
-    - Current Phase 3 average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
-
-If you participated in Phase 2, you will need to upgrade 2 things and reset ironfish. You will need to create a new wallet.
+    - Current version average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
 
    - Node.js version to 18.x here: https://nodejs.org/en/download/
       - download and run the appropriate installer.  
@@ -63,40 +80,13 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
      - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
        - Upgrade ironfish by `npm install -g ironfish` in a PowerShell or CMD terminal window
 
-   - Then run this in a terminal window: `ironfish reset`
-      -  it will erase your Phase 2 database, required for the Phase 3 network reset
 
-   - You *will likely** need to **create a new account** with **`ironfish wallet:create`**
-
-   - Find your wallet address by typing `ironfish wallet:address` 
-      - The long public key string is your address. Use it for receiving IRON from pool mining or someone else
-
- - **Info and sign-up page for Testnet Phase 3 has been posted, see https://testnet.ironfish.network/about**
  
-     - **Please read Phase 3 FAQs here: https://testnet.ironfish.network/faq**
-
- - If you registered in Phases 1 or 2, you are already registered for Phase 3.  
-
- - If you never registered, go to the https://testnet.ironfish.network/signup, register an email and blockGraffiti
-   - You will need to register in order to collect points
-   - Only 1 email and graffiti per person.  **No multiple accounts!**
-      - Expect KYC before reward payout later
-      - Multiple nodes with 1 grafitti are not recommended.  They may not sync correctly with each other. 
- 
-
- - In Phase 3, we reward people for
-    - Minting and Burning assets, where the asset name is your graffiti (You can mint and burn 1X/week)
-    - Sending assets, where the asset name is your graffiti (You can send assets 1X/week)
-    - Contributing to our code base
-    - Finding bugs
-    - Running a node
-    - Please NOTE that mining will ***NOT*** be rewarded, though you are free to mine for fun, if you like, or to get a little IRON to mint assets and for transaction fees (alternative to faucet)
-
  - How to get notified about releases and news [here](https://github.com/iron-fish/ironfish/wiki/FAQ#to-get-updates-about-phase-2-visit-the-choose-alerts-discord-channel-and-select-the-notifications-you-want-to-receive)  
 
 ## Overview and Table of Contents: 
 1.   **[Hardware and Network Bandwidth Requirements - Phase 3](#1-hardware-and-network-bandwidth-requirements---phase-3)**  
-1.   **[Sign up for the Testnet](#2-sign-up-for-the-testnet)**  
+1.   ** - Testnet ended 25 Feb.
 1.   **[Install Iron Fish](#3-Install-Iron-Fish)**  
 1.   **[Configure your node to use your blockGrafitti from your Testnet registration](#4-Configure-your-node-to-use-your-blockGraffiti-from-your-Testnet-registration)**  
 1.   **[Start your Node process, optionally download a snapshot, and wait for sync to complete](#5-start-your-node-process-and-wait-for-sync-to-complete)**  
@@ -121,21 +111,6 @@ If you participated in Phase 2, you will need to upgrade 2 things and reset iron
        - Current Phase 3 average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
 
 
-#### 2. Sign up for the Testnet 
-   - Visit https://testnet.ironfish.network/signup and register
-   - Q. What should I put for my Graffiti?
-   - A. It doesn't matter. It's like a nickname or label. 
-      - **The graffiti is how we credit you for submitting transactions and other incentivized activities.**  
-        - **Your node/miner must use it.**  
-      - You could use your Discord handle, or something completely different, unique to you.
-      - Maximum graffiti length is 32 chars. 
-      - The registration page checks that your graffiti is unique.
-   - Q. How can I verify my registration and graffiti?
-   - A. Log into the [Leaderboard](https://testnet.ironfish.network/leaderboard). 
-       - Search for your graffiti, click into your line, view your individual page.  
-       - That whole URL is your **`User ID`** that you will use below with `testnet` command.  
-
-      - Tip: you can bookmark your Leaderboard page (ending in your user ID number) to easily see your points  
 
 
 #### 3. [Install Ironfish](https://ironfish.network/docs/onboarding/installation-iron-fish)
