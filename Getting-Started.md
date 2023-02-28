@@ -1,12 +1,9 @@
-  
-  
-## Testnet history: - Phase 3 went live on 18 January 2023.  Node.js and Iron Fish upgrades were required from Testnet Phase 2
+Testnet history: - Phase 3 went live on 18 January 2023.
 
 ##  UPDATE -- Phase 3 ended on Saturday 25 Feb 2023 at 23:59 UTC.  
-  -  Reason for sudden end: due to botnet /sybill attack - bad actors unfairly getting points diluting real users share of mainnet tokens!
 
-  - Your points were captured for activities done by that day & time
-  - Bug Reports and PRs are still being reviewed by the team
+  - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
+  - Bug Reports and PRs are still being reviewed by the team.  Points should be awarded in early March.
 
 
 ## Mainnet will start on 14 March.  See [Mainnet Announcement] (https://discord.com/channels/771503434028941353/816795744680935445/1079856613902524426)  
@@ -25,32 +22,35 @@ Instructions below will be updated before Mainnet starts.
 
   - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require an update that will zero out everyone's wallet.
 
-  - You can still run a node or mine for fun and practice, but there are no rewards, and coins won't be worth anything.  
+  - You can still run a node or mine for fun and practice between end of Phase 3 and start of mainnet, but there are no rewards, and leftover Phase 3 coins or new coins you mine won't be worth anything.  
 
-  - If you don't want to keep running,  
+  - If you don't want to keep your node running,  
 
-2) Delete the big things off your node:   Node.js directories, and .ironfish directory (under username)
+2) Delete the big things off your node to free up disk space:   Node.js directories, and .ironfish directory (under username)
+  - You will need to reinstall if you want to run node again.
 
 3) Stop your node
    - kill the processes or Ctrl-C out of the windows.  See the installation guide you followed for how.
+   - If you used NodesGuru, see https://nodes.guru/ironfish/setup-guide/en
 
 
 ## In Mainnet:
- - You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for getting Mined IRON
+ - You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for collecting Mined IRON
  - You can mine.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
   - There are 2 known proprietary GPU pools: Zk.work and Hpool.
      - They have different payment policies.  You should read TOS to see if you want to participate
    - There may be other GPU pools
 
   - Iron Fish Official Pool is CPU-Only so far.  You could mine there with CPUs, but don't expect much IRON
-    - In the future there may be GPU support
-
+    - In the future there may be GPU support in Ironfish Official Pool
 
     - See Section 6 below, Optional Mining on Official Ironfish Pool
+ 
+    - Solo CPU mining or a small pool of a few CPU-only machines won't earn much or any IRON.  Don't waste time and electricity.
 
 
-##  Current node version = 0.1.70
-   -   upgrade your node according to the instructions you used to install.
+##  Current node version = 0.1.70 as of 27feb23
+   - Upgrade your node according to the instructions you used to install.
    - For Iron Fish standard update "npm" method : see [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started#10-updating-iron-fish)
 
  - Find the current Iron Fish version here:  https://github.com/iron-fish/ironfish/releases
