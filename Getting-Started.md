@@ -16,12 +16,14 @@
 
 Instructions below will be updated before Mainnet starts.
 
- - What to do after end of Testnet Phase 3 (last Testnet Phase)  
+##  What to do after end of Testnet Phase 3 (last Testnet Phase)  
+
 1)  Good but not required: back up your wallet:  
     - run this in a terminal window: `ironfish wallet:export` and save the long string someplace safe.  
     - it's not really needed, but it's good practice for mainnet  
+    - to export your seed words, run `ironfish wallet:export --mnemonic`
 
-  - No Carry-over of Phase 3 IRON or other assets.  
+  - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require an update that will zero out everyone's wallet.
 
   - You can still run a node or mine for fun and practice, but there are no rewards, and coins won't be worth anything.  
 
