@@ -16,3 +16,5 @@ Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
 
 # Miners
  - Built in Iron Fish
+   - Type: CPU
+   - https://ironfish.network/docs/onboarding/miner-iron-fish
