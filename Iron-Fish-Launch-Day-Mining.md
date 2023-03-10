@@ -1,6 +1,6 @@
 Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
 
-Pools
+# Pools
  - HPool
    - URL:
    - Fees:
@@ -13,3 +13,6 @@ Pools
  - Flexpool
    - URL:
    - Fees:
+
+# Miners
+ - Built in Iron Fish
