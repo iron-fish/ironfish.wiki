@@ -1,18 +1,31 @@
 Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
 
 # Pools
+ - Ironfish
+   - Address: pool.ironfish.network
+   - Url: https://ironfish.network/docs/onboarding/miner-iron-fish
+   - Fees: No Fees
+   - Custom Own Miner: No
  - HPool
-   - URL:
+   - Address:
+   - URL: https://www.hpool.in
    - Fees:
+   - Custom Own Miner: Yes
  - ZKWork
-   - URL:
+   - Address:
+   - URL: https://zk.work
    - Fees:
+   - Custom Own Miner: Yes
  - HeroMiners
+   - Address:
    - URL:
    - Fees:
+   - Custom Own Miner: Yes
  - Flexpool
-   - URL:
+   - Address:
+   - URL: https://www.flexpool.io/
    - Fees:
+   - Custom Own Miner: Yes
 
 # Miners
  - Built in Iron Fish
