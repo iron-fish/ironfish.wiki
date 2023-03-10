@@ -4,6 +4,7 @@
  * [Known Issues](Known-Issues)
  * [Bootstrap Nodes](Bootstrap-Nodes)
  * [Mining on Launch Day](Iron-Fish-Launch-Day-Mining)
+ * [Networks](Networks)
 
 **Contributors**
  * [Development](Development)
