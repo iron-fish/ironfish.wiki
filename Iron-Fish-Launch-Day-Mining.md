@@ -17,4 +17,9 @@ Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
 # Miners
  - Built in Iron Fish
    - Type: CPU
-   - https://ironfish.network/docs/onboarding/miner-iron-fish
+   - Url: https://ironfish.network/docs/onboarding/miner-iron-fish
+   - Works on Iron Fish stratum v1
+ - HPool
+   - Type: GPU
+   - Url: https://github.com/hpool-dev/ironfish-miner/releases
+   - Only works on Hpool's pool
