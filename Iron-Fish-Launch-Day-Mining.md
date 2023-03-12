@@ -36,3 +36,7 @@ Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
    - Type: GPU
    - Url: https://github.com/hpool-dev/ironfish-miner/releases
    - Only works on Hpool's pool
+ - SRB Miner
+   - Type: GPU
+   - URL: https://www.srbminer.com/
+   - Works on Iron Fish Pool
