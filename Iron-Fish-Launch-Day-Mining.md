@@ -18,7 +18,7 @@ Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
    - Custom Own Miner: Yes
  - HeroMiners
    - Address:
-   - URL:
+   - URL: https://ironfish.herominers.com/
    - Fees:
    - Custom Own Miner: Yes
  - Flexpool
