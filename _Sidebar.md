@@ -13,4 +13,4 @@
  * [Troubleshooting](https://github.com/iron-fish/ironfish/wiki/troubleshooting)
 
 
-[home page](https://github.com/iron-fish/ironfish/wiki/Home/_edit)_, _Copy this page to the [sidebar](https://github.com/iron-fish/ironfish/wiki/_Sidebar/_edit)
+_Copy this page to the [home page](https://github.com/iron-fish/ironfish/wiki/Home/_edit), [sidebar](https://github.com/iron-fish/ironfish/wiki/_Sidebar/_edit)_
