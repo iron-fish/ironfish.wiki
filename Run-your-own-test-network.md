@@ -1,5 +1,9 @@
 # Running a local chain for testing
 
+Instead of running test net and trying to get funds through the faucet, if you want to test the network its easier to start your own network using the DEVNET. It's a network all Iron Fish developers use to spin up their own network with a very low starting difficulty. This allows you to trivially send transactions and mine blocks.
+
+You can see our other networks here, https://github.com/iron-fish/ironfish/wiki/Networks
+
 ## 1. Starting a local node
 
 ``` bash
