@@ -114,7 +114,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
           - Recommended on Windows:  https://git-scm.com/download/win    
              - Take the defaults
        - In a CMD window(terminal): (any directory is OK), install Iron Fish:   
-         -  `npm -g install ironfish@0.1.70`   **this will change at mainnet release on 14 March)**   
+         -  `npm -g install ironfish`
                
    - **Linux npm:**  
        - Install current Node.js 18.x from [https://nodejs.org/en/download/](https://tracker.iplocation.net/hpyw/)
@@ -127,7 +127,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
           - `sudo apt install build-essential` 
     
        - Install Iron Fish:
-         -  `npm -g install ironfish@0.1.70`  
+         -  `npm -g install ironfish`  
 
           - The same command is used for updating versions    
  
