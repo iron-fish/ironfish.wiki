@@ -1,6 +1,6 @@
 Testnet history: - Phase 3 went live on 18 January 2023.
 
-##  Testnet Phase 3 (last phase) ended on Saturday 25 Feb 2023 at 23:59 UTC.  
+#  Testnet Phase 3 (last phase) ended on Saturday 25 Feb 2023 at 23:59 UTC.  
 
   - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
