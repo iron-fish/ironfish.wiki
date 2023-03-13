@@ -5,20 +5,22 @@ Testnet history: - Phase 3 went live on 18 January 2023.
   - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
-## Mainnet will start on 14 March 16:00 UTC.  Read #announcements channel in Discord
+## Mainnet will start on 14 March 16:00 UTC.  Read [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel to learn more
   - 
 ### Testnet Rewards will be distributed some time after mainnet start. KYC is required.  
- - You can start KYC when you are logged into [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard)  
+ - See this [Testnet Rewards blog post](https://ironfish.network/blog/2023/02/28/testnet-rewards) for deadlines and other info  
+
+ - You can enter KYC data when you are logged into [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard)  
  - Watch #announcements Discord channel for news.  
 
-- **For additional news, register in Discord channel [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066)**    
+- **For additional news, register in [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel**    
 
 
 Instructions below will be updated before Mainnet starts.
 
 ##  What to do after end of Testnet Phase 3 (last Testnet Phase), before Mainnet:  
 
-1)  Export your wallet:  
+1)  Export your wallet. You will need this to access reward IRON later from this wallet:  
     - run this in a terminal window: `ironfish wallet:export` and save the long string someplace safe.  
     - To export your seed words, run `ironfish wallet:export --mnemonic`
     - To export your public, view, and private keys separately: `ironfish wallet:export --json`
@@ -30,7 +32,7 @@ Instructions below will be updated before Mainnet starts.
 ## In Mainnet:
  - You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for collecting Mined IRON
  - You can mine.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
-  - There are some pools including GPU support.
+  - There are minig pools that include GPU support.
      - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
 
      - Each pool may have its own payment policies.  You should read TOS to see if you want to participate
@@ -88,19 +90,12 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
 1.   **[References](#11-references)**  
 
 ## Details:  
-#### 1. Hardware and Network Bandwidth Requirements - Phase 3
-   - Node HW minimum is at least 2 cores at 2.5 GHz or higher, 
-     - 4GB if no mining, 8 GB RAM to mine a little to get IRON for transactions & fees (gas)
-     - at least 100 GB free space on an SSD or hard disk.
- 
-   - A good HW choice is 4 cores, 8GB RAM, 100+ GB free space, but the extra 2 cores are not really used unless you do mining 
-      - You could mine with 2-3 cores for a few hours on such a system to earn a little IRON for transactions and fees
-      - for pool mining instructions, search for `Official Ironfish Pool` below
+#### 1. Hardware and Network Bandwidth Requirements - Mainnet Node
+   - 
+     - 4 Cores, 8 GB RAM, 250 GB - 512 GB SSD or hard disk
 
    - Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
        - Current Phase 3 average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
-
-
 
 
 #### 3. [Install Ironfish](https://ironfish.network/docs/onboarding/installation-iron-fish)
@@ -108,7 +103,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
    - The easiest installation method for Windows and Linux uses `npm` in a terminal window.
 
    -  **Windows npm:**  
-       - Install current Node.js 18.x from https://nodejs.org/en/download/
+       - Install current 64-bit Node.js 18.x from https://nodejs.org/en/download/
           -- **Important:** during the install, check the box for **"Also Install required tools"** so you get Chocolatey and Python.
        - Install a command-line Git client.  
           - Recommended on Windows:  https://git-scm.com/download/win    
@@ -145,23 +140,22 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
 #### 4. Grafitti not needed in mainnet - optional
 
    - Q. How can I check that my graffiti is set in my node? (not required, but marks your mined blocks with your unique string
-   - A. View them by running `ironfish config:show` from a terminal window 
+   - A. View setting by running `ironfish config:show` from a terminal window 
+   - A. Verify with `ironfish status`
 
 
 #### 5. **Start your Node process, optionally download a snapshot, and wait for sync to complete**  
    - Type one of these in a terminal window:  
       - On an Intel Mac or system installed with `npm` method above: `ironfish start`  
       -   
-      - If installed from source: `yarn start start`  (most people should not use source method)  
+      - If installed from source: `yarn start start`  (most people should not use install-from-source method)  
 
       - Once started, a new node will **sync with the blockchain for at least 2 hours**, up to several hours  
          - Log messages in the node terminal window will show the percent of syncing  
          - You can check status of your node in a separate terminal window with the command `ironfish status -f`  
          - After initial sync, if you stop and re-start your node, it will sync up within seconds or minutes  
 
-     - If syncing is slow, you can jump ahead by stopping your node, downloading a current snapshot of the database, starting node again
-      - See [Discord #snapshot-alerts](https://discord.com/channels/771503434028941353/1044346709389627473)
-       - Some sync time will still be required to sync from end of snapshot to current Head of blockchain
+     - If syncing is slow, you can jump ahead by stopping your node, downloading a current snapshot of the database with `ironfish chain:download`, starting node again
 
 
 #### 6. **[Optional Mining on Official Ironfish Pool](#6-optional-mining-on-official-ironfish-pool)**  
@@ -169,15 +163,12 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
            - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
 
          - GPU mining will be the most effective in Mainnet.
-         - There are other mining pools including GPU support.  
+         - There are other mining pools that include GPU support.  
            - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
 
 
-     - to mine in Official Pool with CPU Only, 
-    - First run Ironfish node on your main machine and wait for full synchronization to the blockchain 
-       - (run `ironfish status -f` in a separate terminal, wait for Blockchain line to show (SYNCED) at end
-
-      - See **[Section 5](#5-Start your Node process, optionally download a snapshot, and wait for sync to complete)**  
+     - to mine in Official Pool with CPU Only, you don't need a node running, and a node doesn't need to be sync'd.
+        - you only need an Iron Fish wallet public address you control, and exported and secured the private keys.
       
      - Open a separate terminal window
   
@@ -230,34 +221,21 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
 #### 8. **Mining Performance FAQs**  
    - Q. How can I know how powerful my machine is?
    - A. The number in your miner command window like "4.2 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
-         - Machines with hashrates < 5 MH/s may take 30 minutes or more to find a share in the Official Pool.  
-           - Over a few hours you will get enough IRON for transaction fees. 
-         - Machines with hashrates > 10 MH/s will usually earn a few shares in an hour. 
-           - 2-3 hours of mining should be enough IRON for all of Phase 3 to cover:
-            - Fees for Minting, Burning, Sending, if you use a very small fraction of IRON for each week's transaction, such as 0.00001 IRON
- 
-   - Q. How can I get Testnet Points since mining does not earn points in Phase 3?
-   - A. See all the other ways you can contribute and win [Testnet Points](https://testnet.ironfish.network/about)
-       - You need to request points for Submitting Pull Requests or Bugs using the buttons on that page.
-       - It may take a few days to receive points; the Developers are improving the code _and_ reviewing many submissions
-          - Please be patient with them. Thanks!
+   
 
 #### 9. **Example pool mining machine performance**  
-   - NOTE - even 2 core machines are OK for Phase 3 to get a little IRON for transactions & fees
    - Q. What are some example machines and their hashrates?
    - A.: 
-      - 4-core 2012 MacBook Pro: 10 MH/s   - gets hot if mining on all 3 cores
       - 6-core 2018 MacBook Pro: 20 MH/s  - gets hot if mining on 4-5 cores
 
-    - Strong CPU machines are listed below. Such strength is not needed for Phase 3, but can run node and miners well to earn IRON for fees or fun
-
-      - 8-core Ryzen 7 5700G: 70 MH/s at 4.1 GHz on V0.1.64 in Phase 3 - earning about 8 IRON per 12 hours in official pool on 4 Feb 2023
+      - 8-core Ryzen 7 5700G desktop: 70 MH/s at 4.1 GHz
       - 16-core Ryzen 9 5950X: 130+ MH/s 
 
      - GPU Cards:
       - RTX 3060 - around 1GH/s
       - RTX 4090 - in testing, over 4 GH/s
 
+      - GPUs are 20x to 40x more hashrate per watt than CPUs!
 
 #### 10. **Updating Iron Fish**  
  - If you originally installed Iron Fish using the command `npm -g install ironfish', then
@@ -270,9 +248,6 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
 
        - Then start your node again (typical command is `ironfish start` in a terminal or PowerShell window)
        - you may want to run another window for status: `ironfish status -f`
-
- - Ensure you upgrade to Node.js 18.x for Phase 3, else node and miner won't work.
-    - go to https://nodejs.org/en/download/, check the box to install other required software  
   
  - If you installed Iron Fish using some other instructions (NodesGuru, Abraham Chase, some video, etc), please see their update instructions.  
 
@@ -299,16 +274,10 @@ Command References:
 
   - `yarn start` Command Reference: [Node and Miner Commands](https://github.com/iron-fish/ironfish/tree/master/ironfish-cli#starting-the-cli)
 
-[Testnet Rules and ways to earn points](https://testnet.ironfish.network/about) 
-
-[Testnet FAQs with more details about minting, etc](https://testnet.ironfish.network/faq)  
-
 [Iron Fish Website](https://ironfish.network)
 [Roadmap](https://ironfish.network/roadmap) (high level)  
 
 [White Paper](https://ironfish.network/docs/whitepaper/1_introduction)  
-
-[Tokenomics in the future Mainnet](https://ironfish.network/docs/whitepaper/4_mining#include-the-miner-reward-based-on-coin-emission-schedule)
 
 [Network Participation and Hashrate Difficulty Charts](https://explorer.ironfish.network/charts)
 
