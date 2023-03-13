@@ -5,13 +5,16 @@ Testnet history: - Phase 3 went live on 18 January 2023.
   - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
-## Mainnet will start on 14 March 16:00 UTC.  Read [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel to learn more
+## Mainnet will start on 14 March 16:00 UTC.  
+  - There is a **kickoff video party** on YouTube at 18:00 UTC (11 AM US PDT)
+  - Read [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel to learn more
   - 
 ### Testnet Rewards will be distributed some time after mainnet start. KYC is required.  
  - See this [Testnet Rewards blog post](https://ironfish.network/blog/2023/02/28/testnet-rewards) for deadlines and other info  
 
  - You can enter KYC data when you are logged into [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard)  
  - Watch #announcements Discord channel for news.  
+ - There are several KYC channels in Discord 
 
 - **For additional news, register in [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel**    
 
