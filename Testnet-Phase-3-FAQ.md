@@ -1,6 +1,6 @@
 # Questions
 
-**Update: Mainnet starts on 14 March 2023 at 16:00 UTC (09:00 AM US PDT)**   
+**Update: Testnet Phase 3 ended 25 Feb 2023.  Mainnet starts on 14 March 2023 at 16:00 UTC (09:00 AM US PDT)**   
 
 
 ### How do I get started?
