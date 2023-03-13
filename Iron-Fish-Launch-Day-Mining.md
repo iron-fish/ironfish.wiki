@@ -28,7 +28,7 @@ Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
    - Custom Own Miner: Yes
 
 # Miners
- - Built in Iron Fish
+ - Built-in Iron Fish
    - Type: CPU
    - Url: https://ironfish.network/docs/onboarding/miner-iron-fish
    - Works on Iron Fish stratum v1
@@ -40,3 +40,8 @@ Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
    - Type: GPU
    - URL: https://www.srbminer.com/
    - Works on Iron Fish Pool
+ - BzMiner
+   - Type: GPU
+   - URL: https://www.bzminer.com/
+   - Pools supported: Iron Fish Pool
+   - betas supporting Iron Fish available in #mining in Discord: https://discord.ironfish.network/
