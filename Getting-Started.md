@@ -21,25 +21,36 @@ Testnet history: - Phase 3 went live on 18 January 2023.
 
 Instructions below will be updated before Mainnet starts.
 
-##  What to do after end of Testnet Phase 3 (last Testnet Phase), before Mainnet:  
+###  What to do after end of Testnet Phase 3 (last Testnet Phase), before Mainnet:  
 
-1)  Export your wallet. You will need this to access reward IRON later from this wallet:  
-    - run this in a terminal window: `ironfish wallet:export` and save the long string someplace safe.  
-    - To export your seed words, run `ironfish wallet:export --mnemonic`
-    - To export your public, view, and private keys separately: `ironfish wallet:export --json`
+1)  Export your wallet. You will need this to access reward IRON later from this wallet
+      - if you only save your address, and not your keys, your IRON will be lost to you!
+    - First: upgrade to exactly v0.1.70 if needed.  **`npm install -g ironfish@0.1.70`**  
+        - 
+      - There are 3 variants to exporting your private keys.  It's good to do at least 2 of them.
+        - 
+      - Export single long private key string: `ironfish wallet:export`
+      - To export your 24 seed words, run `ironfish wallet:export --mnemonic`
+      - To export your public, view, and private keys separately: `ironfish wallet:export --json`
       - **Save and protect your keys securely!  They will allow someone to take your IRON!**
 
-  - If you missed exporting these before you shut down your node, you can re-install a node and create a new address.
+    - Save your Testnet Phase 3 wallet address:
+       - `ironfish wallet:address` and save the long string. 
+       - This is needed for KYC registration and getting Testnet reward IRON
+
+  - If you missed exporting these before you shut down your node, you can re-install a node and create a new address. 
+     - You can edit your KYC reward address later if needed, before the airdrop
      - follow installation instructions below
 
 
   - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet.
+   - we all will start on a new 1.0 blockchain on 14 March
 
 
-## In Mainnet:
+## How to participate in Mainnet:
  - You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for collecting Mined IRON
- - You can mine.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
-  - There are minig pools that include GPU support.
+ - You can mine IRON.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
+  - There are mining pools that include GPU support.
      - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
 
      - Each pool may have its own payment policies.  You should read TOS to see if you want to participate
@@ -53,9 +64,13 @@ Instructions below will be updated before Mainnet starts.
     - Solo CPU mining or a small pool of a few CPU-only machines won't earn much or any IRON.  Don't waste time and electricity.
 
 
-##  Current node version compatible with testnet, before mainnet release = 0.1.70 till 14 March 2023
+###  Current node version compatible with testnet, before mainnet release = 0.1.70 till 14 March 2023
    - Upgrade your node according to the instructions you used to install.
-   - For Iron Fish standard update "npm" method : see [Updating Iron Fish](https://github.com/iron-fish/ironfish/wiki/Getting-Started#10-updating-iron-fish)    
+    - Specify v0.1.70:  
+     - `npm install -g ironfish@0.1.70`
+      - 
+     - You will need to upgrade at the start of mainnet on 14 March 16:00 UTC.  Watch #Announcements for specific instructions.
+  
 
 ## New to Iron Fish?  Jump down to [**Table Of Contents and Overview**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#overview-and-table-of-contents)   
 
@@ -146,16 +161,18 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
 
 #### 4. Grafitti not needed in mainnet - optional
 
-   - Q. How can I check that my graffiti is set in my node? (not required, but marks your mined blocks with your unique string
-   - A. View setting by running `ironfish config:show` from a terminal window 
-   - A. Verify with `ironfish status`
+   - Q. How can I check that my grafitti is set in my node? (not required, but marks your mined blocks with your unique string)
+   - A. View current setting by running `ironfish config:get blockGraffiti` from a terminal window 
+   - A. Verify with `ironfish status` on the node itself
+   - Q. How can I set my graffiti in mainnet?
+   - A. Run `ironfish config:set blockGraffiti <YOUR-GRAFFITI>`   (don't enter <>, only enter your string)  
 
 
 #### 5. **Start your Node process, optionally download a snapshot, and wait for sync to complete**  
    - Type one of these in a terminal window:  
       - On an Intel Mac or system installed with `npm` method above: `ironfish start`  
       -   
-      - If installed from source: `yarn start start`  (most people should not use install-from-source method)  
+      - If installed from source code (not common): `yarn start start` 
 
       - Once started, a new node will **sync with the blockchain for at least 2 hours**, up to several hours  
          - Log messages in the node terminal window will show the percent of syncing  
@@ -215,7 +232,8 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
       - Whenever your machine wins a share, it will show:
          - `Found share: 0000000000000006783244 16784 3.78 MH/s`     
 
-    - To see your mining earnings, you can check your balance every couple of hours with `ironfish wallet:balances`
+    - To see your mining earnings after your noded is synced, 
+       - you can check your balance with `ironfish wallet:balances`
     - The Official Pool pays out shares (fractional IRON) every 2 hours
     - You can see when the pool finds a block and when it pays out in [Mining Pool #alerts](https://discord.com/channels/771503434028941353/953051484008874014)
 
