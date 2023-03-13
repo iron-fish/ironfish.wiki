@@ -5,7 +5,7 @@
  * [Bootstrap Nodes](Bootstrap-Nodes)
  * [Mining on Launch Day](Iron-Fish-Launch-Day-Mining)
  * [Networks](Networks)
- * [Obsolete now - Testnet Phase 3 FAQ](Testnet-Phase-3-FAQ)  
+ * [Testnet Phase 3 FAQ](Testnet-Phase-3-FAQ)  
 
 **Develop on Iron Fish**
  * [Run your own test network](Run-your-own-test-network)
