@@ -1,6 +1,6 @@
 Testnet history: - Phase 3 went live on 18 January 2023.
 
-#  Testnet Phase 3 (last phase) ended on Saturday 25 Feb 2023 at 23:59 UTC.  
+- **Testnet Phase 3 (last phase) ended on Saturday 25 Feb 2023 at 23:59 UTC**.  
 
   - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
@@ -26,7 +26,11 @@ Instructions below will be updated before Mainnet starts.
     - To export your public, view, and private keys separately: `ironfish wallet:export --json`
       - **Save and protect your keys securely!  They will allow someone to take your IRON!**
 
-  - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require an update that will zero out everyone's wallet.
+  - If you missed exporting these before you shut down your node, you can re-install a node and create a new address.
+     - follow installation instructions below
+
+
+  - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet.
 
 
 ## In Mainnet:
