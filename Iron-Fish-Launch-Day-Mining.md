@@ -23,7 +23,7 @@ Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
    - Custom Own Miner: Yes
  - Flexpool
    - Address:
-   - URL: https://www.flexpool.io/
+   - URL: https://www.flexpool.io/ or https://flexpool.ca
    - Fees:
    - Custom Own Miner: Yes
 
