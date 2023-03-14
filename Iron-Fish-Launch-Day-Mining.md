@@ -1,5 +1,8 @@
 Iron Fish will main net on April 20, 2023.
 
+* What is a mining pool?
+* How do I join a mining pool?
+
 # Pools
  - Ironfish
    - Address: pool.ironfish.network
