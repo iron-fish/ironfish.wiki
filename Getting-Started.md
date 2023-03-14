@@ -1,20 +1,19 @@
-Testnet history: - Phase 3 went live on 18 January 2023.
+**Testnet history: - Phase 3 went live on 18 January 2023.**
 
-- **Testnet Phase 3 (last phase) ended on Saturday 25 Feb 2023 at 23:59 UTC**.  
+- **Testnet Phase 3 (last incentivized testnet phase) _ended_ on Saturday 25 Feb 2023 at 23:59 UTC**.  
 
   - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
-## Mainnet will start on 14 March 16:00 UTC.  
-  - There is a **kickoff video party** on YouTube at 18:00 UTC (11 AM US PDT)
+## CHANGE - Mainnet launch is delayed. It will start on 20 April 2023 16:00.  
+  - See this [announcement](https://discord.com/channels/771503434028941353/816795744680935445/1084930383440793661) about the new dates for mainnet, KYC deadline, and airdrop
+    -  
   - Read [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel to learn more
   - 
-### Testnet Rewards will be distributed some time after mainnet start. KYC is required.  
- - See this [Testnet Rewards blog post](https://ironfish.network/blog/2023/02/28/testnet-rewards) for deadlines and other info  
+### Testnet Rewards will be distributed after mainnet start. **KYC is required between now and April 14** for all Testnet Participants 
 
  - You can enter KYC data when you are logged into [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard)  
- - Watch #announcements Discord channel for news.  
- - There are several KYC channels in Discord 
+ - There are several KYC help channels in Discord 
 
 - **For additional news, register in [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel**    
 
@@ -25,38 +24,52 @@ Instructions below will be updated before Mainnet starts.
 
 1)  Export your wallet. You will need this to access reward IRON later from this wallet
       - if you only save your address, and not your keys, your IRON will be lost to you!
-    - First: upgrade to exactly v0.1.70 if needed.  **`npm install -g ironfish@0.1.70`**  
+    - First: upgrade to **exactly v0.1.70** if needed.  
+       - Check your version with `ironfish status` in a terminal window.  
+       - Install v1.70: **`npm install -g ironfish@0.1.70`**  
         - 
-      - There are 3 variants to exporting your private keys.  It's good to do at least 2 of them.
+      - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
         - 
-      - Export single long private key string: `ironfish wallet:export`
-      - To export your 24 seed words, run `ironfish wallet:export --mnemonic`
-      - To export your public, view, and private keys separately: `ironfish wallet:export --json`
-      - **Save and protect your keys securely!  They will allow someone to take your IRON!**
+      - Export single long private key string: `ironfish wallet:export`  
+      - To export your 24 seed words, run `ironfish wallet:export --mnemonic`  
+      - To export your public, view, and private keys separately: `ironfish wallet:export --json`  
+
+      - **Save and protect your keys securely!  If exposed, they will allow someone to take your IRON!**  
+
+       - they will also allow you to re-create your wallet in the future and control your IRON.  Don't lose them!
+        - 
+        - To learn more about wallet commands, run `ironfish help wallet`  
+
 
     - Save your Testnet Phase 3 wallet address:
        - `ironfish wallet:address` and save the long string. 
-       - This is needed for KYC registration and getting Testnet reward IRON
+       - This is **needed for KYC registration** and getting Testnet reward IRON
 
-  - If you missed exporting these before you shut down your node, you can re-install a node and create a new address. 
-     - You can edit your KYC reward address later if needed, before the airdrop
-     - follow installation instructions below
-
+  - If you missed exporting Keys Or Address before you shut down your node, 
+      - you can re-install a node and create a new address with `ironfish wallet:create`. 
+        - 
+     - You can also edit your KYC reward address later if needed, before the airdrop, to use a new address
+     
 
   - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet.
    - we all will start on a new 1.0 blockchain on 14 March
 
 
 ## How to participate in Mainnet:
- - You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for collecting Mined IRON
- - You can mine IRON.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
-  - There are mining pools that include GPU support.
+
+ - 1) You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for collecting Mined IRON
+   - like BTC, there are no rewards for running a node.  
+   - You are helping the strength and security of Iron Fish.
+   - Until a GUI wallet is released, a node is the only way to have a wallet (it's a CLI wallet)
+
+ - 2) You can mine IRON.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
+    - There are mining pools that include GPU support.
      - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
 
      - Each pool may have its own payment policies.  You should read TOS to see if you want to participate
 
 
-  - Iron Fish Official Pool is CPU-Only so far.  You could mine there with CPUs, but don't expect much IRON
+  - Iron Fish Official Pool is CPU-Only now.  You could mine there with CPUs, but don't expect much IRON
     - In the future there may be GPU support in Ironfish Official Pool
 
     - See Section 6 below, Optional Mining on Official Ironfish Pool
@@ -66,10 +79,10 @@ Instructions below will be updated before Mainnet starts.
 
 ###  Current node version compatible with testnet, before mainnet release = 0.1.70 till 14 March 2023
    - Upgrade your node according to the instructions you used to install.
-    - Specify v0.1.70:  
-     - `npm install -g ironfish@0.1.70`
+    - Specify exactly v0.1.70:  
+     - **`npm install -g ironfish@0.1.70`**
       - 
-     - You will need to upgrade at the start of mainnet on 14 March 16:00 UTC.  Watch #Announcements for specific instructions.
+     - You will need to upgrade at the start of mainnet on April 20.  Watch #Announcements for specific instructions.
   
 
 ## New to Iron Fish?  Jump down to [**Table Of Contents and Overview**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#overview-and-table-of-contents)   
@@ -77,7 +90,7 @@ Instructions below will be updated before Mainnet starts.
 
  - Official installation instructions here: https://www.ironfish.network/docs/onboarding/iron-fish-tutorial
 
- - Sufficient for Node, not miner:
+ - Required Hardware: sufficient for running Node a node for a year or more, (but not strong enough for mining):
  
    - Four cores, 8GB RAM, at least 250 GB free space, better is 500 GB. Can be SSD or spinning hard disk
      - 
@@ -86,12 +99,12 @@ Instructions below will be updated before Mainnet starts.
 Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
     - Current version average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
 
-   - Node.js version 18.x is here: https://nodejs.org/en/download/
-      - download and run the appropriate installer.  
+   - Install 64-bit Node.js version 18.x from https://nodejs.org/en/download/  
+      - download and run the appropriate **64-bit** installer.  
          - Be sure to check the box for *"install other necessary software"* and take the defaults
         - Do this *before* upgrading iron fish
    
-   - Ironfish version via your typical upgrade mechanism
+   - To upgrade Ironfish version via your typical upgrade mechanism
      - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
        - Upgrade or install ironfish by `npm install -g ironfish@0.1.70` in a PowerShell or CMD terminal window
          - 
