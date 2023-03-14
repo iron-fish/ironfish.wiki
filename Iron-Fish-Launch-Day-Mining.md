@@ -1,4 +1,4 @@
-Iron Fish will main net at 11:00 AM PDT on March 14th, 2023.
+Iron Fish will main net on April 20, 2023.
 
 # Pools
  - Ironfish
