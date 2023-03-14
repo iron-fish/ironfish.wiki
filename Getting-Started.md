@@ -46,7 +46,7 @@ Instructions below will be updated before Mainnet starts.
        - This is **needed for KYC registration** and getting Testnet reward IRON
 
   - If you missed exporting Keys Or Address before you shut down your node, 
-      - you can re-install a node and create a new address with `ironfish wallet:create`. 
+      - you can re-install a node, then create a new address with `ironfish wallet:create`. 
         - 
      - You can also edit your KYC reward address later if needed, before the airdrop, to use a new address
      
@@ -94,7 +94,6 @@ Instructions below will be updated before Mainnet starts.
  
    - Four cores, 8GB RAM, at least 250 GB free space, better is 500 GB. Can be SSD or spinning hard disk
      - 
-    - for pool mining instructions, search for `Official Ironfish Pool` below
 
 Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
     - Current version average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
