@@ -72,7 +72,7 @@ Instructions below will be updated before Mainnet starts.
   - Iron Fish Official Pool is CPU-Only now.  You could mine there with CPUs, but don't expect much IRON
     - In the future there may be GPU support in Ironfish Official Pool
 
-    - See Section 6 below, Optional Mining on Official Ironfish Pool
+    - See Section 6 below, [Optional Mining on Official Ironfish Pool](https://github.com/iron-fish/ironfish/wiki/Getting-Started#6-optional-mining-on-official-ironfish-pool)
  
     - Solo CPU mining or a small pool of a few CPU-only machines won't earn much or any IRON.  Don't waste time and electricity.
 
