@@ -5,7 +5,7 @@
   - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
-## CHANGE - Mainnet launch is delayed. It will start on 20 April 2023 16:00.  
+## CHANGE - Mainnet launch is delayed. It will start on 20 April 2023.  
   - See this [announcement](https://discord.com/channels/771503434028941353/816795744680935445/1084930383440793661) about the new dates for mainnet, KYC deadline, and airdrop
     -  
   - Read [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel to learn more
