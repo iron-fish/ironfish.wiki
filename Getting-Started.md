@@ -156,9 +156,9 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
           - `sudo apt install build-essential` 
     
        - Install Iron Fish:
-         -  `npm -g install ironfish`  
+         -  `npm install -g ironfish@0.1.70`  
 
-          - The same command is used for updating versions    
+          - The same command is used for updating versions but without the specific version code.    
  
    - All official installation methods are described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
  
