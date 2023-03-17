@@ -139,11 +139,12 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
    -  **Windows npm:**  
        - Install current 64-bit Node.js 18.x from https://nodejs.org/en/download/
           -- **Important:** during the install, check the box for **"Also Install required tools"** so you get Chocolatey and Python.
+          - 
        - Install a command-line Git client.  
-          - Recommended on Windows:  https://git-scm.com/download/win    
+          - On Windows:  https://git-scm.com/download/win    
              - Take the defaults
        - In a CMD window(terminal): (any directory is OK), install Iron Fish:   
-         -  `npm -g install ironfish`
+         -  `npm install -g ironfish@0.1.70`
                
    - **Linux npm:**  
        - Install current Node.js 18.x from [https://nodejs.org/en/download/](https://tracker.iplocation.net/hpyw/)
@@ -281,7 +282,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
          - On Ubuntu or other Linux, run this in a terminal window:
             - sudo killall node -9
 
-         - npm install -g ironfish
+         - npm install -g ironfish@0.1.70
 
        - Then start your node again (typical command is `ironfish start` in a terminal or PowerShell window)
        - you may want to run another window for status: `ironfish status -f`
