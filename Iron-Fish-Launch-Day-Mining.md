@@ -48,3 +48,7 @@ Iron Fish will main net on April 20, 2023.
    - URL: https://www.bzminer.com/
    - Pools supported: Iron Fish Pool
    - betas supporting Iron Fish available in #mining in Discord: https://discord.ironfish.network/
+ - ZKWorkMiner
+   - Type: GPU
+   - URL: https://zk.work
+   - Only works on ZKWork's pool
