@@ -1,6 +1,6 @@
 # Questions
 
-**Testnet Phase 3 ended on 25feb23.  Mainnet starts on 14 March 2023 at 16:00 UTC (09:00 AM US PDT)**   
+**Testnet Phase 3 ended on 25feb23.  Mainnet starts on 20 April 2023 **   
 
 
 ### Q: How do I get started?
@@ -30,9 +30,8 @@ In case it isn't, the command to enable it as follows:
 `ironfish config:set enableTelemetry true`
 Once telemetry is enabled, it will show "STARTED" in status.
 
-3: Ensure you’ve upgraded your node to the latest version of the network within a week from version launch.
-Ex: You’re on v0.1.64 released more than a month ago while the latest version v0.1.67 was released 10 days ago.
-In such a case, you’d not receive points for node uptime or even transactions carried out as the node is not connected properly to the network.
+3: Ensure you’ve upgraded your node to the latest version of the network regularly.
+Ex: Version 1.70 and below will not run on current pre-mainnet blockchain network as of 24 March
 If you installed using npm you can upgrade to the latest version by running `npm install -g ironfish`
 
 4: Ensure that graffiti is setup.
