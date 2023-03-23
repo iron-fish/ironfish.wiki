@@ -2,18 +2,18 @@
 
 - **Testnet Phase 3 (last incentivized testnet phase) _ended_ on Saturday 25 Feb 2023 at 23:59 UTC**.  
 
-  - Your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
+  - If you participated in the Testnet Phases 1, 2, or 3, your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
 ## CHANGE - Mainnet launch is delayed. It will start on 20 April 2023.  
-  - See this [announcement](https://discord.com/channels/771503434028941353/816795744680935445/1084930383440793661) about the new dates for mainnet, KYC deadline, and airdrop
+  - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
     -  
-  - Read [#announcements](https://discord.com/channels/771503434028941353/816795744680935445) Discord channel to learn more
   - 
 ### Testnet Rewards will be distributed after mainnet start. **KYC is required between now and April 14** for all Testnet Participants 
 
  - You can enter KYC data when you are logged into [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard)  
- - There are several KYC help channels in Discord 
+ - There are KYC help channels in Discord 
+ - You need a valid wallet address and have exported your wallet keys with `ironfish wallet:export` 
 
 - **For additional news, register in [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel**    
 
@@ -24,9 +24,9 @@ Instructions below will be updated before Mainnet starts.
 
 1)  Export your wallet. You will need this to access reward IRON later from this wallet
       - if you only save your address, and not your keys, your IRON will be lost to you!
-    - First: upgrade to **exactly v0.1.70** if needed.  
+    - First: upgrade to latest version if needed.  
        - Check your version with `ironfish status` in a terminal window.  
-       - Install v1.70: **`npm install -g ironfish@0.1.70`**  
+       - Install current v0.1.7x with `npm install -g ironfish`    
         - 
       - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
         - 
@@ -77,10 +77,8 @@ Instructions below will be updated before Mainnet starts.
     - Solo CPU mining or a small pool of a few CPU-only machines won't earn much or any IRON.  Don't waste time and electricity.
 
 
-###  Current node version compatible with testnet, before mainnet release = 0.1.70 till 14 March 2023
-   - Upgrade your node according to the instructions you used to install.
-    - Specify exactly v0.1.70:  
-     - **`npm install -g ironfish@0.1.70`**
+### - Upgrade your node according to the instructions you used to install.
+     - **`npm install -g ironfish`**
       - 
      - You will need to upgrade at the start of mainnet on April 20.  Watch #Announcements for specific instructions.
   
@@ -105,7 +103,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
    
    - To upgrade Ironfish version via your typical upgrade mechanism
      - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
-       - Upgrade or install ironfish by `npm install -g ironfish@0.1.70` in a PowerShell or CMD terminal window
+       - Upgrade or install ironfish by `npm install -g ironfish` in a PowerShell or CMD terminal window
          - 
 
 
@@ -144,7 +142,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
           - On Windows:  https://git-scm.com/download/win    
              - Take the defaults
        - In a CMD window(terminal): (any directory is OK), install Iron Fish:   
-         -  `npm install -g ironfish@0.1.70`
+         -  `npm install -g ironfish`
                
    - **Linux npm:**  
        - Install current Node.js 18.x from [https://nodejs.org/en/download/](https://tracker.iplocation.net/hpyw/)
@@ -157,7 +155,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
           - `sudo apt install build-essential` 
     
        - Install Iron Fish:
-         -  `npm install -g ironfish@0.1.70`  
+         -  `npm install -g ironfish`  
 
           - The same command is used for updating versions but without the specific version code.    
  
@@ -282,7 +280,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
          - On Ubuntu or other Linux, run this in a terminal window:
             - sudo killall node -9
 
-         - npm install -g ironfish@0.1.70
+         - npm install -g ironfish
 
        - Then start your node again (typical command is `ironfish start` in a terminal or PowerShell window)
        - you may want to run another window for status: `ironfish status -f`
