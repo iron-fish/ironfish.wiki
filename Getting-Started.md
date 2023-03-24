@@ -9,7 +9,9 @@
   - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
     -  
   - 
-### Testnet Rewards will be distributed after mainnet start. **KYC is required between now and April 14** for all Testnet Participants 
+### Testnet Rewards will be distributed after mainnet start. 
+   **KYC is required between now and April 14** to receive your Testnet rewards.
+    - KYC is not required to _use_ the Iron Fish network in Mainnet, only for rewards
 
  - You can enter KYC data when you are logged into [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard)  
  - There are KYC help channels in Discord 
@@ -25,12 +27,11 @@ Instructions below will be updated before Mainnet starts.
 1)  Export your wallet. You will need this to access reward IRON later from this wallet
       - if you only save your address, and not your keys, your IRON will be lost to you!
     - First: upgrade to latest version if needed.  
-       - Check your version with `ironfish status` in a terminal window.  
-       - Install current v0.1.7x with `npm install -g ironfish`    
+       - Install current v0.1.7x (currently 1.73) with `npm install -g ironfish`    
         - 
       - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
         - 
-      - Export single long private key string: `ironfish wallet:export`  
+      - Export single long Bech32 private key string: `ironfish wallet:export`  
       - To export your 24 seed words, run `ironfish wallet:export --mnemonic`  
       - To export your public, view, and private keys separately: `ironfish wallet:export --json`  
 
@@ -52,19 +53,25 @@ Instructions below will be updated before Mainnet starts.
      
 
   - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet.
-   - we all will start on a new 1.0 blockchain on 14 March
+   - we all will start on a new 1.0 blockchain on 20 April.  There will be an easy upgrade command.
 
 
 ## How to participate in Mainnet:
 
- - 1) You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for collecting Mined IRON
+ - 1) Node is optional
+     - You can run a node with CLI wallet in it, which is good for receiving and sending real IRON, and for collecting Mined IRON
+     - You don't **need a node running** continuously to receive your Testnet Rewards IRON, 
+     - You **will** need a node CLI wallet or a future GUI wallet to manage and send your IRON.
+
    - like BTC, there are no rewards for running a node.  
    - You are helping the strength and security of Iron Fish.
-   - Until a GUI wallet is released, a node is the only way to have a wallet (it's a CLI wallet)
+   - Until a GUI wallet is released, a node with in-built CLI wallet is the only way to have a wallet
+   
 
  - 2) You can mine IRON.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
     - There are mining pools that include GPU support.
      - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
+     - Until a GUI wallet is released later, you will need a node running to see your IRON balance from mining
 
      - Each pool may have its own payment policies.  You should read TOS to see if you want to participate
 
