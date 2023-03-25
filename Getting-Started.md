@@ -137,7 +137,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
        - Current Phase 3 average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
 
 
-#### 3. Install Ironfish
+#### 3. Install Iron Fish
  
    - The easiest installation method for Windows and Linux uses `npm` in a terminal window.
 
