@@ -68,7 +68,7 @@ Instructions below will be updated before Mainnet starts.
    - Until a GUI wallet is released, a node with in-built CLI wallet is the only way to have a wallet
    
 
- - 2) You can mine IRON.  Only GPUs will be effective, and in pools.  (CPUs are not powerful enough)
+ - 2) You can mine IRON.  Only GPUs will be effective, primarily in pools (or make your own pool).  (CPUs are not powerful enough)
     - There are mining pools that include GPU support.
      - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
      - Until a GUI wallet is released later, you will need a node running to see your IRON balance from mining
