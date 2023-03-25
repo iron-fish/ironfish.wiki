@@ -175,6 +175,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
           - Via Git client, or
           - Download and unzip source files
 
+      - **[Installation Video for Windows, Linux, Mac](https://www.youtube.com/watch?v=blcXTlQhV2c) by Community member "nullfish"**  
 
 
 #### 4. Grafitti not needed in mainnet - optional
