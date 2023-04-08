@@ -5,7 +5,7 @@
   - If you participated in the Testnet Phases 1, 2, or 3, your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
-## CHANGE - Mainnet launch is delayed. It will start on 20 April 2023.  
+## CHANGE - Mainnet launch is on 20 April 2023.  
   - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
     -  
   - 
@@ -27,7 +27,7 @@ Instructions below will be updated before Mainnet starts.
 1)  Export your wallet. You will need this to access reward IRON later from this wallet
       - if you only save your address, and not your keys, your IRON will be lost to you!
     - First: upgrade to latest version if needed.  
-       - Install current v0.1.7x (currently 1.73) with `npm install -g ironfish`    
+       - Install current v0.1.7x (currently 1.74) with `npm install -g ironfish`    
         - 
       - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
         - 
@@ -261,25 +261,29 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
        - Your submitted transactions are safe and permanent on the blockchain. 
        - Your Testnet points for hosting a node are assigned automatically from telemetry.
 
+   - Q. How do I set up my own pool for GPU Mining in Mainnet (like solo mining using a pool)
+   - A.  See https://github.com/iron-fish/ironfish/releases/tag/v0.1.26
+        - This is not complete instructions but gives a starting point
+        - Feel free to ask questions in #mining Discord channel
+
 
 #### 8. **Mining Performance FAQs**  
    - Q. How can I know how powerful my machine is?
-   - A. The number in your miner command window like "4.2 MH/s" above is your `hashrate`, a measure of the computing power of your machine  
+   - A. The number in your miner command window like "134.2 MH/s" above is your `hashrate`, a measure of the computing power of your machine 
+     - For GPUs using pool mining software, check with your pool' docs 
    
-
 #### 9. **Example pool mining machine performance**  
    - Q. What are some example machines and their hashrates?
    - A.: 
-      - 6-core 2018 MacBook Pro: 20 MH/s  - gets hot if mining on 4-5 cores
-
-      - 8-core Ryzen 7 5700G desktop: 70 MH/s at 4.1 GHz
-      - 16-core Ryzen 9 5950X: 130+ MH/s 
 
      - GPU Cards:
       - RTX 3060 - around 1GH/s
       - RTX 4090 - in testing, over 4 GH/s
-
       - GPUs are 20x to 40x more hashrate per watt than CPUs!
+     
+     - CPUs for reference (won't be competitive with GPUs in mainnet)
+      - 8-core Ryzen 7 5700G desktop: 70 MH/s at 4.1 GHz
+      - 16-core Ryzen 9 5950X: 135+ MH/s 
 
 #### 10. **Updating Iron Fish**  
  - If you originally installed Iron Fish using the command `npm -g install ironfish', then
