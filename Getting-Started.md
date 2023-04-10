@@ -7,8 +7,7 @@
 
 ## CHANGE - Mainnet launch is on April, 20th 2023 at 9am PST.  
   - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
-    -  
-  - 
+   
 ### Testnet Rewards will be distributed after mainnet start. 
    **KYC is required between now and April 14** to receive your Testnet rewards.
     - KYC is not required to _use_ the Iron Fish network in Mainnet, only for rewards
