@@ -59,7 +59,7 @@ The Iron Fish team cannot answer these questions due to US regulations. Please w
    - Type: GPU (Nvidia+AMD+Intel+CPU)
    - URL: https://www.bzminer.com/ Discord https://discord.gg/ZagsB4hTUM
    - Pools supported: Iron Fish Pool, Flexpool
-   - betas supporting Iron Fish available in #mining in Discord: https://discord.ironfish.network/
+   - Betas supporting Iron Fish available in #mining in Discord: https://discord.ironfish.network/
    - Improved Iron Fish mining stratum for Flexpool coming soon
    - Supports Iron+ZIL Dual mining and Iron+ETC+ZIL Triple Mining using Flexpool's ZMP
  - ZKWorkMiner
