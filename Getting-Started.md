@@ -27,9 +27,9 @@ Instructions below will be updated before Mainnet starts.
       - if you only save your address, and not your keys, your IRON will be lost to you!
     - First: upgrade to latest version if needed.  
        - Install current v0.1.7x (currently 1.74) with `npm install -g ironfish`    
-        - 
+         
       - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
-        - 
+        
       - Export single long Bech32 private key string: `ironfish wallet:export`  
       - To export your 24 seed words, run `ironfish wallet:export --mnemonic`  
       - To export your public, view, and private keys separately: `ironfish wallet:export --json`  
