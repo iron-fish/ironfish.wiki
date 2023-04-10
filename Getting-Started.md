@@ -5,7 +5,7 @@
   - If you participated in the Testnet Phases 1, 2, or 3, your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
-## CHANGE - Mainnet launch is on 20 April 2023.  
+## CHANGE - Mainnet launch is on April, 20th 2023 at 9am PST.  
   - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
     -  
   - 
@@ -18,7 +18,7 @@
  - You need a valid wallet address and have exported your wallet keys with `ironfish wallet:export` 
 
 - **For additional news, register in [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel**    
-
+- Please see https://www.ironfish.network/tokenomics#:~:text=Iron%20Fish%20is%20a%20Layer,key%2C%20and%20a%20viewing%20key. for information regarding Tokenomics and how tokens will be distributed.
 
 Instructions below will be updated before Mainnet starts.
 
@@ -37,8 +37,7 @@ Instructions below will be updated before Mainnet starts.
 
       - **Save and protect your keys securely!  If exposed, they will allow someone to take your IRON!**  
 
-       - they will also allow you to re-create your wallet in the future and control your IRON.  Don't lose them!
-        - 
+       - they will also allow you to re-create your wallet in the future and control your IRON. Mnemonics from Testnet will create the same wallet with the same keys on mainnet.  Don't lose them!
         - To learn more about wallet commands, run `ironfish help wallet`  
 
 
@@ -52,8 +51,8 @@ Instructions below will be updated before Mainnet starts.
      - You can also edit your KYC reward address later if needed, before the airdrop, to use a new address
      
 
-  - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet.
-   - we all will start on a new 1.0 blockchain on 20 April.  There will be an easy upgrade command.
+  - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet. Everyone will start with 0 balance on April 20th.
+   - we all will start on a new 1.0 blockchain on April 20th.  There will be an easy upgrade command.
 
 
 ## How to participate in Mainnet:
@@ -65,7 +64,7 @@ Instructions below will be updated before Mainnet starts.
 
    - like BTC, there are no rewards for running a node.  
    - You are helping the strength and security of Iron Fish.
-   - Until a GUI wallet is released, a node with in-built CLI wallet is the only way to have a wallet
+   - Until a GUI wallet is released, a node with in-built CLI wallet is the only way to have a wallet. It is estimated that a GUI wallet will be released weeks after mainnet launch.
    
 
  - 2) You can mine IRON.  Only GPUs will be effective, primarily in pools (or make your own pool).  (CPUs are not powerful enough)
@@ -98,7 +97,7 @@ Instructions below will be updated before Mainnet starts.
  - Required Hardware: sufficient for running Node a node for a year or more, (but not strong enough for mining):
  
    - Four cores, 8GB RAM, at least 250 GB free space, better is 500 GB. Can be SSD or spinning hard disk
-     - 
+    
 
 Network bandwidth requirement is low, under 1Mbps upstream and downstream.  
     - Current version average node traffic is under 100 Kbps upstream & downstream, with an occasional burst of 200Kbps to 1 Mbps.
@@ -111,7 +110,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
    - To upgrade Ironfish version via your typical upgrade mechanism
      - For most participants (Windows, Intel Mac, direct Linux (not Docker), 
        - Upgrade or install ironfish by `npm install -g ironfish` in a PowerShell or CMD terminal window
-         - 
+         
 
 
 
@@ -165,6 +164,9 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
          -  `npm install -g ironfish`  
 
           - The same command is used for updating versions but without the specific version code.    
+
+ -  **Hive OS:**  
+       - Similar to Linux, SSH in. There will likely be community-made guides on Reddit and Youtube.
  
    - All official installation methods are described here: https://ironfish.network/docs/onboarding/installation-iron-fish  
  
@@ -205,7 +207,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
         - How does Official Pool mining work?
            - Pool participants receive fractions of mined testnet IRON coins based on their proportion of pool hashpower.  
 
-         - GPU mining will be the most effective in Mainnet.
+         - GPU mining will be the most effective in Mainnet at launch. FGPAs/ASICs may come later.
          - There are other mining pools that include GPU support.  
            - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
 
@@ -278,7 +280,8 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
 
      - GPU Cards:
       - RTX 3060 - around 1GH/s
-      - RTX 4090 - in testing, over 4 GH/s
+      - RTX 3080 - Around 4.3GH/s
+      - RTX 4090 - in testing, over 6 GH/s
       - GPUs are 20x to 40x more hashrate per watt than CPUs!
      
      - CPUs for reference (won't be competitive with GPUs in mainnet)
