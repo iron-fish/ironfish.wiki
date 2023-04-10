@@ -1,6 +1,6 @@
 # Questions
 
-**Testnet Phase 3 ended on 25feb23.  Mainnet starts on 20 April 2023 **   
+**Testnet Phase 3 ended on 25feb23.  Mainnet starts on April, 20th 2023 at 9am PST**   
 
 
 ### Q: How do I get started?
@@ -8,8 +8,8 @@ A1: The best way to setup is to use the npm install -g ironfish command, you can
 A2: see [Getting Started](https://github.com/iron-fish/ironfish/wiki/Getting-Started)
 
 ### How often do I need to upgrade nodes and miners in Mainnet?
-A: It's good practice to update within a few days of release, to get the latest improvements and bug fixes
-  -  Kindly subscribe to our #announcements channel on Discord for updates regarding the same.
+A: It's good practice to update within a few days of release, to get the latest improvements and bug fixes. 
+  -  Kindly subscribe to our #announcements channel on Discord for updates regarding the same. You will need to follow your miner developer's instructions for updates to your miner.
 
 ### How can I see my IRON balance on my walle, from Testnet rewards or mining on Mainnet?
 
@@ -38,7 +38,7 @@ If you installed using npm you can upgrade to the latest version by running `npm
 You can do so by running the command `ironfish testnet`. (Which also enables telemetry)
 
 ## Wen token, ser?
-   - There is no pre-sale.  Anyone offering to sell you IRON is a scammer.  
+   - There is no pre-sale.  Anyone offering to sell you IRON is a scammer. The Iron Fish team cannot state when/where the token will be listed on an exchange.  
    - Please report the Discord user details (@name#number) in [#report-scams](https://discord.com/channels/771503434028941353/923301303420084224)
      - This helps us ban them
    - Advice: disable "allow direct messages from server members", in your Discord settings for Iron Fish  
