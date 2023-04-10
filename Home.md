@@ -3,7 +3,7 @@
  * [Getting Started](Getting-Started)
  * [Known Issues](Known-Issues)
  * [Bootstrap Nodes](Bootstrap-Nodes)
- * [Mining on Launch Day](Iron-Fish-Launch-Day-Mining)
+ * [Mining on Launch Day (April 20th)](Iron-Fish-Launch-Day-Mining)
  * [Networks](Networks)
 
 **Develop on Iron Fish**
