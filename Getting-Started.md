@@ -5,7 +5,7 @@
   - If you participated in the Testnet Phases 1, 2, or 3, your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
 
 
-## CHANGE - Mainnet launch is on April, 20th 2023 at 9am PST.  
+## CHANGE - Mainnet launch is on April, 20th 2023 at 9am PDT = 16:00 UTC  
   - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
    
 ### Testnet Rewards will be distributed after mainnet start. 
