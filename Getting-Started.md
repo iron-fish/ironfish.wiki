@@ -1,23 +1,20 @@
-**Testnet history: - Phase 3 went live on 18 January 2023.**
+**Testnet history: 
 
 - **Testnet Phase 3 (last incentivized testnet phase) _ended_ on Saturday 25 Feb 2023 at 23:59 UTC**.  
 
-  - If you participated in the Testnet Phases 1, 2, or 3, your points were captured on the [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard) for activities done by that day & time
+##  KYC is now closed to receive rewards airdrop.  Deadline was 14 April 2023 at 16:00 UTC.
 
-
-## CHANGE - Mainnet launch is on April, 20th 2023 at 9am PDT = 16:00 UTC  
+## Mainnet launch is on April, 20th 2023 at 9am PDT = 16:00 UTC  
   - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
    
-### Testnet Rewards will be distributed after mainnet start. 
-   **KYC is required between now and April 14** to receive your Testnet rewards.
-    - KYC is not required to _use_ the Iron Fish network in Mainnet, only for rewards
+### Testnet Rewards will be distributed on 21 April after mainnet start if you earned Testnet Phase 1, 2, or 3 points, and passed KYC   
 
- - You can enter KYC data when you are logged into [Testnet Leaderboard](https://testnet.ironfish.network/leaderboard)  
- - There are KYC help channels in Discord 
- - You need a valid wallet address and have exported your wallet keys with `ironfish wallet:export` 
+    - KYC is **not** required to _use_ the Iron Fish network in Mainnet. It was only required for rewards airdrop.
+
+
 
 - **For additional news, register in [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel**    
-- Please see https://www.ironfish.network/tokenomics#:~:text=Iron%20Fish%20is%20a%20Layer,key%2C%20and%20a%20viewing%20key. for information regarding Tokenomics and how tokens will be distributed.
+- Please see https://www.ironfish.network/learn/tokenomics for information regarding Tokenomics and how tokens will be distributed.
 
 Instructions below will be updated before Mainnet starts.
 
@@ -26,7 +23,7 @@ Instructions below will be updated before Mainnet starts.
 1)  Export your wallet. You will need this to access reward IRON later from this wallet
       - if you only save your address, and not your keys, your IRON will be lost to you!
     - First: upgrade to latest version if needed.  
-       - Install current v0.1.7x (currently 1.74) with `npm install -g ironfish`    
+       - Install current v0.1.7x (currently 1.76) with `npm install -g ironfish`    
          
       - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
         
@@ -47,8 +44,6 @@ Instructions below will be updated before Mainnet starts.
   - If you missed exporting Keys Or Address before you shut down your node, 
       - you can re-install a node, then create a new address with `ironfish wallet:create`. 
         - 
-     - You can also edit your KYC reward address later if needed, before the airdrop, to use a new address
-     
 
   - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet. Everyone will start with 0 balance on April 20th.
    - we all will start on a new 1.0 blockchain on April 20th.  There will be an easy upgrade command.
@@ -66,15 +61,17 @@ Instructions below will be updated before Mainnet starts.
    - Until a GUI wallet is released, a node with in-built CLI wallet is the only way to have a wallet. It is estimated that a GUI wallet will be released weeks after mainnet launch.
    
 
- - 2) You can mine IRON.  Only GPUs will be effective, primarily in pools (or make your own pool).  (CPUs are not powerful enough)
-    - There are mining pools that include GPU support.
-     - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
+ - 2) You can mine IRON.  Only GPUs will be effective, primarily in pools (or make your own pool if you have multiple GPUs).  (CPUs are not powerful enough)  
+
+    - There are mining pools that include GPU support.  
+     - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining  
+
      - Until a GUI wallet is released later, you will need a node running to see your IRON balance from mining
 
      - Each pool may have its own payment policies.  You should read TOS to see if you want to participate
 
 
-  - Iron Fish Official Pool is CPU-Only now.  You could mine there with CPUs, but don't expect much IRON
+  - Iron Fish Official Pool is CPU-Only now.  You could mine there with CPUs, but don't expect much or any IRON in mainnet.
     - In the future there may be GPU support in Ironfish Official Pool
 
     - See Section 6 below, [Optional Mining on Official Ironfish Pool](https://github.com/iron-fish/ironfish/wiki/Getting-Started#6-optional-mining-on-official-ironfish-pool)
