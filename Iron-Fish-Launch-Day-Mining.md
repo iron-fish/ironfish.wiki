@@ -34,7 +34,7 @@ The Iron Fish team cannot answer these questions due to US regulations. Please w
    - Fees:
    - Custom Own Miner: Yes
  - Flexpool
-   - Address:
+   - Address: tcp://iron.fpmp.net:8888
    - URL: https://www.flexpool.io/ or https://flexpool.ca
    - Social Media: Discord https://discord.gg/96TS7h3uj8 Telegram (ENG) https://t.me/flexpool Telegram (CN) https://t.me/flexpoolcn
                                     Reddit https://www.reddit.com/r/flexpool Twitter https://twitter.com/flexpool_io
