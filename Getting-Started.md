@@ -1,26 +1,28 @@
 **Testnet history: 
 
-- **Testnet Phase 3 (last incentivized testnet phase) _ended_ on Saturday 25 Feb 2023 at 23:59 UTC**.  
+- **Testnet Phase 3 (last incentivized testnet phase) ran from 13 Jan 2023 to Saturday 25 Feb 2023 at 23:59 UTC**.  
+
 
 ##  KYC is now closed to receive rewards airdrop.  Deadline was 14 April 2023 at 16:00 UTC.
 
 ## Mainnet launch is on April, 20th 2023 at 9am PDT = 16:00 UTC  
-  - See this [Mainnet Delay blog post](https://ironfish.network/blog/2023/03/13/mainnet-date) about the new dates for mainnet, KYC deadline, and airdrop
-   
-### Testnet Rewards will be distributed on 21 April after mainnet start if you earned Testnet Phase 1, 2, or 3 points, and passed KYC   
+   - 
+  - Airdrop for testnet participants who completed KYC is on 21 April
+     - includes Testnet Phases 1, 2, 3
 
     - KYC is **not** required to _use_ the Iron Fish network in Mainnet. It was only required for rewards airdrop.
-
 
 
 - **For additional news, register in [choose-alerts](https://discord.com/channels/771503434028941353/850542112617005066) Discord channel**    
 - Please see https://www.ironfish.network/learn/tokenomics for information regarding Tokenomics and how tokens will be distributed.
 
-Instructions below will be updated before Mainnet starts.
+ - Mainnet Instructions (upgrade node, switching chains) will be shared in #Announcement channel on Discord
 
-###  What to do after end of Testnet Phase 3 (last Testnet Phase), before Mainnet:  
+ 
 
-1)  Export your wallet. You will need this to access reward IRON later from this wallet
+1) Using your Testnet wallet in Mainnet - must be from at least v0.1.65. 
+
+     Export your wallet. You will need this to access reward IRON later from this wallet
       - if you only save your address, and not your keys, your IRON will be lost to you!
     - First: upgrade to latest version if needed.  
        - Install current v0.1.7x (currently 1.76) with `npm install -g ironfish`    
