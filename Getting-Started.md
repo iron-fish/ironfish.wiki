@@ -30,39 +30,6 @@
 
  - **Mainnet Instructions (upgrade node, switching chains) will be shared in #Announcement channel on Discord** 
 
- 
-
-1) Using your Testnet wallet in Mainnet - must be from at least v0.1.65. 
-
-     Export your wallet. You will need this to access reward IRON later from this wallet
-      - if you only save your address, and not your keys, your IRON will be lost to you!
-    - First: upgrade to latest version if needed.  
-       - Install current v0.1.7x (currently 1.76) with `npm install -g ironfish`    
-         
-      - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
-        
-      - Export single long Bech32 private key string: `ironfish wallet:export`  
-      - To export your 24 seed words, run `ironfish wallet:export --mnemonic`  
-      - To export your public, view, and private keys separately: `ironfish wallet:export --json`  
-
-      - **Save and protect your keys securely!  If exposed, they will allow someone to take your IRON!**  
-
-       - they will also allow you to re-create your wallet in the future and control your IRON. Mnemonics from Testnet will create the same wallet with the same keys on mainnet.  Don't lose them!
-        - To learn more about wallet commands, run `ironfish help wallet`  
-
-
-    - Save your Testnet Phase 3 wallet address:
-       - `ironfish wallet:address` and save the long string. 
-       - This is **needed for KYC registration** and getting Testnet reward IRON
-
-  - If you missed exporting Keys Or Address before you shut down your node, 
-      - you can re-install a node, then create a new address with `ironfish wallet:create`. 
-        - 
-
-  - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet. Everyone will start with 0 balance on April 20th.
-   - we all will start on a new 1.0 blockchain on April 20th.  There will be an easy upgrade command.
-
-
 ## How to participate in Mainnet:
 
  - 1) Node is optional
@@ -346,3 +313,36 @@ Command References:
 
 
 ### You can ask questions in our Discord at https://discord.com/channels/771503434028941353/828767731305676810  
+
+
+APPENDIX:  Old post-Testnet wallet instructions, Wallet Export instructions
+
+1) Using your Testnet wallet in Mainnet - must be from at least v0.1.65. 
+
+     Export your wallet. You will need this to access reward IRON later from this wallet
+      - if you only save your address, and not your keys, your IRON will be lost to you!
+    - First: upgrade to latest version if needed.  
+       - Install current v0.1.7x (currently 1.76) with `npm install -g ironfish`    
+         
+      - There are 3 formats for exporting your private keys.  It's good to do at least 2 of them, and save them SAFELY.  
+        
+      - Export single long Bech32 private key string: `ironfish wallet:export`  
+      - To export your 24 seed words, run `ironfish wallet:export --mnemonic`  
+      - To export your public, view, and private keys separately: `ironfish wallet:export --json`  
+
+      - **Save and protect your keys securely!  If exposed, they will allow someone to take your IRON!**  
+
+       - they will also allow you to re-create your wallet in the future and control your IRON. Mnemonics from Testnet will create the same wallet with the same keys on mainnet.  Don't lose them!
+        - To learn more about wallet commands, run `ironfish help wallet`  
+
+
+    - Save your Testnet Phase 3 wallet address:
+       - `ironfish wallet:address` and save the long string. 
+       - This is **needed for KYC registration** and getting Testnet reward IRON
+
+  - If you missed exporting Keys Or Address before you shut down your node, 
+      - you can re-install a node, then create a new address with `ironfish wallet:create`. 
+        - 
+
+  - No Carry-over of Phase 3 IRON or other assets.  Mainnet will require a node version update that will zero out everyone's wallet. Everyone will start with 0 balance on April 20th.
+   - we all will start on a new 1.0 blockchain on April 20th.  There will be an easy upgrade command.
