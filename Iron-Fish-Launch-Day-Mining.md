@@ -66,3 +66,8 @@ The Iron Fish team cannot answer these questions due to US regulations. Please w
    - Type: GPU (Nvidia+AMD)
    - URL: https://zk.work
    - Only works on ZKWork's pool
+ - Rigel
+   - Type: GPU (Nvidia)
+   - URL: https://github.com/rigelminer/rigel/releases/
+   - Pools supported: Herominers, Flexpool, Kryptex
+   - Supports dual and triple mining (+ZIL)
