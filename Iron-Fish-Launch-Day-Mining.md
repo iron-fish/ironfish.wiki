@@ -18,6 +18,14 @@ The Iron Fish team cannot answer these questions due to US regulations. Please w
    - Url: https://ironfish.network/docs/onboarding/miner-iron-fish
    - Fees: No Fees
    - Custom Own Miner: No
+ - Kryptex Pool (PPS+)
+   - Address: iron.kryptex.network:7777 (Support SSL/TLS - port 8888)
+   - URL: https://pool.kryptex.com/iron
+   - Social Media: Discord https://discord.gg/5De8TKxr Telegram (ENG) https://t.me/kryptex_chat_en Reddit https://www.reddit.com/r/kryptex/ 
+Twitter https://twitter.com/KryptexMining Support in Telegram: https://t.me/Kryptex
+   - Fees: 1%
+   - Custom Own Miner: No (Improved Iron Fish mining stratum using BZMiner, Rigel, SRBMiner, optional)
+   - Supports Dual Mining
  - HPool
    - Address:
    - URL: https://www.hpool.in
