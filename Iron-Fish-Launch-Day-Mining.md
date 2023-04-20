@@ -50,6 +50,15 @@ Twitter https://twitter.com/KryptexMining Support in Telegram: https://t.me/Kryp
    - Custom Own Miner: No (Improved Iron Fish mining stratum using Bzminer optional)
    - Supports Iron+ZIL Dual Mining, Iron+ETC+ZIL Triple Mining
 
+ - Ezil.me
+   - Address: EU (Germany & Romania) | USA (East & West) | ASIA (Singapore)
+   - URL: https://ezil.me/start?selectedPool=iron
+   - Social Media: Telegram [EN] - https://t.me/ezil_me | Telegram [CN] - https://t.me/ezil_me_cn | Discord  - https://discord.com/invite/EK3QfnJJ6n
+   - Fee: 1%
+   - Custom Own Miner: No
+   - Dual mining and Triple mining support - **ETC/ETHF/ETHW + ZIL + IRON**
+   - Promo: 10% cashback for 2 weeks - [help.ezil.me](https://help.ezil.me/en/support/solutions/articles/70000628236-promo-codes-and-referral-program)
+
 # Miners
  - Built-in Iron Fish
    - Type: CPU
