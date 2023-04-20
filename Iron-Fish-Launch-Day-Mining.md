@@ -15,7 +15,7 @@ The Iron Fish team cannot answer these questions due to US regulations. Please w
 # Pools
  - Ironfish
    - Address: pool.ironfish.network
-   - Url: https://ironfish.network/use/get-started/mining
+   - Url: https://ironfish.network/use/get-started/mining#join-a-mining-pool
    - Fees: No Fees
    - Custom Own Miner: No
  - Kryptex Pool (PPS+)
@@ -62,7 +62,7 @@ Twitter https://twitter.com/KryptexMining Support in Telegram: https://t.me/Kryp
 # Miners
  - Built-in Iron Fish
    - Type: CPU
-   - Url: https://ironfish.network/docs/onboarding/miner-iron-fish
+   - Url: https://ironfish.network/use/get-started/mining
    - Works on Iron Fish stratum v1
  - HPool
    - Type: GPU (Nvidia+AMD)
