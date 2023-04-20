@@ -15,7 +15,7 @@ The Iron Fish team cannot answer these questions due to US regulations. Please w
 # Pools
  - Ironfish
    - Address: pool.ironfish.network
-   - Url: https://ironfish.network/docs/onboarding/miner-iron-fish
+   - Url: https://ironfish.network/use/get-started/mining#join-a-mining-pool
    - Fees: No Fees
    - Custom Own Miner: No
  - Kryptex Pool (PPS+)
