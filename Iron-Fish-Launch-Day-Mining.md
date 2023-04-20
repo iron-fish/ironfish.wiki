@@ -83,4 +83,4 @@ Twitter https://twitter.com/KryptexMining Support in Telegram: https://t.me/Kryp
    - Type: GPU (AMD)
    - URL: https://github.com/todxx/teamredminer/releases
    - Pools supported: Herominers, Flexpool, Kryptex
-   - Supports dual and triple mining (ZIL, ETC/ERG + ZIL)
+   - Supports dual and triple mining (ETC/ERG/ZIL, ETC/ERG + ZIL)
