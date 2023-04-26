@@ -13,11 +13,6 @@ Please check out the instructions on how to run each GPU miner on their website.
 The Iron Fish team cannot answer these questions due to US regulations. Please wait for exchanges to make their own announcements. 
 
 # Pools
- - Ironfish
-   - Address: pool.ironfish.network
-   - Url: https://ironfish.network/use/get-started/mining#join-a-mining-pool
-   - Fees: No Fees
-   - Custom Own Miner: No
  - Kryptex Pool (PPS+)
    - Address: iron.kryptex.network:7777 (Support SSL/TLS - port 8888)
    - URL: https://pool.kryptex.com/iron
