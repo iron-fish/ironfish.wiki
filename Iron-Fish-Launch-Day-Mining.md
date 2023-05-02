@@ -49,7 +49,6 @@ Twitter https://twitter.com/KryptexMining Support in Telegram: https://t.me/Kryp
    - Dual mining and Triple mining support - **ETC/ETHF/ETHW + ZIL + IRON**
    - Promo: 10% cashback for 2 weeks - [help.ezil.me](https://help.ezil.me/en/support/solutions/articles/70000628236-promo-codes-and-referral-program)
 
-Mining
 
  - dxpool.com
    - Address: ironfish.ss.dxpool.com:9046
