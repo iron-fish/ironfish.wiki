@@ -93,7 +93,8 @@ A2: More detailed explanation when you have multiple 20-iron "notes" in your acc
      - Which would result in an Insufficient Funds error if you tried to do `ironfish deposit` or `ironfish send` before confirmation.
 
 Q: I received tokens from airdrop, but I do not see them in my wallet.
-A: One would need to upgrade/update their wallet by following these steps: 
+
+A:  One would need to upgrade/update their wallet by following these steps: 
 1. Install npm install -g ironfish
 2. Migrate to mainnet ‘ironfish mainnet’
 3. Start your node on mainnet ‘ironfish start’
