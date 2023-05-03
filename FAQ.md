@@ -4,7 +4,8 @@
 
 
 ### Q: How do I get started?
-A1: The best way to setup is to use the npm install -g ironfish command, you can read more about it here: https://ironfish.network/docs/onboarding/installation-iron-fish
+A1: The best way to setup is to use the npm install -g ironfish command, you can read more about it here: 
+https://ironfish.network/use/get-started/installation
 A2: see [Getting Started](https://github.com/iron-fish/ironfish/wiki/Getting-Started)
 
 ### How often do I need to upgrade nodes and miners in Mainnet?
@@ -90,6 +91,14 @@ A2: More detailed explanation when you have multiple 20-iron "notes" in your acc
    - You could deposit again immediately, which would leave your available balance as 20 (but a total unconfirmed balance of ~59.8).
    - If you deposit one more time before the transactions are confirmed, you'd have 0 IRON available until your transactions are confirmed
      - Which would result in an Insufficient Funds error if you tried to do `ironfish deposit` or `ironfish send` before confirmation.
+
+Q: I received tokens from airdrop, but I do not see them in my wallet.
+A: One would need to upgrade/update their wallet by following these steps: 
+1. Install npm install -g ironfish
+2. Migrate to mainnet ‘ironfish mainnet’
+3. Start your node on mainnet ‘ironfish start’
+
+After this your node will start syncing the chain and your wallet will start scanning blocks for transactions.
 
 
 
