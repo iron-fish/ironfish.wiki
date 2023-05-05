@@ -1,4 +1,4 @@
-Iron Fish will launch mainnet on April 20, 2023 at 9am PST = 16:00 UTC
+Iron Fish launched mainnet on April 20, 2023 at 9am PST = 16:00 UTC
 
 * What is a mining pool?
 A mining pool pools block rewards and distributes them via various reward distribution schemes such as PPLNS. As Iron Fish blocks are mined every 60 seconds, it is unlikely that small miners find rewards after mainnet launches. Pools provide a steady income in return for a fee. They may also provide other services such as customer support or custom software. Pools also run the node for you so that you do not need to maintain your own.
