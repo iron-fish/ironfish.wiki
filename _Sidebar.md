@@ -1,7 +1,6 @@
  * [Home](Home)
  * [FAQ](FAQ)
  * [Getting Started](Getting-Started)
- * [Known Issues](Known-Issues)
  * [Bootstrap Nodes](Bootstrap-Nodes)
  * [Mining on Launch Day](Iron-Fish-Launch-Day-Mining)
  * [Networks](Networks)
