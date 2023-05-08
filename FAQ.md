@@ -1,5 +1,3 @@
-## General questions
-
 ### When did mainnet launch?
 
 The Iron Fish Mainnet launched April 20, 2023. You can read more about it [here](https://ironfish.network/learn/blog/2023-04-20-announcing-mainnet)
