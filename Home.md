@@ -1,10 +1,10 @@
  * [Home](Home)
  * [FAQ](FAQ)
  * [Getting Started](Getting-Started)
- * [Known Issues](Known-Issues)
  * [Bootstrap Nodes](Bootstrap-Nodes)
- * [Mining on Launch Day (April 20th) and Beyond](https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining-and-Beyond)
+ * [Mining on Launch Day](Iron-Fish-Launch-Day-Mining)
  * [Networks](Networks)
+ * [Testnet Phase 3 FAQ](Testnet-Phase-3-FAQ)  
 
 **Develop on Iron Fish**
  * [Run your own test network](Run-your-own-test-network)
