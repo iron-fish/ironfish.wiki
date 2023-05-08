@@ -4,7 +4,6 @@
  * [Bootstrap Nodes](Bootstrap-Nodes)
  * [Mining and Pools](Mining-and-Pools)
  * [Networks](Networks)
- * [Testnet Phase 3 FAQ](Testnet-Phase-3-FAQ)  
 
 **Develop on Iron Fish**
  * [Run your own test network](Run-your-own-test-network)
