@@ -2,7 +2,7 @@
  * [FAQ](FAQ)
  * [Getting Started](Getting-Started)
  * [Bootstrap Nodes](Bootstrap-Nodes)
- * [Mining on Launch Day](Iron-Fish-Launch-Day-Mining)
+ * [Mining and Pools](Mining-and-Pools)
  * [Networks](Networks)
  * [Testnet Phase 3 FAQ](Testnet-Phase-3-FAQ)  
 
