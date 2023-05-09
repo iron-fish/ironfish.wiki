@@ -37,20 +37,32 @@
 
    - like BTC, there are no rewards for running a node.  
    - You are helping the strength and security of Iron Fish.
-   - Until a GUI wallet is released, a node with in-built CLI wallet is the only way to have a wallet. It is estimated that a GUI wallet will be released weeks after mainnet launch.
+   - Until a GUI wallet is released, a node with in-built CLI wallet is the only way to have a wallet. Here's how to set it up: https://ironfish.network/use/get-started/installation
+     Beware of installing any software from sources you do not trust.
    
 
  - 2) You can mine IRON.  Only GPUs will be effective, primarily in pools (or make your own pool if you have multiple GPUs).  (CPUs are not powerful enough)  
 
-    - There are mining pools that include GPU support.  
+     - There are mining pools that include GPU support.  
      - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining  
 
      - Until a GUI wallet is released later, you will need a node running to see your IRON balance from mining
 
      - Each pool may have its own payment policies.  You should read TOS to see if you want to participate
 
+These are the pools at present:
+    In case you are interested in mining but haven’t joined a mining pool yet, these are all the mining pools operational on the network right now:
 
-  - Iron Fish Official Pool is CPU-Only now.  You could mine there with CPUs, but don't expect much or any IRON in mainnet.
+     -  Kryptex: https://pool.kryptex.com/en
+     -  Herominers: https://herominers.com/
+     -  Flexpool: https://www.flexpool.io/
+     -  Zk.work: https://zk.work/en
+     -  Hpool: https://www.hpool.in/
+     -  F2pool: https://www.f2pool.com/
+     -  Ezil.me: https://ezil.me/
+
+Checkout their respective mentioned websites for more information about their $IRON pools.
+
     - In the future there may be GPU support in Ironfish Official Pool
 
     - See Section 6 below, [Optional Mining on Official Ironfish Pool](https://github.com/iron-fish/ironfish/wiki/Getting-Started#6-optional-mining-on-official-ironfish-pool)
@@ -60,8 +72,14 @@
 
 ### - Upgrade your node according to the instructions you used to install.
      - **`npm install -g ironfish`**
-      - 
-     - You will need to upgrade at the start of mainnet on April 20.  Watch #Announcements for specific instructions.
+     
+
+     You will need to upgrade to mainnet if you haven't already. these are the steps to upgrade/update: 
+     - 1. Install npm install -g ironfish
+     - 2. Migrate to mainnet ‘ironfish mainnet’
+     - 3. Start your node on mainnet ‘ironfish start’
+
+     After this your node will start syncing the chain and your wallet will start scanning blocks for transactions
   
 
 ## New to Iron Fish?  Jump down to [**Table Of Contents and Overview**](https://github.com/iron-fish/ironfish/wiki/Getting-Started#overview-and-table-of-contents)   
