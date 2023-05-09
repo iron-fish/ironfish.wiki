@@ -1,24 +1,22 @@
+** IRON FISH is in Mainnet - since 20 April 2023
+
 **Testnet history: 
 
-- **Testnet Phase 3 (last incentivized testnet phase) ran from 13 Jan 2023 to Saturday 25 Feb 2023 at 23:59 UTC**.  
+- **Testnet Phase 3 (last phase) completed Saturday 25 Feb 2023 at 23:59 UTC**.  
 
-##  KYC is now closed to receive rewards airdrop.  Deadline was 14 April 2023 at 16:00 UTC.
+##  KYC is closed to receive rewards airdrop.  Deadline was 14 April 2023 at 16:00 UTC.
 
- - No activities are rewarded now (26 February thru 19 April 2023)  
+ - No activities are rewarded now. Mining on mainnet earns "real" Mainnet IRON (typically needs GPUs)
    - 
- - Any coins mined before 20 April have no value.  
-     - They will be zeroed at Mainnet release on 20 April  
-     - But it's a good time to configure and test your node, GPU mining, and mining pools. See below.  
+ - Any coins mined before 20 April were on a testnet, and have no value.  
+   
 
 
-** Upcoming Events:   Mainnnet, Testnet Rewards Airdrop**  
-
-## Mainnet launch is on April, 20th 2023 at 9am PDT = 16:00 UTC  
+## Mainnet launch was on April 20th 2023 at 9am PDT = 16:00 UTC  
    - 
-  - Airdrop for testnet participants who completed KYC successfully is on 21 April
+  - Airdrop for testnet participants who completed KYC successfully was on 21 April
      - includes reward points from Testnet Phases 1, 2, 3
-     - Reward token pools are shown on https://testnet.ironfish.network/about
-
+     
     - KYC is **not** required to _use_ the Iron Fish network in Mainnet. It was only required for rewards airdrop.
 
     - Mainnet rewards: Only mining
