@@ -186,8 +186,7 @@ Network bandwidth requirement is low, under 1Mbps upstream and downstream.
 
          - GPU mining will be the most effective in Mainnet at launch. FGPAs/ASICs may come later.
          - There are other mining pools that include GPU support.  
-           - See https://github.com/iron-fish/ironfish/wiki/Iron-Fish-Launch-Day-Mining
-
+           - See https://github.com/iron-fish/ironfish/wiki/Mining-and-Pools
 
      - to mine in Official Pool with CPU Only, you don't need a node running, and a node doesn't need to be sync'd.
         - you only need an Iron Fish wallet public address you control, and exported and secured the private keys.
