@@ -5,8 +5,6 @@
 
 **Develop on Iron Fish**
  * [Run your own test network](Run-your-own-test-network)
- * [Linting and formatting](https://github.com/iron-fish/ironfish/wiki/Linting-and-Formatting)
- * [RPC Protocol](https://github.com/iron-fish/ironfish/wiki/RPC-Protocol)
  * [Troubleshooting](https://github.com/iron-fish/ironfish/wiki/troubleshooting)
 
 
