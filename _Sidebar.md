@@ -4,7 +4,6 @@
  * [Bootstrap Nodes](Bootstrap-Nodes)
 
 **Develop on Iron Fish**
- * [Run your own test network](Run-your-own-test-network)
  * [Troubleshooting](https://github.com/iron-fish/ironfish/wiki/troubleshooting)
 
 
