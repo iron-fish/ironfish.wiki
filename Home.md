@@ -2,7 +2,6 @@
  * [FAQ](FAQ)
  * [Getting Started](Getting-Started)
  * [Bootstrap Nodes](Bootstrap-Nodes)
- * [Networks](Networks)
 
 **Develop on Iron Fish**
  * [Run your own test network](Run-your-own-test-network)
