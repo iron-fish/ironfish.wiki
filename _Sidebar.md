@@ -2,7 +2,6 @@
  * [FAQ](FAQ)
  * [Getting Started](Getting-Started)
  * [Bootstrap Nodes](Bootstrap-Nodes)
- * [Mining and Pools](Mining-and-Pools)
  * [Networks](Networks)
 
 **Develop on Iron Fish**
